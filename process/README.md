@@ -23,7 +23,7 @@ material that would obscure the evidence trail.
   unsupported, or measurement-bound.
 - `ITERATION_SUMMARY.md` - concise English timeline of major phases and
   turning points.
-- `reports/` - translated Round 26-34 reports; see
+- `reports/` - translated Round 26-35 reports; see
   [`reports/README.md`](reports/README.md).
 - `ledgers/` - process-facing claim-accounting records; see
   [`ledgers/README.md`](ledgers/README.md).
@@ -35,7 +35,8 @@ material that would obscure the evidence trail.
 Start with the root [failure map](../README.md#failure-map), then read
 `ACADEMIC_VALUE_AUDIT.md` for why the original goal was withdrawn. Round
 reports 26-34 show the external-validity, calibration, DreamCoder, bridge, and
-coverage steps that produced the final paper.
+coverage steps that produced the final paper; Round 35 is a post-paper
+repository-only baseline check.
 
 ## Honest boundaries
 

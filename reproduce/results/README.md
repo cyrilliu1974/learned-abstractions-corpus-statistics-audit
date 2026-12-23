@@ -23,6 +23,9 @@ experiments.
 - `round33_757.json` - paired 12-seed cost-model robustness subsample.
 - `round34_759.json` - structural-coverage diagnostic, including bridge
   candidate-pool and fallback rates.
+- `round35_760.json` - saving-ranked L2s baseline on the same 160 splits as
+  Round 31 (hierarchical 42.9% vs L2f 41.4%, verdict limited; post-paper,
+  repository-only, not a headline estimate).
 - `round24_*.json`, `round27_*.json`, and `round28_*.json` - bilinear
   graded-null, definition-robustness, decomposition, and grid results.
 - `round19_*.json` to `round25_*.json` - dependency and intermediate results

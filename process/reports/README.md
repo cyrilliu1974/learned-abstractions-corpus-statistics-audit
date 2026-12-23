@@ -2,7 +2,7 @@
 
 ## Purpose
 
-This directory contains English translations of the Round 26-34 reports. They
+This directory contains English translations of the Round 26-35 reports. They
 record the late-stage experiments that moved the project from internal
 dictionary tests to external library-learning audits and measurement-boundary
 diagnosis.
@@ -22,6 +22,8 @@ diagnosis.
   checks.
 - `ROUND34_REPORT.md` - structural-coverage diagnostic showing bridge
   measurement breakdown.
+- `ROUND35_REPORT.md` - saving-ranked L2s baseline; ranking is not the main
+  reason L2f recovers about four tenths (repository-only, not in the paper).
 
 ## Translation note
 

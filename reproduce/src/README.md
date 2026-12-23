@@ -24,6 +24,8 @@ bilinear, Stitch, DreamCoder-trace, bridge, cost-model, and coverage results.
 - `run_round32.py` - DreamCoder public-trace audit.
 - `run_round33.py` - bridge cross-corpus check and uniform-cost check.
 - `run_round34.py` - structural-coverage diagnostic from stored results.
+- `run_round35.py` - saving-ranked L2s baseline vs L2f on the same 160 splits
+  (post-paper, repository-only).
 
 ## How to run
 

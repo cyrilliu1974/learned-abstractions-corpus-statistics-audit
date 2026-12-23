@@ -3,7 +3,7 @@
 ## Purpose
 
 This directory preserves the frozen criteria, amendments, pilot reports, and
-hash records for Rounds 26-33. These files show which thresholds and verdict
+hash records for Rounds 26-33 and 35. These files show which thresholds and verdict
 rules were fixed before the corresponding formal runs and where declared
 deviations occurred.
 
@@ -14,6 +14,8 @@ deviations occurred.
   originals recorded them.
 - `ROUND26_HASH.txt` to `ROUND33_HASH.txt` - recorded hash values for the
   original pre-translation files and, where applicable, runner files.
+- `ROUND35_PREREG.md` and `ROUND35_HASH.txt` - saving-ranked L2s baseline
+  criteria (post-paper, repository-only).
 
 ## Translation and hashes
 
