@@ -1,0 +1,3501 @@
+{
+ "domains": {
+  "logo": {
+   "corpus": "logo",
+   "sha256": "3793cbabac4b71e3a0e5d1d9774fcaf6b9b83f16d826ee4a091ff33b129ef984",
+   "n_programs": 200,
+   "n_train": 120,
+   "learned_gain": {
+    "mean": 0.7863290314861954,
+    "ci95": [
+     0.7832794205674035,
+     0.7890484452837737
+    ]
+   },
+   "spec1": {
+    "mean": 0.8237144798935268,
+    "ci95": [
+     0.8201970555879553,
+     0.8268271487795497
+    ]
+   },
+   "spec2": {
+    "mean": 0.8090091148606731,
+    "ci95": [
+     0.7978007964602225,
+     0.8179885674426289
+    ]
+   },
+   "spec3": {
+    "mean": 0.817689836336653,
+    "ci95": [
+     0.8135253210157768,
+     0.8216122975044461
+    ]
+   },
+   "collapse_fraction_L1_to_L2": 0.017852502768622575,
+   "ladder_monotone_mean": false,
+   "per_seed": [
+    {
+     "seed": 94000,
+     "orig": 385615,
+     "learned_total": 87588,
+     "n_abstractions": 10,
+     "abstractions": [
+      {
+       "name": "fn_0",
+       "arity": 2,
+       "body": "(app (app (app logo_forLoop #0) (lam (lam (app (app (app logo_FWRT (app (app logo_MULL logo_UL) #1)) (app (app logo_DIVA logo_UA) #0)) $0)))))"
+      },
+      {
+       "name": "fn_1",
+       "arity": 2,
+       "body": "(lam (app (app (app logo_forLoop #0) (lam (lam (app (app logo_GETSET #1) (app (app (app logo_FWRT logo_ZL) (app (app logo_DIVA logo_UA) #0)) $0))))) $0))"
+      },
+      {
+       "name": "fn_2",
+       "arity": 1,
+       "body": "(app (app (app logo_forLoop logo_IFTY) (lam (lam (app (app (app logo_FWRT (app (app logo_MULL logo_epsL) #0)) logo_epsA) $0)))))"
+      },
+      {
+       "name": "fn_3",
+       "arity": 1,
+       "body": "(app (app logo_PT (lam (app (app (app logo_FWRT #0) logo_ZA) $0))))"
+      },
+      {
+       "name": "fn_4",
+       "arity": 3,
+       "body": "(app (app (app #2 #1) #0))"
+      },
+      {
+       "name": "fn_5",
+       "arity": 0,
+       "body": "(app (app logo_MULL logo_UL))"
+      },
+      {
+       "name": "fn_6",
+       "arity": 2,
+       "body": "(lam (fn_4 (lam (lam (app (app logo_GETSET (lam (#1 $0))) (fn_3 logo_UL $0)))) #0 logo_forLoop $0))"
+      },
+      {
+       "name": "fn_7",
+       "arity": 1,
+       "body": "(fn_3 logo_UL (fn_4 logo_ZA logo_UL logo_FWRT #0))"
+      },
+      {
+       "name": "fn_8",
+       "arity": 0,
+       "body": "(lam (fn_4 (lam (lam (fn_4 (app (app logo_DIVA logo_UA) 4) logo_UL logo_FWRT (fn_4 (app (app logo_DIVA logo_UA) 4) logo_UL logo_FWRT (fn_4 (app (app logo_DIVA logo_UA) 2) logo_ZL logo_FWRT $0))))) 4 logo_forLoop $0))"
+      },
+      {
+       "name": "fn_9",
+       "arity": 1,
+       "body": "(fn_0 #0 1)"
+      }
+     ],
+     "null1_panics": 0,
+     "null1_totals": [
+      397422,
+      400250,
+      401361,
+      401260,
+      403482
+     ],
+     "spec1": 0.8121234910467694,
+     "null2_panics": 0,
+     "null2_totals": [
+      319162,
+      398548,
+      398548,
+      398548,
+      319162
+     ],
+     "spec2": 0.7240527469107788,
+     "null3_panics": 0,
+     "null3_totals": [
+      398548,
+      398548,
+      398548,
+      398548,
+      398548
+     ],
+     "spec3": 0.8064001659686475,
+     "learned_gain": 0.7728615328760551
+    },
+    {
+     "seed": 94001,
+     "orig": 394122,
+     "learned_total": 82414,
+     "n_abstractions": 10,
+     "abstractions": [
+      {
+       "name": "fn_0",
+       "arity": 2,
+       "body": "(app (app (app logo_forLoop #0) (lam (lam (app (app (app logo_FWRT (app (app logo_MULL logo_UL) #1)) (app (app logo_DIVA logo_UA) #0)) $0)))))"
+      },
+      {
+       "name": "fn_1",
+       "arity": 1,
+       "body": "(app (app (app logo_forLoop logo_IFTY) (lam (lam (app (app (app logo_FWRT (app (app logo_MULL logo_epsL) #0)) logo_epsA) $0)))))"
+      },
+      {
+       "name": "fn_2",
+       "arity": 2,
+       "body": "(lam (app (app (app logo_forLoop #0) (lam (lam (app (app logo_GETSET #1) (app (app (app logo_FWRT logo_ZL) (app (app logo_DIVA logo_UA) #0)) $0))))) $0))"
+      },
+      {
+       "name": "fn_3",
+       "arity": 1,
+       "body": "(app (app logo_PT (lam (app (app (app logo_FWRT #0) logo_ZA) $0))))"
+      },
+      {
+       "name": "fn_4",
+       "arity": 2,
+       "body": "(app (app (app logo_FWRT #1) #0))"
+      },
+      {
+       "name": "fn_5",
+       "arity": 0,
+       "body": "(app (app logo_MULL logo_UL))"
+      },
+      {
+       "name": "fn_6",
+       "arity": 2,
+       "body": "(lam (app (app (app logo_forLoop #1) (lam #0)) $0))"
+      },
+      {
+       "name": "fn_7",
+       "arity": 2,
+       "body": "(fn_2 #1 (lam (fn_3 logo_UL (fn_4 logo_ZA logo_UL (fn_3 logo_UL (#0 $0))))))"
+      },
+      {
+       "name": "fn_8",
+       "arity": 1,
+       "body": "(fn_6 (lam (app (app logo_GETSET (lam (#0 $0))) (fn_3 logo_UL $0))))"
+      },
+      {
+       "name": "fn_9",
+       "arity": 0,
+       "body": "(fn_6 (lam (fn_4 (app (app logo_DIVA logo_UA) 4) logo_UL (fn_4 (app (app logo_DIVA logo_UA) 4) logo_UL (fn_4 (app (app logo_DIVA logo_UA) 2) logo_ZL $0)))))"
+      }
+     ],
+     "null1_panics": 0,
+     "null1_totals": [
+      409464,
+      413302,
+      409363,
+      404010,
+      408252
+     ],
+     "spec1": 0.8283328512491056,
+     "null2_panics": 0,
+     "null2_totals": [
+      406953,
+      406953,
+      406953,
+      406953,
+      406953
+     ],
+     "spec2": 0.8234480693795322,
+     "null3_panics": 0,
+     "null3_totals": [
+      406953,
+      406953,
+      406953,
+      406953,
+      406953
+     ],
+     "spec3": 0.8234480693795322,
+     "learned_gain": 0.790892160295543
+    },
+    {
+     "seed": 94002,
+     "orig": 391881,
+     "learned_total": 81219,
+     "n_abstractions": 10,
+     "abstractions": [
+      {
+       "name": "fn_0",
+       "arity": 2,
+       "body": "(app (app (app logo_forLoop #0) (lam (lam (app (app (app logo_FWRT (app (app logo_MULL logo_UL) #1)) (app (app logo_DIVA logo_UA) #0)) $0)))))"
+      },
+      {
+       "name": "fn_1",
+       "arity": 1,
+       "body": "(app (app (app logo_forLoop logo_IFTY) (lam (lam (app (app (app logo_FWRT (app (app logo_MULL logo_epsL) #0)) logo_epsA) $0)))))"
+      },
+      {
+       "name": "fn_2",
+       "arity": 2,
+       "body": "(lam (app (app (app logo_forLoop #0) (lam (lam (app (app logo_GETSET #1) (app (app (app logo_FWRT logo_ZL) (app (app logo_DIVA logo_UA) #0)) $0))))) $0))"
+      },
+      {
+       "name": "fn_3",
+       "arity": 1,
+       "body": "(app (app logo_PT (lam (app (app (app logo_FWRT #0) logo_ZA) $0))))"
+      },
+      {
+       "name": "fn_4",
+       "arity": 3,
+       "body": "(app (app (app #2 #1) #0))"
+      },
+      {
+       "name": "fn_5",
+       "arity": 0,
+       "body": "(app (app logo_MULL logo_UL))"
+      },
+      {
+       "name": "fn_6",
+       "arity": 2,
+       "body": "(lam (fn_4 (lam (lam (app (app logo_GETSET (lam (#1 $0))) (fn_3 logo_UL $0)))) #0 logo_forLoop $0))"
+      },
+      {
+       "name": "fn_7",
+       "arity": 1,
+       "body": "(fn_4 logo_ZA #0 logo_FWRT)"
+      },
+      {
+       "name": "fn_8",
+       "arity": 3,
+       "body": "(fn_2 #2 (lam (fn_3 logo_UL (#1 (fn_3 logo_UL (#0 $0))))))"
+      },
+      {
+       "name": "fn_9",
+       "arity": 2,
+       "body": "(fn_4 (app (app logo_DIVA logo_UA) #1) #0 logo_FWRT)"
+      }
+     ],
+     "null1_panics": 1,
+     "null1_totals": [
+      406011,
+      401971,
+      403385,
+      405910,
+      406011
+     ],
+     "spec1": 0.8253490217693636,
+     "null2_panics": 0,
+     "null2_totals": [
+      402994,
+      402994,
+      402994,
+      322194,
+      402994
+     ],
+     "spec2": 0.7798668473337569,
+     "null3_panics": 0,
+     "null3_totals": [
+      402994,
+      402994,
+      402994,
+      402994,
+      322194
+     ],
+     "spec3": 0.7798668473337569,
+     "learned_gain": 0.7927457570027636
+    },
+    {
+     "seed": 94003,
+     "orig": 400201,
+     "learned_total": 84562,
+     "n_abstractions": 10,
+     "abstractions": [
+      {
+       "name": "fn_0",
+       "arity": 2,
+       "body": "(app (app (app logo_forLoop #0) (lam (lam (app (app (app logo_FWRT (app (app logo_MULL logo_UL) #1)) (app (app logo_DIVA logo_UA) #0)) $0)))))"
+      },
+      {
+       "name": "fn_1",
+       "arity": 2,
+       "body": "(lam (app (app (app logo_forLoop #0) (lam (lam (app (app logo_GETSET #1) (app (app (app logo_FWRT logo_ZL) (app (app logo_DIVA logo_UA) #0)) $0))))) $0))"
+      },
+      {
+       "name": "fn_2",
+       "arity": 1,
+       "body": "(app (app (app logo_forLoop logo_IFTY) (lam (lam (app (app (app logo_FWRT (app (app logo_MULL logo_epsL) #0)) logo_epsA) $0)))))"
+      },
+      {
+       "name": "fn_3",
+       "arity": 1,
+       "body": "(app (app logo_PT (lam (app (app (app logo_FWRT #0) logo_ZA) $0))))"
+      },
+      {
+       "name": "fn_4",
+       "arity": 2,
+       "body": "(app (app (app logo_FWRT #1) #0))"
+      },
+      {
+       "name": "fn_5",
+       "arity": 0,
+       "body": "(app (app logo_MULL logo_UL))"
+      },
+      {
+       "name": "fn_6",
+       "arity": 1,
+       "body": "(lam (app (app (app logo_forLoop #0) (lam (lam (fn_4 (app (app logo_DIVA logo_UA) 4) logo_UL (fn_4 (app (app logo_DIVA logo_UA) 4) logo_UL (fn_4 (app (app logo_DIVA logo_UA) 2) logo_ZL $0)))))) $0))"
+      },
+      {
+       "name": "fn_7",
+       "arity": 2,
+       "body": "(lam (app (app (app logo_forLoop #1) (lam (lam (app (app logo_GETSET #0) (fn_3 logo_UL $0))))) $0))"
+      },
+      {
+       "name": "fn_8",
+       "arity": 2,
+       "body": "(fn_1 #1 (lam (fn_3 logo_UL (fn_4 logo_ZA logo_UL (fn_3 logo_UL (#0 $0))))))"
+      },
+      {
+       "name": "fn_9",
+       "arity": 1,
+       "body": "(fn_0 #0 1)"
+      }
+     ],
+     "null1_panics": 1,
+     "null1_totals": [
+      416654,
+      412513,
+      409887,
+      414230,
+      418775
+     ],
+     "spec1": 0.8242103343070107,
+     "null2_panics": 0,
+     "null2_totals": [
+      413538,
+      413538,
+      413538,
+      413538,
+      413538
+     ],
+     "spec2": 0.8220269314669378,
+     "null3_panics": 0,
+     "null3_totals": [
+      413538,
+      413538,
+      413538,
+      413538,
+      413538
+     ],
+     "spec3": 0.8220269314669378,
+     "learned_gain": 0.7887011776582268
+    },
+    {
+     "seed": 94004,
+     "orig": 397770,
+     "learned_total": 80715,
+     "n_abstractions": 10,
+     "abstractions": [
+      {
+       "name": "fn_0",
+       "arity": 2,
+       "body": "(app (app (app logo_forLoop #0) (lam (lam (app (app (app logo_FWRT (app (app logo_MULL logo_UL) #1)) (app (app logo_DIVA logo_UA) #0)) $0)))))"
+      },
+      {
+       "name": "fn_1",
+       "arity": 2,
+       "body": "(lam (app (app (app logo_forLoop #0) (lam (lam (app (app logo_GETSET #1) (app (app (app logo_FWRT logo_ZL) (app (app logo_DIVA logo_UA) #0)) $0))))) $0))"
+      },
+      {
+       "name": "fn_2",
+       "arity": 1,
+       "body": "(app (app (app logo_forLoop logo_IFTY) (lam (lam (app (app (app logo_FWRT (app (app logo_MULL logo_epsL) #0)) logo_epsA) $0)))))"
+      },
+      {
+       "name": "fn_3",
+       "arity": 1,
+       "body": "(app (app logo_PT (lam (app (app (app logo_FWRT #0) logo_ZA) $0))))"
+      },
+      {
+       "name": "fn_4",
+       "arity": 2,
+       "body": "(app (app (app logo_FWRT #1) #0))"
+      },
+      {
+       "name": "fn_5",
+       "arity": 1,
+       "body": "(lam (app (app (app logo_forLoop #0) (lam (lam (fn_4 (app (app logo_DIVA logo_UA) 4) logo_UL (fn_4 (app (app logo_DIVA logo_UA) 4) logo_UL (fn_4 (app (app logo_DIVA logo_UA) 2) logo_ZL $0)))))) $0))"
+      },
+      {
+       "name": "fn_6",
+       "arity": 0,
+       "body": "(app (app logo_MULL logo_UL))"
+      },
+      {
+       "name": "fn_7",
+       "arity": 2,
+       "body": "(lam (app (app (app logo_forLoop #1) (lam (lam (app (app logo_GETSET #0) (fn_3 logo_UL $0))))) $0))"
+      },
+      {
+       "name": "fn_8",
+       "arity": 2,
+       "body": "(fn_1 #1 (lam (fn_3 logo_UL (fn_4 logo_ZA logo_UL (fn_3 logo_UL (#0 $0))))))"
+      },
+      {
+       "name": "fn_9",
+       "arity": 1,
+       "body": "(fn_0 #0 1)"
+      }
+     ],
+     "null1_panics": 0,
+     "null1_totals": [
+      408466,
+      415233,
+      415940,
+      411698,
+      418162
+     ],
+     "spec1": 0.837631797269779,
+     "null2_panics": 0,
+     "null2_totals": [
+      411107,
+      411107,
+      411107,
+      411107,
+      411107
+     ],
+     "spec2": 0.8306106543982703,
+     "null3_panics": 0,
+     "null3_totals": [
+      411107,
+      411107,
+      411107,
+      411107,
+      411107
+     ],
+     "spec3": 0.8306106543982703,
+     "learned_gain": 0.7970812278452372
+    },
+    {
+     "seed": 94005,
+     "orig": 398772,
+     "learned_total": 86056,
+     "n_abstractions": 10,
+     "abstractions": [
+      {
+       "name": "fn_0",
+       "arity": 2,
+       "body": "(app (app (app logo_forLoop #0) (lam (lam (app (app (app logo_FWRT (app (app logo_MULL logo_UL) #1)) (app (app logo_DIVA logo_UA) #0)) $0)))))"
+      },
+      {
+       "name": "fn_1",
+       "arity": 1,
+       "body": "(app (app (app logo_forLoop logo_IFTY) (lam (lam (app (app (app logo_FWRT (app (app logo_MULL logo_epsL) #0)) logo_epsA) $0)))))"
+      },
+      {
+       "name": "fn_2",
+       "arity": 2,
+       "body": "(lam (app (app (app logo_forLoop #0) (lam (lam (app (app logo_GETSET #1) (app (app (app logo_FWRT logo_ZL) (app (app logo_DIVA logo_UA) #0)) $0))))) $0))"
+      },
+      {
+       "name": "fn_3",
+       "arity": 1,
+       "body": "(app (app logo_PT (lam (app (app (app logo_FWRT #0) logo_ZA) $0))))"
+      },
+      {
+       "name": "fn_4",
+       "arity": 2,
+       "body": "(app (app (app logo_FWRT #1) #0))"
+      },
+      {
+       "name": "fn_5",
+       "arity": 0,
+       "body": "(app (app logo_MULL logo_UL))"
+      },
+      {
+       "name": "fn_6",
+       "arity": 2,
+       "body": "(lam (app (app (app logo_forLoop #1) #0) $0))"
+      },
+      {
+       "name": "fn_7",
+       "arity": 2,
+       "body": "(fn_2 #1 (lam (fn_3 logo_UL (fn_4 logo_ZA logo_UL (fn_3 logo_UL (#0 $0))))))"
+      },
+      {
+       "name": "fn_8",
+       "arity": 1,
+       "body": "(fn_0 #0 1)"
+      },
+      {
+       "name": "fn_9",
+       "arity": 1,
+       "body": "(fn_6 (lam (lam (app (app logo_GETSET (lam (#0 $0))) (fn_3 logo_UL $0)))))"
+      }
+     ],
+     "null1_panics": 0,
+     "null1_totals": [
+      410478,
+      412094,
+      413205,
+      405933,
+      412094
+     ],
+     "spec1": 0.814261783675885,
+     "null2_panics": 0,
+     "null2_totals": [
+      409582,
+      409582,
+      409582,
+      409582,
+      409582
+     ],
+     "spec2": 0.8113057085251723,
+     "null3_panics": 0,
+     "null3_totals": [
+      409582,
+      409582,
+      409582,
+      409582,
+      409582
+     ],
+     "spec3": 0.8113057085251723,
+     "learned_gain": 0.7841974862828884
+    },
+    {
+     "seed": 94006,
+     "orig": 396142,
+     "learned_total": 83247,
+     "n_abstractions": 10,
+     "abstractions": [
+      {
+       "name": "fn_0",
+       "arity": 2,
+       "body": "(app (app (app logo_forLoop #0) (lam (lam (app (app (app logo_FWRT (app (app logo_MULL logo_UL) #1)) (app (app logo_DIVA logo_UA) #0)) $0)))))"
+      },
+      {
+       "name": "fn_1",
+       "arity": 1,
+       "body": "(app (app (app logo_forLoop logo_IFTY) (lam (lam (app (app (app logo_FWRT (app (app logo_MULL logo_epsL) #0)) logo_epsA) $0)))))"
+      },
+      {
+       "name": "fn_2",
+       "arity": 2,
+       "body": "(lam (app (app (app logo_forLoop #0) (lam (lam (app (app logo_GETSET #1) (app (app (app logo_FWRT logo_ZL) (app (app logo_DIVA logo_UA) #0)) $0))))) $0))"
+      },
+      {
+       "name": "fn_3",
+       "arity": 1,
+       "body": "(app (app logo_PT (lam (app (app (app logo_FWRT #0) logo_ZA) $0))))"
+      },
+      {
+       "name": "fn_4",
+       "arity": 1,
+       "body": "(app (app (app logo_FWRT (app (app logo_MULL logo_UL) #0)) logo_ZA))"
+      },
+      {
+       "name": "fn_5",
+       "arity": 3,
+       "body": "(app (app (app #2 #1) #0))"
+      },
+      {
+       "name": "fn_6",
+       "arity": 2,
+       "body": "(lam (fn_5 (lam (lam (app (app logo_GETSET (lam (#1 $0))) (fn_3 logo_UL $0)))) #0 logo_forLoop $0))"
+      },
+      {
+       "name": "fn_7",
+       "arity": 1,
+       "body": "(lam (fn_5 (lam (lam (fn_5 (app (app logo_DIVA logo_UA) 4) logo_UL logo_FWRT (fn_5 (app (app logo_DIVA logo_UA) 4) logo_UL logo_FWRT (fn_5 (app (app logo_DIVA logo_UA) 2) logo_ZL logo_FWRT $0))))) #0 logo_forLoop $0))"
+      },
+      {
+       "name": "fn_8",
+       "arity": 1,
+       "body": "(fn_3 (app (app logo_MULL logo_UL) #0))"
+      },
+      {
+       "name": "fn_9",
+       "arity": 1,
+       "body": "(fn_3 logo_UL (fn_5 logo_ZA logo_UL logo_FWRT #0))"
+      }
+     ],
+     "null1_panics": 0,
+     "null1_totals": [
+      411282,
+      413807,
+      407949,
+      413302,
+      413403
+     ],
+     "spec1": 0.8297570063260143,
+     "null2_panics": 0,
+     "null2_totals": [
+      409984,
+      328578,
+      409984,
+      328578,
+      409984
+     ],
+     "spec2": 0.7425988660631793,
+     "null3_panics": 0,
+     "null3_totals": [
+      409984,
+      409984,
+      409984,
+      409984,
+      409984
+     ],
+     "spec3": 0.8247976735615007,
+     "learned_gain": 0.7898556578196707
+    },
+    {
+     "seed": 94007,
+     "orig": 384629,
+     "learned_total": 85979,
+     "n_abstractions": 10,
+     "abstractions": [
+      {
+       "name": "fn_0",
+       "arity": 2,
+       "body": "(app (app (app logo_forLoop #0) (lam (lam (app (app (app logo_FWRT (app (app logo_MULL logo_UL) #1)) (app (app logo_DIVA logo_UA) #0)) $0)))))"
+      },
+      {
+       "name": "fn_1",
+       "arity": 2,
+       "body": "(lam (app (app (app logo_forLoop #0) (lam (lam (app (app logo_GETSET #1) (app (app (app logo_FWRT logo_ZL) (app (app logo_DIVA logo_UA) #0)) $0))))) $0))"
+      },
+      {
+       "name": "fn_2",
+       "arity": 1,
+       "body": "(app (app (app logo_forLoop logo_IFTY) (lam (lam (app (app (app logo_FWRT (app (app logo_MULL logo_epsL) #0)) logo_epsA) $0)))))"
+      },
+      {
+       "name": "fn_3",
+       "arity": 1,
+       "body": "(app (app logo_PT (lam (app (app (app logo_FWRT #0) logo_ZA) $0))))"
+      },
+      {
+       "name": "fn_4",
+       "arity": 1,
+       "body": "(lam (app (app (app logo_forLoop #0) (lam (lam (app (app (app logo_FWRT logo_UL) (app (app logo_DIVA logo_UA) 4)) (app (app (app logo_FWRT logo_UL) (app (app logo_DIVA logo_UA) 4)) (app (app (app logo_FWRT logo_ZL) (app (app logo_DIVA logo_UA) 2)) $0)))))) $0))"
+      },
+      {
+       "name": "fn_5",
+       "arity": 1,
+       "body": "(app (app (app logo_FWRT #0) logo_ZA))"
+      },
+      {
+       "name": "fn_6",
+       "arity": 0,
+       "body": "(app (app logo_MULL logo_UL))"
+      },
+      {
+       "name": "fn_7",
+       "arity": 2,
+       "body": "(lam (app (app (app logo_forLoop #1) (lam (lam (app (app logo_GETSET (lam (#0 $0))) (fn_3 logo_UL $0))))) $0))"
+      },
+      {
+       "name": "fn_8",
+       "arity": 3,
+       "body": "(fn_1 #2 (lam (fn_3 logo_UL (#1 (fn_3 logo_UL (#0 $0))))))"
+      },
+      {
+       "name": "fn_9",
+       "arity": 1,
+       "body": "(fn_0 #0 1)"
+      }
+     ],
+     "null1_panics": 0,
+     "null1_totals": [
+      400678,
+      400476,
+      401183,
+      403506,
+      401284
+     ],
+     "spec1": 0.8201316073411001,
+     "null2_panics": 0,
+     "null2_totals": [
+      398775,
+      398775,
+      398775,
+      398775,
+      398775
+     ],
+     "spec2": 0.8132408112752808,
+     "null3_panics": 0,
+     "null3_totals": [
+      398775,
+      398775,
+      398775,
+      398775,
+      398775
+     ],
+     "spec3": 0.8132408112752808,
+     "learned_gain": 0.7764625132270317
+    },
+    {
+     "seed": 94008,
+     "orig": 396138,
+     "learned_total": 87284,
+     "n_abstractions": 10,
+     "abstractions": [
+      {
+       "name": "fn_0",
+       "arity": 2,
+       "body": "(app (app (app logo_forLoop #0) (lam (lam (app (app (app logo_FWRT (app (app logo_MULL logo_UL) #1)) (app (app logo_DIVA logo_UA) #0)) $0)))))"
+      },
+      {
+       "name": "fn_1",
+       "arity": 2,
+       "body": "(lam (app (app (app logo_forLoop #0) (lam (lam (app (app logo_GETSET #1) (app (app (app logo_FWRT logo_ZL) (app (app logo_DIVA logo_UA) #0)) $0))))) $0))"
+      },
+      {
+       "name": "fn_2",
+       "arity": 1,
+       "body": "(app (app (app logo_forLoop logo_IFTY) (lam (lam (app (app (app logo_FWRT (app (app logo_MULL logo_epsL) #0)) logo_epsA) $0)))))"
+      },
+      {
+       "name": "fn_3",
+       "arity": 1,
+       "body": "(app (app logo_PT (lam (app (app (app logo_FWRT #0) logo_ZA) $0))))"
+      },
+      {
+       "name": "fn_4",
+       "arity": 1,
+       "body": "(app (app (app logo_FWRT (app (app logo_MULL logo_UL) #0)) logo_ZA))"
+      },
+      {
+       "name": "fn_5",
+       "arity": 1,
+       "body": "(lam (app (app (app logo_forLoop #0) (lam (lam (app (app (app logo_FWRT logo_UL) (app (app logo_DIVA logo_UA) 4)) (app (app (app logo_FWRT logo_UL) (app (app logo_DIVA logo_UA) 4)) (app (app (app logo_FWRT logo_ZL) (app (app logo_DIVA logo_UA) 2)) $0)))))) $0))"
+      },
+      {
+       "name": "fn_6",
+       "arity": 2,
+       "body": "(lam (app (app (app logo_forLoop #1) (lam (lam (app (app logo_GETSET (lam (#0 $0))) (fn_3 logo_UL $0))))) $0))"
+      },
+      {
+       "name": "fn_7",
+       "arity": 1,
+       "body": "(fn_3 logo_UL (app (app (app logo_FWRT logo_UL) logo_ZA) #0))"
+      },
+      {
+       "name": "fn_8",
+       "arity": 1,
+       "body": "(fn_3 (app (app logo_MULL logo_UL) #0))"
+      },
+      {
+       "name": "fn_9",
+       "arity": 1,
+       "body": "(fn_0 #0 1)"
+      }
+     ],
+     "null1_panics": 0,
+     "null1_totals": [
+      408652,
+      408955,
+      410066,
+      415621,
+      411783
+     ],
+     "spec1": 0.8172187470023073,
+     "null2_panics": 0,
+     "null2_totals": [
+      410889,
+      410889,
+      410889,
+      410889,
+      410889
+     ],
+     "spec2": 0.8168996662779132,
+     "null3_panics": 0,
+     "null3_totals": [
+      410889,
+      410889,
+      410889,
+      410889,
+      410889
+     ],
+     "spec3": 0.8168996662779132,
+     "learned_gain": 0.7796626428163923
+    },
+    {
+     "seed": 94009,
+     "orig": 384216,
+     "learned_total": 82236,
+     "n_abstractions": 10,
+     "abstractions": [
+      {
+       "name": "fn_0",
+       "arity": 2,
+       "body": "(app (app (app logo_forLoop #0) (lam (lam (app (app (app logo_FWRT (app (app logo_MULL logo_UL) #1)) (app (app logo_DIVA logo_UA) #0)) $0)))))"
+      },
+      {
+       "name": "fn_1",
+       "arity": 2,
+       "body": "(lam (app (app (app logo_forLoop #0) (lam (lam (app (app logo_GETSET #1) (app (app (app logo_FWRT logo_ZL) (app (app logo_DIVA logo_UA) #0)) $0))))) $0))"
+      },
+      {
+       "name": "fn_2",
+       "arity": 1,
+       "body": "(app (app (app logo_forLoop logo_IFTY) (lam (lam (app (app (app logo_FWRT (app (app logo_MULL logo_epsL) #0)) logo_epsA) $0)))))"
+      },
+      {
+       "name": "fn_3",
+       "arity": 1,
+       "body": "(app (app logo_PT (lam (app (app (app logo_FWRT #0) logo_ZA) $0))))"
+      },
+      {
+       "name": "fn_4",
+       "arity": 1,
+       "body": "(lam (app (app (app logo_forLoop #0) (lam (lam (app (app (app logo_FWRT logo_UL) (app (app logo_DIVA logo_UA) 4)) (app (app (app logo_FWRT logo_UL) (app (app logo_DIVA logo_UA) 4)) (app (app (app logo_FWRT logo_ZL) (app (app logo_DIVA logo_UA) 2)) $0)))))) $0))"
+      },
+      {
+       "name": "fn_5",
+       "arity": 1,
+       "body": "(app (app (app logo_FWRT #0) logo_ZA))"
+      },
+      {
+       "name": "fn_6",
+       "arity": 0,
+       "body": "(app (app logo_MULL logo_UL))"
+      },
+      {
+       "name": "fn_7",
+       "arity": 2,
+       "body": "(lam (app (app (app logo_forLoop #1) (lam (lam (app (app logo_GETSET (lam (#0 $0))) (fn_3 logo_UL $0))))) $0))"
+      },
+      {
+       "name": "fn_8",
+       "arity": 2,
+       "body": "(fn_1 #1 (lam (fn_3 logo_UL (fn_5 logo_UL (fn_3 logo_UL (#0 $0))))))"
+      },
+      {
+       "name": "fn_9",
+       "arity": 1,
+       "body": "(fn_0 #0 1)"
+      }
+     ],
+     "null1_panics": 0,
+     "null1_totals": [
+      398851,
+      397942,
+      401073,
+      402386,
+      400568
+     ],
+     "spec1": 0.8274720469735773,
+     "null2_panics": 0,
+     "null2_totals": [
+      398463,
+      398463,
+      398463,
+      398463,
+      398463
+     ],
+     "spec2": 0.8230448497720032,
+     "null3_panics": 0,
+     "null3_totals": [
+      398463,
+      398463,
+      398463,
+      398463,
+      398463
+     ],
+     "spec3": 0.8230448497720032,
+     "learned_gain": 0.7859641451683428
+    },
+    {
+     "seed": 94010,
+     "orig": 390286,
+     "learned_total": 82938,
+     "n_abstractions": 10,
+     "abstractions": [
+      {
+       "name": "fn_0",
+       "arity": 2,
+       "body": "(app (app (app logo_forLoop #0) (lam (lam (app (app (app logo_FWRT (app (app logo_MULL logo_UL) #1)) (app (app logo_DIVA logo_UA) #0)) $0)))))"
+      },
+      {
+       "name": "fn_1",
+       "arity": 2,
+       "body": "(lam (app (app (app logo_forLoop #0) (lam (lam (app (app logo_GETSET #1) (app (app (app logo_FWRT logo_ZL) (app (app logo_DIVA logo_UA) #0)) $0))))) $0))"
+      },
+      {
+       "name": "fn_2",
+       "arity": 1,
+       "body": "(app (app (app logo_forLoop logo_IFTY) (lam (lam (app (app (app logo_FWRT (app (app logo_MULL logo_epsL) #0)) logo_epsA) $0)))))"
+      },
+      {
+       "name": "fn_3",
+       "arity": 1,
+       "body": "(app (app logo_PT (lam (app (app (app logo_FWRT #0) logo_ZA) $0))))"
+      },
+      {
+       "name": "fn_4",
+       "arity": 1,
+       "body": "(app (app (app logo_FWRT (app (app logo_MULL logo_UL) #0)) logo_ZA))"
+      },
+      {
+       "name": "fn_5",
+       "arity": 3,
+       "body": "(app (app (app #2 #1) #0))"
+      },
+      {
+       "name": "fn_6",
+       "arity": 2,
+       "body": "(lam (fn_5 (lam (lam (app (app logo_GETSET (lam (#1 $0))) (fn_3 logo_UL $0)))) #0 logo_forLoop $0))"
+      },
+      {
+       "name": "fn_7",
+       "arity": 2,
+       "body": "(fn_1 #1 (lam (fn_3 logo_UL (fn_5 logo_ZA logo_UL logo_FWRT (fn_3 logo_UL (#0 $0))))))"
+      },
+      {
+       "name": "fn_8",
+       "arity": 1,
+       "body": "(fn_3 (app (app logo_MULL logo_UL) #0))"
+      },
+      {
+       "name": "fn_9",
+       "arity": 1,
+       "body": "(lam (fn_5 (lam (lam (fn_5 (app (app logo_DIVA logo_UA) 4) logo_UL logo_FWRT (fn_5 (app (app logo_DIVA logo_UA) 4) logo_UL logo_FWRT (fn_5 (app (app logo_DIVA logo_UA) 2) logo_ZL logo_FWRT $0))))) #0 logo_forLoop $0))"
+      }
+     ],
+     "null1_panics": 0,
+     "null1_totals": [
+      404921,
+      401689,
+      407446,
+      404820,
+      405830
+     ],
+     "spec1": 0.8250441983571023,
+     "null2_panics": 0,
+     "null2_totals": [
+      404634,
+      404634,
+      404634,
+      404634,
+      404634
+     ],
+     "spec2": 0.8242570832671425,
+     "null3_panics": 0,
+     "null3_totals": [
+      404634,
+      404634,
+      404634,
+      404634,
+      404634
+     ],
+     "spec3": 0.8242570832671425,
+     "learned_gain": 0.7874942990524897
+    },
+    {
+     "seed": 94011,
+     "orig": 418793,
+     "learned_total": 83942,
+     "n_abstractions": 10,
+     "abstractions": [
+      {
+       "name": "fn_0",
+       "arity": 2,
+       "body": "(app (app (app logo_forLoop #0) (lam (lam (app (app (app logo_FWRT (app (app logo_MULL logo_UL) #1)) (app (app logo_DIVA logo_UA) #0)) $0)))))"
+      },
+      {
+       "name": "fn_1",
+       "arity": 2,
+       "body": "(lam (app (app (app logo_forLoop #0) (lam (lam (app (app logo_GETSET #1) (app (app (app logo_FWRT logo_ZL) (app (app logo_DIVA logo_UA) #0)) $0))))) $0))"
+      },
+      {
+       "name": "fn_2",
+       "arity": 1,
+       "body": "(app (app (app logo_forLoop logo_IFTY) (lam (lam (app (app (app logo_FWRT (app (app logo_MULL logo_epsL) #0)) logo_epsA) $0)))))"
+      },
+      {
+       "name": "fn_3",
+       "arity": 1,
+       "body": "(app (app logo_PT (lam (app (app (app logo_FWRT #0) logo_ZA) $0))))"
+      },
+      {
+       "name": "fn_4",
+       "arity": 2,
+       "body": "(app (app (app logo_FWRT #1) #0))"
+      },
+      {
+       "name": "fn_5",
+       "arity": 0,
+       "body": "(app (app logo_MULL logo_UL))"
+      },
+      {
+       "name": "fn_6",
+       "arity": 1,
+       "body": "(lam (app (app (app logo_forLoop #0) (lam (lam (fn_4 (app (app logo_DIVA logo_UA) 4) logo_UL (fn_4 (app (app logo_DIVA logo_UA) 4) logo_UL (fn_4 (app (app logo_DIVA logo_UA) 2) logo_ZL $0)))))) $0))"
+      },
+      {
+       "name": "fn_7",
+       "arity": 2,
+       "body": "(lam (app (app (app logo_forLoop #1) (lam (lam (app (app logo_GETSET #0) (fn_3 logo_UL $0))))) $0))"
+      },
+      {
+       "name": "fn_8",
+       "arity": 2,
+       "body": "(fn_1 #1 (lam (fn_3 logo_UL (fn_4 logo_ZA logo_UL (fn_3 logo_UL (#0 $0))))))"
+      },
+      {
+       "name": "fn_9",
+       "arity": 1,
+       "body": "(fn_0 #0 1)"
+      }
+     ],
+     "null1_panics": 0,
+     "null1_totals": [
+      434539,
+      432216,
+      431812,
+      432721,
+      436559
+     ],
+     "spec1": 0.8348453770717276,
+     "null2_panics": 0,
+     "null2_totals": [
+      432130,
+      432130,
+      432130,
+      432130,
+      432130
+     ],
+     "spec2": 0.8314083568732047,
+     "null3_panics": 0,
+     "null3_totals": [
+      432130,
+      432130,
+      432130,
+      432130,
+      432130
+     ],
+     "spec3": 0.8314083568732047,
+     "learned_gain": 0.7995620748197797
+    },
+    {
+     "seed": 94012,
+     "orig": 376126,
+     "learned_total": 82739,
+     "n_abstractions": 10,
+     "abstractions": [
+      {
+       "name": "fn_0",
+       "arity": 2,
+       "body": "(app (app (app logo_forLoop #0) (lam (lam (app (app (app logo_FWRT (app (app logo_MULL logo_UL) #1)) (app (app logo_DIVA logo_UA) #0)) $0)))))"
+      },
+      {
+       "name": "fn_1",
+       "arity": 2,
+       "body": "(lam (app (app (app logo_forLoop #0) (lam (lam (app (app logo_GETSET #1) (app (app (app logo_FWRT logo_ZL) (app (app logo_DIVA logo_UA) #0)) $0))))) $0))"
+      },
+      {
+       "name": "fn_2",
+       "arity": 1,
+       "body": "(app (app (app logo_forLoop logo_IFTY) (lam (lam (app (app (app logo_FWRT (app (app logo_MULL logo_epsL) #0)) logo_epsA) $0)))))"
+      },
+      {
+       "name": "fn_3",
+       "arity": 1,
+       "body": "(app (app logo_PT (lam (app (app (app logo_FWRT #0) logo_ZA) $0))))"
+      },
+      {
+       "name": "fn_4",
+       "arity": 1,
+       "body": "(app (app (app logo_FWRT (app (app logo_MULL logo_UL) #0)) logo_ZA))"
+      },
+      {
+       "name": "fn_5",
+       "arity": 3,
+       "body": "(app (app (app #2 #1) #0))"
+      },
+      {
+       "name": "fn_6",
+       "arity": 1,
+       "body": "(fn_3 logo_UL (fn_5 logo_ZA logo_UL logo_FWRT #0))"
+      },
+      {
+       "name": "fn_7",
+       "arity": 1,
+       "body": "(fn_3 (app (app logo_MULL logo_UL) #0))"
+      },
+      {
+       "name": "fn_8",
+       "arity": 2,
+       "body": "(lam (fn_5 (lam (lam (app (app logo_GETSET #1) (fn_3 logo_UL $0)))) #0 logo_forLoop $0))"
+      },
+      {
+       "name": "fn_9",
+       "arity": 1,
+       "body": "(fn_0 #0 1)"
+      }
+     ],
+     "null1_panics": 0,
+     "null1_totals": [
+      387226,
+      388236,
+      393185,
+      386620,
+      389549
+     ],
+     "spec1": 0.8141532358837198,
+     "null2_panics": 0,
+     "null2_totals": [
+      387237,
+      387237,
+      387237,
+      387237,
+      387237
+     ],
+     "spec2": 0.809563816380681,
+     "null3_panics": 0,
+     "null3_totals": [
+      387237,
+      387237,
+      387237,
+      387237,
+      387237
+     ],
+     "spec3": 0.809563816380681,
+     "learned_gain": 0.7800231837203491
+    },
+    {
+     "seed": 94013,
+     "orig": 384007,
+     "learned_total": 83431,
+     "n_abstractions": 10,
+     "abstractions": [
+      {
+       "name": "fn_0",
+       "arity": 2,
+       "body": "(app (app (app logo_forLoop #0) (lam (lam (app (app (app logo_FWRT (app (app logo_MULL logo_UL) #1)) (app (app logo_DIVA logo_UA) #0)) $0)))))"
+      },
+      {
+       "name": "fn_1",
+       "arity": 2,
+       "body": "(lam (app (app (app logo_forLoop #0) (lam (lam (app (app logo_GETSET #1) (app (app (app logo_FWRT logo_ZL) (app (app logo_DIVA logo_UA) #0)) $0))))) $0))"
+      },
+      {
+       "name": "fn_2",
+       "arity": 1,
+       "body": "(app (app (app logo_forLoop logo_IFTY) (lam (lam (app (app (app logo_FWRT (app (app logo_MULL logo_epsL) #0)) logo_epsA) $0)))))"
+      },
+      {
+       "name": "fn_3",
+       "arity": 1,
+       "body": "(app (app logo_PT (lam (app (app (app logo_FWRT #0) logo_ZA) $0))))"
+      },
+      {
+       "name": "fn_4",
+       "arity": 1,
+       "body": "(lam (app (app (app logo_forLoop #0) (lam (lam (app (app (app logo_FWRT logo_UL) (app (app logo_DIVA logo_UA) 4)) (app (app (app logo_FWRT logo_UL) (app (app logo_DIVA logo_UA) 4)) (app (app (app logo_FWRT logo_ZL) (app (app logo_DIVA logo_UA) 2)) $0)))))) $0))"
+      },
+      {
+       "name": "fn_5",
+       "arity": 1,
+       "body": "(app (app (app logo_FWRT #0) logo_ZA))"
+      },
+      {
+       "name": "fn_6",
+       "arity": 0,
+       "body": "(app (app logo_MULL logo_UL))"
+      },
+      {
+       "name": "fn_7",
+       "arity": 2,
+       "body": "(lam (app (app (app logo_forLoop #1) (lam (lam (app (app logo_GETSET (lam (#0 $0))) (fn_3 logo_UL $0))))) $0))"
+      },
+      {
+       "name": "fn_8",
+       "arity": 3,
+       "body": "(fn_1 #2 (lam (fn_3 logo_UL (#1 (fn_3 logo_UL (#0 $0))))))"
+      },
+      {
+       "name": "fn_9",
+       "arity": 1,
+       "body": "(lam (app (app (app logo_forLoop #0) (lam (lam (app (app logo_GETSET (lam (fn_0 4 4 $0))) $0)))) $0))"
+      }
+     ],
+     "null1_panics": 0,
+     "null1_totals": [
+      399147,
+      403995,
+      399248,
+      399753,
+      400763
+     ],
+     "spec1": 0.8258969237539941,
+     "null2_panics": 0,
+     "null2_totals": [
+      399268,
+      399268,
+      399268,
+      399268,
+      399268
+     ],
+     "spec2": 0.8224771944261433,
+     "null3_panics": 0,
+     "null3_totals": [
+      399268,
+      399268,
+      399268,
+      399268,
+      399268
+     ],
+     "spec3": 0.8224771944261433,
+     "learned_gain": 0.7827357313798967
+    },
+    {
+     "seed": 94014,
+     "orig": 375726,
+     "learned_total": 80516,
+     "n_abstractions": 10,
+     "abstractions": [
+      {
+       "name": "fn_0",
+       "arity": 2,
+       "body": "(app (app (app logo_forLoop #0) (lam (lam (app (app (app logo_FWRT (app (app logo_MULL logo_UL) #1)) (app (app logo_DIVA logo_UA) #0)) $0)))))"
+      },
+      {
+       "name": "fn_1",
+       "arity": 1,
+       "body": "(app (app (app logo_forLoop logo_IFTY) (lam (lam (app (app (app logo_FWRT (app (app logo_MULL logo_epsL) #0)) logo_epsA) $0)))))"
+      },
+      {
+       "name": "fn_2",
+       "arity": 2,
+       "body": "(lam (app (app (app logo_forLoop #0) (lam (lam (app (app logo_GETSET #1) (app (app (app logo_FWRT logo_ZL) (app (app logo_DIVA logo_UA) #0)) $0))))) $0))"
+      },
+      {
+       "name": "fn_3",
+       "arity": 1,
+       "body": "(app (app logo_PT (lam (app (app (app logo_FWRT #0) logo_ZA) $0))))"
+      },
+      {
+       "name": "fn_4",
+       "arity": 2,
+       "body": "(app (app (app logo_FWRT #1) #0))"
+      },
+      {
+       "name": "fn_5",
+       "arity": 0,
+       "body": "(app (app logo_MULL logo_UL))"
+      },
+      {
+       "name": "fn_6",
+       "arity": 1,
+       "body": "(lam (app (app (app logo_forLoop #0) (lam (lam (fn_4 (app (app logo_DIVA logo_UA) 4) logo_UL (fn_4 (app (app logo_DIVA logo_UA) 4) logo_UL (fn_4 (app (app logo_DIVA logo_UA) 2) logo_ZL $0)))))) $0))"
+      },
+      {
+       "name": "fn_7",
+       "arity": 2,
+       "body": "(lam (app (app (app logo_forLoop #1) (lam (lam (app (app logo_GETSET #0) (fn_3 logo_UL $0))))) $0))"
+      },
+      {
+       "name": "fn_8",
+       "arity": 2,
+       "body": "(fn_2 #1 (lam (fn_3 logo_UL (fn_4 logo_ZA logo_UL (fn_3 logo_UL (#0 $0))))))"
+      },
+      {
+       "name": "fn_9",
+       "arity": 3,
+       "body": "(fn_4 logo_ZA (fn_5 #2) (fn_0 #1 1 #0))"
+      }
+     ],
+     "null1_panics": 0,
+     "null1_totals": [
+      389654,
+      385008,
+      396118,
+      389654,
+      389553
+     ],
+     "spec1": 0.8236890712913134,
+     "null2_panics": 0,
+     "null2_totals": [
+      341694,
+      389568,
+      389568,
+      389568,
+      389568
+     ],
+     "spec2": 0.797062753176517,
+     "null3_panics": 0,
+     "null3_totals": [
+      389568,
+      389568,
+      389568,
+      389568,
+      389568
+     ],
+     "spec3": 0.8225462171901865,
+     "learned_gain": 0.7857055407397944
+    },
+    {
+     "seed": 94015,
+     "orig": 392303,
+     "learned_total": 85156,
+     "n_abstractions": 10,
+     "abstractions": [
+      {
+       "name": "fn_0",
+       "arity": 2,
+       "body": "(app (app (app logo_forLoop #0) (lam (lam (app (app (app logo_FWRT (app (app logo_MULL logo_UL) #1)) (app (app logo_DIVA logo_UA) #0)) $0)))))"
+      },
+      {
+       "name": "fn_1",
+       "arity": 1,
+       "body": "(app (app (app logo_forLoop logo_IFTY) (lam (lam (app (app (app logo_FWRT (app (app logo_MULL logo_epsL) #0)) logo_epsA) $0)))))"
+      },
+      {
+       "name": "fn_2",
+       "arity": 2,
+       "body": "(lam (app (app (app logo_forLoop #0) (lam (lam (app (app logo_GETSET #1) (app (app (app logo_FWRT logo_ZL) (app (app logo_DIVA logo_UA) #0)) $0))))) $0))"
+      },
+      {
+       "name": "fn_3",
+       "arity": 1,
+       "body": "(app (app logo_PT (lam (app (app (app logo_FWRT #0) logo_ZA) $0))))"
+      },
+      {
+       "name": "fn_4",
+       "arity": 1,
+       "body": "(app (app (app logo_FWRT #0) logo_ZA))"
+      },
+      {
+       "name": "fn_5",
+       "arity": 0,
+       "body": "(app (app logo_MULL logo_UL))"
+      },
+      {
+       "name": "fn_6",
+       "arity": 2,
+       "body": "(lam (app (app (app logo_forLoop #1) (lam (lam (app (app logo_GETSET (lam (#0 $0))) (fn_3 logo_UL $0))))) $0))"
+      },
+      {
+       "name": "fn_7",
+       "arity": 1,
+       "body": "(lam (app (app (app logo_forLoop #0) (lam (lam (app (app (app logo_FWRT logo_UL) (app (app logo_DIVA logo_UA) 4)) (app (app (app logo_FWRT logo_UL) (app (app logo_DIVA logo_UA) 4)) (app (app (app logo_FWRT logo_ZL) (app (app logo_DIVA logo_UA) 2)) $0)))))) $0))"
+      },
+      {
+       "name": "fn_8",
+       "arity": 3,
+       "body": "(fn_2 #2 (lam (fn_3 logo_UL (#1 (fn_3 logo_UL (#0 $0))))))"
+      },
+      {
+       "name": "fn_9",
+       "arity": 1,
+       "body": "(fn_0 #0 1)"
+      }
+     ],
+     "null1_panics": 0,
+     "null1_totals": [
+      404514,
+      410574,
+      413705,
+      408958,
+      407948
+     ],
+     "spec1": 0.8258509366484579,
+     "null2_panics": 0,
+     "null2_totals": [
+      406449,
+      406449,
+      406449,
+      406449,
+      406449
+     ],
+     "spec2": 0.8189919526488454,
+     "null3_panics": 0,
+     "null3_totals": [
+      406449,
+      406449,
+      406449,
+      406449,
+      406449
+     ],
+     "spec3": 0.8189919526488454,
+     "learned_gain": 0.7829330899840174
+    },
+    {
+     "seed": 94016,
+     "orig": 386638,
+     "learned_total": 84446,
+     "n_abstractions": 10,
+     "abstractions": [
+      {
+       "name": "fn_0",
+       "arity": 2,
+       "body": "(app (app (app logo_forLoop #0) (lam (lam (app (app (app logo_FWRT (app (app logo_MULL logo_UL) #1)) (app (app logo_DIVA logo_UA) #0)) $0)))))"
+      },
+      {
+       "name": "fn_1",
+       "arity": 2,
+       "body": "(lam (app (app (app logo_forLoop #0) (lam (lam (app (app logo_GETSET #1) (app (app (app logo_FWRT logo_ZL) (app (app logo_DIVA logo_UA) #0)) $0))))) $0))"
+      },
+      {
+       "name": "fn_2",
+       "arity": 1,
+       "body": "(app (app (app logo_forLoop logo_IFTY) (lam (lam (app (app (app logo_FWRT (app (app logo_MULL logo_epsL) #0)) logo_epsA) $0)))))"
+      },
+      {
+       "name": "fn_3",
+       "arity": 1,
+       "body": "(app (app logo_PT (lam (app (app (app logo_FWRT #0) logo_ZA) $0))))"
+      },
+      {
+       "name": "fn_4",
+       "arity": 2,
+       "body": "(app (app (app logo_FWRT #1) #0))"
+      },
+      {
+       "name": "fn_5",
+       "arity": 0,
+       "body": "(app (app logo_MULL logo_UL))"
+      },
+      {
+       "name": "fn_6",
+       "arity": 2,
+       "body": "(lam (app (app (app logo_forLoop #1) (lam (lam (app (app logo_GETSET (lam (#0 $0))) (fn_3 logo_UL $0))))) $0))"
+      },
+      {
+       "name": "fn_7",
+       "arity": 2,
+       "body": "(fn_1 #1 (lam (fn_3 logo_UL (fn_4 logo_ZA logo_UL (fn_3 logo_UL (#0 $0))))))"
+      },
+      {
+       "name": "fn_8",
+       "arity": 1,
+       "body": "(lam (app (app (app logo_forLoop #0) (lam (lam (fn_4 (app (app logo_DIVA logo_UA) 4) logo_UL (fn_4 (app (app logo_DIVA logo_UA) 4) logo_UL (fn_4 (app (app logo_DIVA logo_UA) 2) logo_ZL $0)))))) $0))"
+      },
+      {
+       "name": "fn_9",
+       "arity": 1,
+       "body": "(lam (app (app (app logo_forLoop #0) (lam (lam (app (app logo_GETSET (lam (fn_0 4 4 $0))) $0)))) $0))"
+      }
+     ],
+     "null1_panics": 0,
+     "null1_totals": [
+      407232,
+      404606,
+      403293,
+      407737,
+      405717
+     ],
+     "spec1": 0.830934879654871,
+     "null2_panics": 0,
+     "null2_totals": [
+      401192,
+      401192,
+      401192,
+      401192,
+      401192
+     ],
+     "spec2": 0.819231425778118,
+     "null3_panics": 0,
+     "null3_totals": [
+      401192,
+      401192,
+      401192,
+      401192,
+      401192
+     ],
+     "spec3": 0.819231425778118,
+     "learned_gain": 0.7815889798726458
+    },
+    {
+     "seed": 94017,
+     "orig": 386438,
+     "learned_total": 77367,
+     "n_abstractions": 10,
+     "abstractions": [
+      {
+       "name": "fn_0",
+       "arity": 2,
+       "body": "(app (app (app logo_forLoop #0) (lam (lam (app (app (app logo_FWRT (app (app logo_MULL logo_UL) #1)) (app (app logo_DIVA logo_UA) #0)) $0)))))"
+      },
+      {
+       "name": "fn_1",
+       "arity": 1,
+       "body": "(app (app (app logo_forLoop logo_IFTY) (lam (lam (app (app (app logo_FWRT (app (app logo_MULL logo_epsL) #0)) logo_epsA) $0)))))"
+      },
+      {
+       "name": "fn_2",
+       "arity": 2,
+       "body": "(lam (app (app (app logo_forLoop #0) (lam (lam (app (app logo_GETSET #1) (app (app (app logo_FWRT logo_ZL) (app (app logo_DIVA logo_UA) #0)) $0))))) $0))"
+      },
+      {
+       "name": "fn_3",
+       "arity": 1,
+       "body": "(app (app logo_PT (lam (app (app (app logo_FWRT #0) logo_ZA) $0))))"
+      },
+      {
+       "name": "fn_4",
+       "arity": 2,
+       "body": "(app (app (app logo_FWRT #1) #0))"
+      },
+      {
+       "name": "fn_5",
+       "arity": 0,
+       "body": "(app (app logo_MULL logo_UL))"
+      },
+      {
+       "name": "fn_6",
+       "arity": 2,
+       "body": "(lam (app (app (app logo_forLoop #1) #0) $0))"
+      },
+      {
+       "name": "fn_7",
+       "arity": 0,
+       "body": "(fn_6 (lam (lam (fn_4 (app (app logo_DIVA logo_UA) 4) logo_UL (fn_4 (app (app logo_DIVA logo_UA) 4) logo_UL (fn_4 (app (app logo_DIVA logo_UA) 2) logo_ZL $0))))))"
+      },
+      {
+       "name": "fn_8",
+       "arity": 2,
+       "body": "(fn_2 #1 (lam (fn_3 logo_UL (fn_4 logo_ZA logo_UL (fn_3 logo_UL (#0 $0))))))"
+      },
+      {
+       "name": "fn_9",
+       "arity": 1,
+       "body": "(fn_6 (lam (lam (app (app logo_GETSET #0) (fn_3 logo_UL $0)))))"
+      }
+     ],
+     "null1_panics": 0,
+     "null1_totals": [
+      400467,
+      401578,
+      401477,
+      396326,
+      398548
+     ],
+     "spec1": 0.8340592798844835,
+     "null2_panics": 0,
+     "null2_totals": [
+      399168,
+      399168,
+      399168,
+      399168,
+      399168
+     ],
+     "spec2": 0.832736428612093,
+     "null3_panics": 0,
+     "null3_totals": [
+      399168,
+      399168,
+      399168,
+      399168,
+      399168
+     ],
+     "spec3": 0.832736428612093,
+     "learned_gain": 0.7997945336638737
+    },
+    {
+     "seed": 94018,
+     "orig": 373695,
+     "learned_total": 78501,
+     "n_abstractions": 10,
+     "abstractions": [
+      {
+       "name": "fn_0",
+       "arity": 2,
+       "body": "(app (app (app logo_forLoop #0) (lam (lam (app (app (app logo_FWRT (app (app logo_MULL logo_UL) #1)) (app (app logo_DIVA logo_UA) #0)) $0)))))"
+      },
+      {
+       "name": "fn_1",
+       "arity": 1,
+       "body": "(app (app (app logo_forLoop logo_IFTY) (lam (lam (app (app (app logo_FWRT (app (app logo_MULL logo_epsL) #0)) logo_epsA) $0)))))"
+      },
+      {
+       "name": "fn_2",
+       "arity": 2,
+       "body": "(lam (app (app (app logo_forLoop #0) (lam (lam (app (app logo_GETSET #1) (app (app (app logo_FWRT logo_ZL) (app (app logo_DIVA logo_UA) #0)) $0))))) $0))"
+      },
+      {
+       "name": "fn_3",
+       "arity": 1,
+       "body": "(app (app logo_PT (lam (app (app (app logo_FWRT #0) logo_ZA) $0))))"
+      },
+      {
+       "name": "fn_4",
+       "arity": 1,
+       "body": "(app (app (app logo_FWRT (app (app logo_MULL logo_UL) #0)) logo_ZA))"
+      },
+      {
+       "name": "fn_5",
+       "arity": 3,
+       "body": "(app (app (app #2 #1) #0))"
+      },
+      {
+       "name": "fn_6",
+       "arity": 2,
+       "body": "(lam (fn_5 (lam (lam (app (app logo_GETSET (lam (#1 $0))) (fn_3 logo_UL $0)))) #0 logo_forLoop $0))"
+      },
+      {
+       "name": "fn_7",
+       "arity": 1,
+       "body": "(fn_3 logo_UL (fn_5 logo_ZA logo_UL logo_FWRT #0))"
+      },
+      {
+       "name": "fn_8",
+       "arity": 2,
+       "body": "(fn_5 (app (app logo_DIVA logo_UA) #1) #0 logo_FWRT)"
+      },
+      {
+       "name": "fn_9",
+       "arity": 1,
+       "body": "(fn_3 (app (app logo_MULL logo_UL) #0))"
+      }
+     ],
+     "null1_panics": 0,
+     "null1_totals": [
+      385704,
+      383684,
+      386209,
+      388835,
+      389946
+     ],
+     "spec1": 0.8252039765049036,
+     "null2_panics": 0,
+     "null2_totals": [
+      308653,
+      385413,
+      385413,
+      385413,
+      385413
+     ],
+     "spec2": 0.7802084587698525,
+     "null3_panics": 0,
+     "null3_totals": [
+      385413,
+      385413,
+      385413,
+      385413,
+      308653
+     ],
+     "spec3": 0.7802084587698525,
+     "learned_gain": 0.7899329667242002
+    },
+    {
+     "seed": 94019,
+     "orig": 379764,
+     "learned_total": 82320,
+     "n_abstractions": 10,
+     "abstractions": [
+      {
+       "name": "fn_0",
+       "arity": 2,
+       "body": "(app (app (app logo_forLoop #0) (lam (lam (app (app (app logo_FWRT (app (app logo_MULL logo_UL) #1)) (app (app logo_DIVA logo_UA) #0)) $0)))))"
+      },
+      {
+       "name": "fn_1",
+       "arity": 2,
+       "body": "(lam (app (app (app logo_forLoop #0) (lam (lam (app (app logo_GETSET #1) (app (app (app logo_FWRT logo_ZL) (app (app logo_DIVA logo_UA) #0)) $0))))) $0))"
+      },
+      {
+       "name": "fn_2",
+       "arity": 1,
+       "body": "(app (app (app logo_forLoop logo_IFTY) (lam (lam (app (app (app logo_FWRT (app (app logo_MULL logo_epsL) #0)) logo_epsA) $0)))))"
+      },
+      {
+       "name": "fn_3",
+       "arity": 1,
+       "body": "(app (app logo_PT (lam (app (app (app logo_FWRT #0) logo_ZA) $0))))"
+      },
+      {
+       "name": "fn_4",
+       "arity": 2,
+       "body": "(app (app (app logo_FWRT #1) #0))"
+      },
+      {
+       "name": "fn_5",
+       "arity": 0,
+       "body": "(app (app logo_MULL logo_UL))"
+      },
+      {
+       "name": "fn_6",
+       "arity": 2,
+       "body": "(lam (app (app (app logo_forLoop #1) #0) $0))"
+      },
+      {
+       "name": "fn_7",
+       "arity": 2,
+       "body": "(fn_1 #1 (lam (fn_3 logo_UL (fn_4 logo_ZA logo_UL (fn_3 logo_UL (#0 $0))))))"
+      },
+      {
+       "name": "fn_8",
+       "arity": 0,
+       "body": "(fn_6 (lam (lam (fn_4 (app (app logo_DIVA logo_UA) 4) logo_UL (fn_4 (app (app logo_DIVA logo_UA) 4) logo_UL (fn_4 (app (app logo_DIVA logo_UA) 2) logo_ZL $0))))))"
+      },
+      {
+       "name": "fn_9",
+       "arity": 1,
+       "body": "(fn_6 (lam (lam (app (app logo_GETSET (lam (#0 $0))) (fn_3 logo_UL $0)))))"
+      }
+     ],
+     "null1_panics": 0,
+     "null1_totals": [
+      393591,
+      394803,
+      392278,
+      397429,
+      395611
+     ],
+     "spec1": 0.8226751350838942,
+     "null2_panics": 0,
+     "null2_totals": [
+      392596,
+      392596,
+      392596,
+      392596,
+      392596
+     ],
+     "spec2": 0.8170232038845178,
+     "null3_panics": 0,
+     "null3_totals": [
+      392596,
+      392596,
+      392596,
+      392596,
+      392596
+     ],
+     "spec3": 0.8170232038845178,
+     "learned_gain": 0.7832337978323379
+    },
+    {
+     "seed": 94020,
+     "orig": 382801,
+     "learned_total": 94160,
+     "n_abstractions": 10,
+     "abstractions": [
+      {
+       "name": "fn_0",
+       "arity": 2,
+       "body": "(app (app (app logo_forLoop #0) (lam (lam (app (app (app logo_FWRT (app (app logo_MULL logo_UL) #1)) (app (app logo_DIVA logo_UA) #0)) $0)))))"
+      },
+      {
+       "name": "fn_1",
+       "arity": 2,
+       "body": "(lam (app (app (app logo_forLoop #0) (lam (lam (app (app logo_GETSET #1) (app (app (app logo_FWRT logo_ZL) (app (app logo_DIVA logo_UA) #0)) $0))))) $0))"
+      },
+      {
+       "name": "fn_2",
+       "arity": 1,
+       "body": "(app (app (app logo_forLoop logo_IFTY) (lam (lam (app (app (app logo_FWRT (app (app logo_MULL logo_epsL) #0)) logo_epsA) $0)))))"
+      },
+      {
+       "name": "fn_3",
+       "arity": 1,
+       "body": "(app (app logo_PT (lam (app (app (app logo_FWRT #0) logo_ZA) $0))))"
+      },
+      {
+       "name": "fn_4",
+       "arity": 1,
+       "body": "(app (app (app logo_FWRT (app (app logo_MULL logo_UL) #0)) logo_ZA))"
+      },
+      {
+       "name": "fn_5",
+       "arity": 2,
+       "body": "(fn_1 #1 (lam (fn_3 logo_UL (app (app (app logo_FWRT logo_UL) logo_ZA) (fn_3 logo_UL (#0 $0))))))"
+      },
+      {
+       "name": "fn_6",
+       "arity": 2,
+       "body": "(app (app #1 #0))"
+      },
+      {
+       "name": "fn_7",
+       "arity": 1,
+       "body": "(fn_0 #0 1)"
+      },
+      {
+       "name": "fn_8",
+       "arity": 2,
+       "body": "(lam (app (fn_6 #1 logo_forLoop (lam (lam (fn_6 #0 logo_GETSET (fn_3 logo_UL $0))))) $0))"
+      },
+      {
+       "name": "fn_9",
+       "arity": 1,
+       "body": "(fn_3 (fn_6 logo_UL logo_MULL #0))"
+      }
+     ],
+     "null1_panics": 0,
+     "null1_totals": [
+      393295,
+      395719,
+      392083,
+      399355,
+      388649
+     ],
+     "spec1": 0.7828093448031745,
+     "null2_panics": 0,
+     "null2_totals": [
+      320486,
+      394317,
+      394317,
+      320486,
+      320486
+     ],
+     "spec2": 0.6683848788273803,
+     "null3_panics": 0,
+     "null3_totals": [
+      394317,
+      394317,
+      394317,
+      394317,
+      394317
+     ],
+     "spec3": 0.7841071470555198,
+     "learned_gain": 0.7540236310772438
+    },
+    {
+     "seed": 94021,
+     "orig": 380767,
+     "learned_total": 81623,
+     "n_abstractions": 10,
+     "abstractions": [
+      {
+       "name": "fn_0",
+       "arity": 2,
+       "body": "(app (app (app logo_forLoop #0) (lam (lam (app (app (app logo_FWRT (app (app logo_MULL logo_UL) #1)) (app (app logo_DIVA logo_UA) #0)) $0)))))"
+      },
+      {
+       "name": "fn_1",
+       "arity": 1,
+       "body": "(app (app (app logo_forLoop logo_IFTY) (lam (lam (app (app (app logo_FWRT (app (app logo_MULL logo_epsL) #0)) logo_epsA) $0)))))"
+      },
+      {
+       "name": "fn_2",
+       "arity": 2,
+       "body": "(lam (app (app (app logo_forLoop #0) (lam (lam (app (app logo_GETSET #1) (app (app (app logo_FWRT logo_ZL) (app (app logo_DIVA logo_UA) #0)) $0))))) $0))"
+      },
+      {
+       "name": "fn_3",
+       "arity": 1,
+       "body": "(app (app logo_PT (lam (app (app (app logo_FWRT #0) logo_ZA) $0))))"
+      },
+      {
+       "name": "fn_4",
+       "arity": 2,
+       "body": "(app (app (app logo_FWRT #1) #0))"
+      },
+      {
+       "name": "fn_5",
+       "arity": 2,
+       "body": "(lam (app (app (app logo_forLoop #1) (lam (lam (app (app logo_GETSET (lam (#0 $0))) (fn_3 logo_UL $0))))) $0))"
+      },
+      {
+       "name": "fn_6",
+       "arity": 0,
+       "body": "(app (app logo_MULL logo_UL))"
+      },
+      {
+       "name": "fn_7",
+       "arity": 1,
+       "body": "(lam (app (app (app logo_forLoop #0) (lam (lam (fn_4 (app (app logo_DIVA logo_UA) 4) logo_UL (fn_4 (app (app logo_DIVA logo_UA) 4) logo_UL (fn_4 (app (app logo_DIVA logo_UA) 2) logo_ZL $0)))))) $0))"
+      },
+      {
+       "name": "fn_8",
+       "arity": 2,
+       "body": "(fn_2 #1 (lam (fn_3 logo_UL (fn_4 logo_ZA logo_UL (fn_3 logo_UL (#0 $0))))))"
+      },
+      {
+       "name": "fn_9",
+       "arity": 1,
+       "body": "(fn_0 #0 1)"
+      }
+     ],
+     "null1_panics": 0,
+     "null1_totals": [
+      399341,
+      390352,
+      398836,
+      398634,
+      394392
+     ],
+     "spec1": 0.8264581752095114,
+     "null2_panics": 0,
+     "null2_totals": [
+      394206,
+      394206,
+      394206,
+      394206,
+      394206
+     ],
+     "spec2": 0.8209298599931192,
+     "null3_panics": 0,
+     "null3_totals": [
+      394206,
+      394206,
+      394206,
+      394206,
+      394206
+     ],
+     "spec3": 0.8209298599931192,
+     "learned_gain": 0.785635309782623
+    },
+    {
+     "seed": 94022,
+     "orig": 382204,
+     "learned_total": 78188,
+     "n_abstractions": 10,
+     "abstractions": [
+      {
+       "name": "fn_0",
+       "arity": 2,
+       "body": "(app (app (app logo_forLoop #0) (lam (lam (app (app (app logo_FWRT (app (app logo_MULL logo_UL) #1)) (app (app logo_DIVA logo_UA) #0)) $0)))))"
+      },
+      {
+       "name": "fn_1",
+       "arity": 1,
+       "body": "(app (app (app logo_forLoop logo_IFTY) (lam (lam (app (app (app logo_FWRT (app (app logo_MULL logo_epsL) #0)) logo_epsA) $0)))))"
+      },
+      {
+       "name": "fn_2",
+       "arity": 2,
+       "body": "(lam (app (app (app logo_forLoop #0) (lam (lam (app (app logo_GETSET #1) (app (app (app logo_FWRT logo_ZL) (app (app logo_DIVA logo_UA) #0)) $0))))) $0))"
+      },
+      {
+       "name": "fn_3",
+       "arity": 1,
+       "body": "(app (app logo_PT (lam (app (app (app logo_FWRT #0) logo_ZA) $0))))"
+      },
+      {
+       "name": "fn_4",
+       "arity": 1,
+       "body": "(lam (app (app (app logo_forLoop #0) (lam (lam (app (app (app logo_FWRT logo_UL) (app (app logo_DIVA logo_UA) 4)) (app (app (app logo_FWRT logo_UL) (app (app logo_DIVA logo_UA) 4)) (app (app (app logo_FWRT logo_ZL) (app (app logo_DIVA logo_UA) 2)) $0)))))) $0))"
+      },
+      {
+       "name": "fn_5",
+       "arity": 1,
+       "body": "(app (app (app logo_FWRT #0) logo_ZA))"
+      },
+      {
+       "name": "fn_6",
+       "arity": 0,
+       "body": "(app (app logo_MULL logo_UL))"
+      },
+      {
+       "name": "fn_7",
+       "arity": 2,
+       "body": "(lam (app (app (app logo_forLoop #1) (lam (lam (app (app logo_GETSET #0) (fn_3 logo_UL $0))))) $0))"
+      },
+      {
+       "name": "fn_8",
+       "arity": 3,
+       "body": "(fn_2 #2 (lam (fn_3 logo_UL (#1 (fn_3 logo_UL (#0 $0))))))"
+      },
+      {
+       "name": "fn_9",
+       "arity": 1,
+       "body": "(fn_0 #0 1)"
+      }
+     ],
+     "null1_panics": 1,
+     "null1_totals": [
+      392193,
+      394415,
+      384820,
+      396536,
+      394415
+     ],
+     "spec1": 0.8223037958786407,
+     "null2_panics": 0,
+     "null2_totals": [
+      396248,
+      396248,
+      396248,
+      396248,
+      396248
+     ],
+     "spec2": 0.8321733943129846,
+     "null3_panics": 0,
+     "null3_totals": [
+      396248,
+      396248,
+      396248,
+      396248,
+      396248
+     ],
+     "spec3": 0.8321733943129846,
+     "learned_gain": 0.7954286192713839
+    },
+    {
+     "seed": 94023,
+     "orig": 400187,
+     "learned_total": 80811,
+     "n_abstractions": 10,
+     "abstractions": [
+      {
+       "name": "fn_0",
+       "arity": 2,
+       "body": "(app (app (app logo_forLoop #0) (lam (lam (app (app (app logo_FWRT (app (app logo_MULL logo_UL) #1)) (app (app logo_DIVA logo_UA) #0)) $0)))))"
+      },
+      {
+       "name": "fn_1",
+       "arity": 1,
+       "body": "(app (app (app logo_forLoop logo_IFTY) (lam (lam (app (app (app logo_FWRT (app (app logo_MULL logo_epsL) #0)) logo_epsA) $0)))))"
+      },
+      {
+       "name": "fn_2",
+       "arity": 2,
+       "body": "(lam (app (app (app logo_forLoop #0) (lam (lam (app (app logo_GETSET #1) (app (app (app logo_FWRT logo_ZL) (app (app logo_DIVA logo_UA) #0)) $0))))) $0))"
+      },
+      {
+       "name": "fn_3",
+       "arity": 1,
+       "body": "(app (app logo_PT (lam (app (app (app logo_FWRT #0) logo_ZA) $0))))"
+      },
+      {
+       "name": "fn_4",
+       "arity": 2,
+       "body": "(app (app (app logo_FWRT #1) #0))"
+      },
+      {
+       "name": "fn_5",
+       "arity": 0,
+       "body": "(app (app logo_MULL logo_UL))"
+      },
+      {
+       "name": "fn_6",
+       "arity": 2,
+       "body": "(lam (app (app (app logo_forLoop #1) (lam (lam (app (app logo_GETSET #0) (fn_3 logo_UL $0))))) $0))"
+      },
+      {
+       "name": "fn_7",
+       "arity": 1,
+       "body": "(lam (app (app (app logo_forLoop #0) (lam (lam (fn_4 (app (app logo_DIVA logo_UA) 4) logo_UL (fn_4 (app (app logo_DIVA logo_UA) 4) logo_UL (fn_4 (app (app logo_DIVA logo_UA) 2) logo_ZL $0)))))) $0))"
+      },
+      {
+       "name": "fn_8",
+       "arity": 1,
+       "body": "(lam (app (app (app logo_forLoop #0) (lam (lam (app (app logo_GETSET (lam (fn_0 4 4 $0))) $0)))) $0))"
+      },
+      {
+       "name": "fn_9",
+       "arity": 1,
+       "body": "(fn_0 #0 1)"
+      }
+     ],
+     "null1_panics": 0,
+     "null1_totals": [
+      417145,
+      414014,
+      416539,
+      411388,
+      417145
+     ],
+     "spec1": 0.8356973115068705,
+     "null2_panics": 0,
+     "null2_totals": [
+      413830,
+      413830,
+      413830,
+      413830,
+      413830
+     ],
+     "spec2": 0.8321584659171837,
+     "null3_panics": 0,
+     "null3_totals": [
+      413830,
+      413830,
+      413830,
+      413830,
+      413830
+     ],
+     "spec3": 0.8321584659171837,
+     "learned_gain": 0.7980669037225098
+    },
+    {
+     "seed": 94024,
+     "orig": 384011,
+     "learned_total": 79303,
+     "n_abstractions": 10,
+     "abstractions": [
+      {
+       "name": "fn_0",
+       "arity": 2,
+       "body": "(app (app (app logo_forLoop #0) (lam (lam (app (app (app logo_FWRT (app (app logo_MULL logo_UL) #1)) (app (app logo_DIVA logo_UA) #0)) $0)))))"
+      },
+      {
+       "name": "fn_1",
+       "arity": 1,
+       "body": "(app (app (app logo_forLoop logo_IFTY) (lam (lam (app (app (app logo_FWRT (app (app logo_MULL logo_epsL) #0)) logo_epsA) $0)))))"
+      },
+      {
+       "name": "fn_2",
+       "arity": 2,
+       "body": "(lam (app (app (app logo_forLoop #0) (lam (lam (app (app logo_GETSET #1) (app (app (app logo_FWRT logo_ZL) (app (app logo_DIVA logo_UA) #0)) $0))))) $0))"
+      },
+      {
+       "name": "fn_3",
+       "arity": 1,
+       "body": "(app (app logo_PT (lam (app (app (app logo_FWRT #0) logo_ZA) $0))))"
+      },
+      {
+       "name": "fn_4",
+       "arity": 2,
+       "body": "(app (app (app logo_FWRT #1) #0))"
+      },
+      {
+       "name": "fn_5",
+       "arity": 0,
+       "body": "(app (app logo_MULL logo_UL))"
+      },
+      {
+       "name": "fn_6",
+       "arity": 2,
+       "body": "(lam (app (app (app logo_forLoop #1) (lam (lam (app (app logo_GETSET #0) (fn_3 logo_UL $0))))) $0))"
+      },
+      {
+       "name": "fn_7",
+       "arity": 1,
+       "body": "(lam (app (app (app logo_forLoop #0) (lam (lam (fn_4 (app (app logo_DIVA logo_UA) 4) logo_UL (fn_4 (app (app logo_DIVA logo_UA) 4) logo_UL (fn_4 (app (app logo_DIVA logo_UA) 2) logo_ZL $0)))))) $0))"
+      },
+      {
+       "name": "fn_8",
+       "arity": 2,
+       "body": "(fn_2 #1 (lam (fn_3 logo_UL (fn_4 logo_ZA logo_UL (fn_3 logo_UL (#0 $0))))))"
+      },
+      {
+       "name": "fn_9",
+       "arity": 1,
+       "body": "(fn_0 #0 1)"
+      }
+     ],
+     "null1_panics": 0,
+     "null1_totals": [
+      398949,
+      397838,
+      399555,
+      401373,
+      401070
+     ],
+     "spec1": 0.8344917202892626,
+     "null2_panics": 0,
+     "null2_totals": [
+      397348,
+      397348,
+      397348,
+      397348,
+      397348
+     ],
+     "spec2": 0.8282184624919599,
+     "null3_panics": 0,
+     "null3_totals": [
+      397348,
+      397348,
+      397348,
+      397348,
+      397348
+     ],
+     "spec3": 0.8282184624919599,
+     "learned_gain": 0.7934876865506457
+    },
+    {
+     "seed": 94025,
+     "orig": 398158,
+     "learned_total": 86365,
+     "n_abstractions": 10,
+     "abstractions": [
+      {
+       "name": "fn_0",
+       "arity": 2,
+       "body": "(app (app (app logo_forLoop #0) (lam (lam (app (app (app logo_FWRT (app (app logo_MULL logo_UL) #1)) (app (app logo_DIVA logo_UA) #0)) $0)))))"
+      },
+      {
+       "name": "fn_1",
+       "arity": 2,
+       "body": "(lam (app (app (app logo_forLoop #0) (lam (lam (app (app logo_GETSET #1) (app (app (app logo_FWRT logo_ZL) (app (app logo_DIVA logo_UA) #0)) $0))))) $0))"
+      },
+      {
+       "name": "fn_2",
+       "arity": 1,
+       "body": "(app (app (app logo_forLoop logo_IFTY) (lam (lam (app (app (app logo_FWRT (app (app logo_MULL logo_epsL) #0)) logo_epsA) $0)))))"
+      },
+      {
+       "name": "fn_3",
+       "arity": 1,
+       "body": "(app (app logo_PT (lam (app (app (app logo_FWRT #0) logo_ZA) $0))))"
+      },
+      {
+       "name": "fn_4",
+       "arity": 3,
+       "body": "(app (app (app #2 #1) #0))"
+      },
+      {
+       "name": "fn_5",
+       "arity": 1,
+       "body": "(lam (fn_4 (lam (lam (fn_4 (app (app logo_DIVA logo_UA) 4) logo_UL logo_FWRT (fn_4 (app (app logo_DIVA logo_UA) 4) logo_UL logo_FWRT (fn_4 (app (app logo_DIVA logo_UA) 2) logo_ZL logo_FWRT $0))))) #0 logo_forLoop $0))"
+      },
+      {
+       "name": "fn_6",
+       "arity": 0,
+       "body": "(app (app logo_MULL logo_UL))"
+      },
+      {
+       "name": "fn_7",
+       "arity": 2,
+       "body": "(lam (fn_4 (lam (lam (app (app logo_GETSET (lam (#1 $0))) (fn_3 logo_UL $0)))) #0 logo_forLoop $0))"
+      },
+      {
+       "name": "fn_8",
+       "arity": 2,
+       "body": "(fn_1 #1 (lam (fn_3 logo_UL (fn_4 logo_ZA logo_UL logo_FWRT (fn_3 logo_UL (#0 $0))))))"
+      },
+      {
+       "name": "fn_9",
+       "arity": 1,
+       "body": "(fn_0 #0 1)"
+      }
+     ],
+     "null1_panics": 1,
+     "null1_totals": [
+      408349,
+      410066,
+      415116,
+      411581,
+      415116
+     ],
+     "spec1": 0.8179682437625264,
+     "null2_panics": 0,
+     "null2_totals": [
+      411597,
+      411597,
+      411597,
+      411597,
+      411597
+     ],
+     "spec2": 0.8168415553624441,
+     "null3_panics": 0,
+     "null3_totals": [
+      411597,
+      411597,
+      411597,
+      411597,
+      411597
+     ],
+     "spec3": 0.8168415553624441,
+     "learned_gain": 0.7830886231094188
+    },
+    {
+     "seed": 94026,
+     "orig": 372693,
+     "learned_total": 84460,
+     "n_abstractions": 10,
+     "abstractions": [
+      {
+       "name": "fn_0",
+       "arity": 2,
+       "body": "(app (app (app logo_forLoop #0) (lam (lam (app (app (app logo_FWRT (app (app logo_MULL logo_UL) #1)) (app (app logo_DIVA logo_UA) #0)) $0)))))"
+      },
+      {
+       "name": "fn_1",
+       "arity": 2,
+       "body": "(lam (app (app (app logo_forLoop #0) (lam (lam (app (app logo_GETSET #1) (app (app (app logo_FWRT logo_ZL) (app (app logo_DIVA logo_UA) #0)) $0))))) $0))"
+      },
+      {
+       "name": "fn_2",
+       "arity": 1,
+       "body": "(app (app (app logo_forLoop logo_IFTY) (lam (lam (app (app (app logo_FWRT (app (app logo_MULL logo_epsL) #0)) logo_epsA) $0)))))"
+      },
+      {
+       "name": "fn_3",
+       "arity": 1,
+       "body": "(app (app logo_PT (lam (app (app (app logo_FWRT #0) logo_ZA) $0))))"
+      },
+      {
+       "name": "fn_4",
+       "arity": 2,
+       "body": "(app (app (app logo_FWRT #1) #0))"
+      },
+      {
+       "name": "fn_5",
+       "arity": 1,
+       "body": "(lam (app (app (app logo_forLoop #0) (lam (lam (fn_4 (app (app logo_DIVA logo_UA) 4) logo_UL (fn_4 (app (app logo_DIVA logo_UA) 4) logo_UL (fn_4 (app (app logo_DIVA logo_UA) 2) logo_ZL $0)))))) $0))"
+      },
+      {
+       "name": "fn_6",
+       "arity": 0,
+       "body": "(app (app logo_MULL logo_UL))"
+      },
+      {
+       "name": "fn_7",
+       "arity": 2,
+       "body": "(lam (app (app (app logo_forLoop #1) (lam (lam (app (app logo_GETSET (lam (#0 $0))) (fn_3 logo_UL $0))))) $0))"
+      },
+      {
+       "name": "fn_8",
+       "arity": 2,
+       "body": "(fn_1 #1 (lam (fn_3 logo_UL (fn_4 logo_ZA logo_UL (fn_3 logo_UL (#0 $0))))))"
+      },
+      {
+       "name": "fn_9",
+       "arity": 3,
+       "body": "(fn_4 logo_ZA (fn_6 #2) (fn_0 #1 1 #0))"
+      }
+     ],
+     "null1_panics": 0,
+     "null1_totals": [
+      391873,
+      389954,
+      390156,
+      388742,
+      387328
+     ],
+     "spec1": 0.8187720187929475,
+     "null2_panics": 0,
+     "null2_totals": [
+      386637,
+      386637,
+      386637,
+      386637,
+      386637
+     ],
+     "spec2": 0.8107933339236315,
+     "null3_panics": 0,
+     "null3_totals": [
+      386637,
+      386637,
+      386637,
+      386637,
+      386637
+     ],
+     "spec3": 0.8107933339236315,
+     "learned_gain": 0.7733791619375733
+    },
+    {
+     "seed": 94027,
+     "orig": 389869,
+     "learned_total": 85976,
+     "n_abstractions": 10,
+     "abstractions": [
+      {
+       "name": "fn_0",
+       "arity": 2,
+       "body": "(app (app (app logo_forLoop #0) (lam (lam (app (app (app logo_FWRT (app (app logo_MULL logo_UL) #1)) (app (app logo_DIVA logo_UA) #0)) $0)))))"
+      },
+      {
+       "name": "fn_1",
+       "arity": 2,
+       "body": "(lam (app (app (app logo_forLoop #0) (lam (lam (app (app logo_GETSET #1) (app (app (app logo_FWRT logo_ZL) (app (app logo_DIVA logo_UA) #0)) $0))))) $0))"
+      },
+      {
+       "name": "fn_2",
+       "arity": 1,
+       "body": "(app (app (app logo_forLoop logo_IFTY) (lam (lam (app (app (app logo_FWRT (app (app logo_MULL logo_epsL) #0)) logo_epsA) $0)))))"
+      },
+      {
+       "name": "fn_3",
+       "arity": 1,
+       "body": "(app (app logo_PT (lam (app (app (app logo_FWRT #0) logo_ZA) $0))))"
+      },
+      {
+       "name": "fn_4",
+       "arity": 2,
+       "body": "(app (app (app logo_FWRT #1) #0))"
+      },
+      {
+       "name": "fn_5",
+       "arity": 0,
+       "body": "(app (app logo_MULL logo_UL))"
+      },
+      {
+       "name": "fn_6",
+       "arity": 2,
+       "body": "(lam (app (app (app logo_forLoop #1) (lam (lam (app (app logo_GETSET (lam (#0 $0))) (fn_3 logo_UL $0))))) $0))"
+      },
+      {
+       "name": "fn_7",
+       "arity": 1,
+       "body": "(lam (app (app (app logo_forLoop #0) (lam (lam (fn_4 (app (app logo_DIVA logo_UA) 4) logo_UL (fn_4 (app (app logo_DIVA logo_UA) 4) logo_UL (fn_4 (app (app logo_DIVA logo_UA) 2) logo_ZL $0)))))) $0))"
+      },
+      {
+       "name": "fn_8",
+       "arity": 1,
+       "body": "(fn_3 logo_UL (fn_4 logo_ZA logo_UL (fn_3 logo_UL #0)))"
+      },
+      {
+       "name": "fn_9",
+       "arity": 1,
+       "body": "(fn_0 #0 1)"
+      }
+     ],
+     "null1_panics": 1,
+     "null1_totals": [
+      409049,
+      409352,
+      397636,
+      404807,
+      409958
+     ],
+     "spec1": 0.8212615006579134,
+     "null2_panics": 0,
+     "null2_totals": [
+      403004,
+      403004,
+      403004,
+      403004,
+      403004
+     ],
+     "spec2": 0.8131654478812114,
+     "null3_panics": 0,
+     "null3_totals": [
+      403004,
+      403004,
+      403004,
+      403004,
+      403004
+     ],
+     "spec3": 0.8131654478812114,
+     "learned_gain": 0.779474644047103
+    },
+    {
+     "seed": 94028,
+     "orig": 390291,
+     "learned_total": 82431,
+     "n_abstractions": 10,
+     "abstractions": [
+      {
+       "name": "fn_0",
+       "arity": 2,
+       "body": "(app (app (app logo_forLoop #0) (lam (lam (app (app (app logo_FWRT (app (app logo_MULL logo_UL) #1)) (app (app logo_DIVA logo_UA) #0)) $0)))))"
+      },
+      {
+       "name": "fn_1",
+       "arity": 2,
+       "body": "(lam (app (app (app logo_forLoop #0) (lam (lam (app (app logo_GETSET #1) (app (app (app logo_FWRT logo_ZL) (app (app logo_DIVA logo_UA) #0)) $0))))) $0))"
+      },
+      {
+       "name": "fn_2",
+       "arity": 1,
+       "body": "(app (app (app logo_forLoop logo_IFTY) (lam (lam (app (app (app logo_FWRT (app (app logo_MULL logo_epsL) #0)) logo_epsA) $0)))))"
+      },
+      {
+       "name": "fn_3",
+       "arity": 1,
+       "body": "(app (app logo_PT (lam (app (app (app logo_FWRT #0) logo_ZA) $0))))"
+      },
+      {
+       "name": "fn_4",
+       "arity": 2,
+       "body": "(app (app (app logo_FWRT #1) #0))"
+      },
+      {
+       "name": "fn_5",
+       "arity": 0,
+       "body": "(app (app logo_MULL logo_UL))"
+      },
+      {
+       "name": "fn_6",
+       "arity": 2,
+       "body": "(lam (app (app (app logo_forLoop #1) (lam (lam (app (app logo_GETSET (lam (#0 $0))) (fn_3 logo_UL $0))))) $0))"
+      },
+      {
+       "name": "fn_7",
+       "arity": 1,
+       "body": "(lam (app (app (app logo_forLoop #0) (lam (lam (fn_4 (app (app logo_DIVA logo_UA) 4) logo_UL (fn_4 (app (app logo_DIVA logo_UA) 4) logo_UL (fn_4 (app (app logo_DIVA logo_UA) 2) logo_ZL $0)))))) $0))"
+      },
+      {
+       "name": "fn_8",
+       "arity": 3,
+       "body": "(fn_1 #2 (lam (fn_3 logo_UL (#1 (fn_3 logo_UL (#0 $0))))))"
+      },
+      {
+       "name": "fn_9",
+       "arity": 1,
+       "body": "(fn_0 #0 1)"
+      }
+     ],
+     "null1_panics": 0,
+     "null1_totals": [
+      397250,
+      406643,
+      406845,
+      404825,
+      404926
+     ],
+     "spec1": 0.8241717077770176,
+     "null2_panics": 0,
+     "null2_totals": [
+      403528,
+      403528,
+      403528,
+      403528,
+      403528
+     ],
+     "spec2": 0.8227117714730804,
+     "null3_panics": 0,
+     "null3_totals": [
+      403528,
+      403528,
+      403528,
+      403528,
+      403528
+     ],
+     "spec3": 0.8227117714730804,
+     "learned_gain": 0.788796052176453
+    },
+    {
+     "seed": 94029,
+     "orig": 374518,
+     "learned_total": 80926,
+     "n_abstractions": 10,
+     "abstractions": [
+      {
+       "name": "fn_0",
+       "arity": 2,
+       "body": "(app (app (app logo_forLoop #0) (lam (lam (app (app (app logo_FWRT (app (app logo_MULL logo_UL) #1)) (app (app logo_DIVA logo_UA) #0)) $0)))))"
+      },
+      {
+       "name": "fn_1",
+       "arity": 2,
+       "body": "(lam (app (app (app logo_forLoop #0) (lam (lam (app (app logo_GETSET #1) (app (app (app logo_FWRT logo_ZL) (app (app logo_DIVA logo_UA) #0)) $0))))) $0))"
+      },
+      {
+       "name": "fn_2",
+       "arity": 1,
+       "body": "(app (app (app logo_forLoop logo_IFTY) (lam (lam (app (app (app logo_FWRT (app (app logo_MULL logo_epsL) #0)) logo_epsA) $0)))))"
+      },
+      {
+       "name": "fn_3",
+       "arity": 1,
+       "body": "(app (app logo_PT (lam (app (app (app logo_FWRT #0) logo_ZA) $0))))"
+      },
+      {
+       "name": "fn_4",
+       "arity": 1,
+       "body": "(app (app (app logo_FWRT (app (app logo_MULL logo_UL) #0)) logo_ZA))"
+      },
+      {
+       "name": "fn_5",
+       "arity": 1,
+       "body": "(lam (app (app (app logo_forLoop #0) (lam (lam (app (app (app logo_FWRT logo_UL) (app (app logo_DIVA logo_UA) 4)) (app (app (app logo_FWRT logo_UL) (app (app logo_DIVA logo_UA) 4)) (app (app (app logo_FWRT logo_ZL) (app (app logo_DIVA logo_UA) 2)) $0)))))) $0))"
+      },
+      {
+       "name": "fn_6",
+       "arity": 2,
+       "body": "(lam (app (app (app logo_forLoop #1) (lam (lam (app (app logo_GETSET (lam (#0 $0))) (fn_3 logo_UL $0))))) $0))"
+      },
+      {
+       "name": "fn_7",
+       "arity": 1,
+       "body": "(fn_3 logo_UL (app (app (app logo_FWRT logo_UL) logo_ZA) #0))"
+      },
+      {
+       "name": "fn_8",
+       "arity": 1,
+       "body": "(fn_3 (app (app logo_MULL logo_UL) #0))"
+      },
+      {
+       "name": "fn_9",
+       "arity": 1,
+       "body": "(fn_0 #0 1)"
+      }
+     ],
+     "null1_panics": 0,
+     "null1_totals": [
+      388042,
+      388850,
+      385214,
+      386224,
+      386123
+     ],
+     "spec1": 0.816955660342093,
+     "null2_panics": 0,
+     "null2_totals": [
+      389269,
+      389269,
+      389269,
+      389269,
+      389269
+     ],
+     "spec2": 0.823306222931875,
+     "null3_panics": 0,
+     "null3_totals": [
+      389269,
+      389269,
+      389269,
+      389269,
+      389269
+     ],
+     "spec3": 0.823306222931875,
+     "learned_gain": 0.7839195979899497
+    },
+    {
+     "seed": 94030,
+     "orig": 404225,
+     "learned_total": 81613,
+     "n_abstractions": 10,
+     "abstractions": [
+      {
+       "name": "fn_0",
+       "arity": 2,
+       "body": "(app (app (app logo_forLoop #0) (lam (lam (app (app (app logo_FWRT (app (app logo_MULL logo_UL) #1)) (app (app logo_DIVA logo_UA) #0)) $0)))))"
+      },
+      {
+       "name": "fn_1",
+       "arity": 2,
+       "body": "(lam (app (app (app logo_forLoop #0) (lam (lam (app (app logo_GETSET #1) (app (app (app logo_FWRT logo_ZL) (app (app logo_DIVA logo_UA) #0)) $0))))) $0))"
+      },
+      {
+       "name": "fn_2",
+       "arity": 1,
+       "body": "(app (app (app logo_forLoop logo_IFTY) (lam (lam (app (app (app logo_FWRT (app (app logo_MULL logo_epsL) #0)) logo_epsA) $0)))))"
+      },
+      {
+       "name": "fn_3",
+       "arity": 1,
+       "body": "(app (app logo_PT (lam (app (app (app logo_FWRT #0) logo_ZA) $0))))"
+      },
+      {
+       "name": "fn_4",
+       "arity": 3,
+       "body": "(app (app (app #2 #1) #0))"
+      },
+      {
+       "name": "fn_5",
+       "arity": 0,
+       "body": "(app (app logo_MULL logo_UL))"
+      },
+      {
+       "name": "fn_6",
+       "arity": 2,
+       "body": "(lam (fn_4 (lam (lam (app (app logo_GETSET (lam (#1 $0))) (fn_3 logo_UL $0)))) #0 logo_forLoop $0))"
+      },
+      {
+       "name": "fn_7",
+       "arity": 1,
+       "body": "(lam (fn_4 (lam (lam (fn_4 (app (app logo_DIVA logo_UA) 4) logo_UL logo_FWRT (fn_4 (app (app logo_DIVA logo_UA) 4) logo_UL logo_FWRT (fn_4 (app (app logo_DIVA logo_UA) 2) logo_ZL logo_FWRT $0))))) #0 logo_forLoop $0))"
+      },
+      {
+       "name": "fn_8",
+       "arity": 2,
+       "body": "(fn_1 #1 (lam (fn_3 logo_UL (fn_4 logo_ZA logo_UL logo_FWRT (fn_3 logo_UL (#0 $0))))))"
+      },
+      {
+       "name": "fn_9",
+       "arity": 1,
+       "body": "(fn_4 logo_ZA #0 logo_FWRT)"
+      }
+     ],
+     "null1_panics": 0,
+     "null1_totals": [
+      417850,
+      420173,
+      419365,
+      419769,
+      416941
+     ],
+     "spec1": 0.8342052074958253,
+     "null2_panics": 0,
+     "null2_totals": [
+      333935,
+      417765,
+      417765,
+      417765,
+      333935
+     ],
+     "spec2": 0.7486424639742717,
+     "null3_panics": 0,
+     "null3_totals": [
+      417765,
+      417765,
+      417765,
+      333935,
+      417765
+     ],
+     "spec3": 0.790119364215474,
+     "learned_gain": 0.7981000680314182
+    },
+    {
+     "seed": 94031,
+     "orig": 377136,
+     "learned_total": 83341,
+     "n_abstractions": 10,
+     "abstractions": [
+      {
+       "name": "fn_0",
+       "arity": 2,
+       "body": "(app (app (app logo_forLoop #0) (lam (lam (app (app (app logo_FWRT (app (app logo_MULL logo_UL) #1)) (app (app logo_DIVA logo_UA) #0)) $0)))))"
+      },
+      {
+       "name": "fn_1",
+       "arity": 2,
+       "body": "(lam (app (app (app logo_forLoop #0) (lam (lam (app (app logo_GETSET #1) (app (app (app logo_FWRT logo_ZL) (app (app logo_DIVA logo_UA) #0)) $0))))) $0))"
+      },
+      {
+       "name": "fn_2",
+       "arity": 1,
+       "body": "(app (app (app logo_forLoop logo_IFTY) (lam (lam (app (app (app logo_FWRT (app (app logo_MULL logo_epsL) #0)) logo_epsA) $0)))))"
+      },
+      {
+       "name": "fn_3",
+       "arity": 1,
+       "body": "(app (app logo_PT (lam (app (app (app logo_FWRT #0) logo_ZA) $0))))"
+      },
+      {
+       "name": "fn_4",
+       "arity": 1,
+       "body": "(app (app (app logo_FWRT (app (app logo_MULL logo_UL) #0)) logo_ZA))"
+      },
+      {
+       "name": "fn_5",
+       "arity": 1,
+       "body": "(lam (app (app (app logo_forLoop #0) (lam (lam (app (app (app logo_FWRT logo_UL) (app (app logo_DIVA logo_UA) 4)) (app (app (app logo_FWRT logo_UL) (app (app logo_DIVA logo_UA) 4)) (app (app (app logo_FWRT logo_ZL) (app (app logo_DIVA logo_UA) 2)) $0)))))) $0))"
+      },
+      {
+       "name": "fn_6",
+       "arity": 1,
+       "body": "(fn_3 logo_UL (app (app (app logo_FWRT logo_UL) logo_ZA) #0))"
+      },
+      {
+       "name": "fn_7",
+       "arity": 2,
+       "body": "(lam (app (app (app logo_forLoop #1) (lam (lam (app (app logo_GETSET #0) (fn_3 logo_UL $0))))) $0))"
+      },
+      {
+       "name": "fn_8",
+       "arity": 1,
+       "body": "(lam (app (app (app logo_forLoop #0) (lam (lam (app (app logo_GETSET (lam (fn_0 4 4 $0))) $0)))) $0))"
+      },
+      {
+       "name": "fn_9",
+       "arity": 1,
+       "body": "(fn_3 (app (app logo_MULL logo_UL) #0))"
+      }
+     ],
+     "null1_panics": 0,
+     "null1_totals": [
+      389549,
+      399649,
+      396619,
+      395912,
+      391468
+     ],
+     "spec1": 0.8254274320139154,
+     "null2_panics": 0,
+     "null2_totals": [
+      392900,
+      392900,
+      392900,
+      392900,
+      392900
+     ],
+     "spec2": 0.8208153027024734,
+     "null3_panics": 0,
+     "null3_totals": [
+      392900,
+      392900,
+      392900,
+      392900,
+      392900
+     ],
+     "spec3": 0.8208153027024734,
+     "learned_gain": 0.7790160578677188
+    },
+    {
+     "seed": 94032,
+     "orig": 400188,
+     "learned_total": 84034,
+     "n_abstractions": 10,
+     "abstractions": [
+      {
+       "name": "fn_0",
+       "arity": 2,
+       "body": "(app (app (app logo_forLoop #0) (lam (lam (app (app (app logo_FWRT (app (app logo_MULL logo_UL) #1)) (app (app logo_DIVA logo_UA) #0)) $0)))))"
+      },
+      {
+       "name": "fn_1",
+       "arity": 1,
+       "body": "(app (app (app logo_forLoop logo_IFTY) (lam (lam (app (app (app logo_FWRT (app (app logo_MULL logo_epsL) #0)) logo_epsA) $0)))))"
+      },
+      {
+       "name": "fn_2",
+       "arity": 2,
+       "body": "(lam (app (app (app logo_forLoop #0) (lam (lam (app (app logo_GETSET #1) (app (app (app logo_FWRT logo_ZL) (app (app logo_DIVA logo_UA) #0)) $0))))) $0))"
+      },
+      {
+       "name": "fn_3",
+       "arity": 1,
+       "body": "(app (app logo_PT (lam (app (app (app logo_FWRT #0) logo_ZA) $0))))"
+      },
+      {
+       "name": "fn_4",
+       "arity": 2,
+       "body": "(app (app (app logo_FWRT #1) #0))"
+      },
+      {
+       "name": "fn_5",
+       "arity": 0,
+       "body": "(app (app logo_MULL logo_UL))"
+      },
+      {
+       "name": "fn_6",
+       "arity": 2,
+       "body": "(lam (app (app (app logo_forLoop #1) (lam (lam (app (app logo_GETSET (lam (#0 $0))) (fn_3 logo_UL $0))))) $0))"
+      },
+      {
+       "name": "fn_7",
+       "arity": 3,
+       "body": "(fn_2 #2 (lam (fn_3 logo_UL (#1 (fn_3 logo_UL (#0 $0))))))"
+      },
+      {
+       "name": "fn_8",
+       "arity": 1,
+       "body": "(lam (app (app (app logo_forLoop #0) (lam (lam (fn_4 (app (app logo_DIVA logo_UA) 4) logo_UL (fn_4 (app (app logo_DIVA logo_UA) 4) logo_UL (fn_4 (app (app logo_DIVA logo_UA) 2) logo_ZL $0)))))) $0))"
+      },
+      {
+       "name": "fn_9",
+       "arity": 1,
+       "body": "(lam (app (app (app logo_forLoop #0) (lam (lam (app (app logo_GETSET (lam (fn_0 4 4 $0))) $0)))) $0))"
+      }
+     ],
+     "null1_panics": 0,
+     "null1_totals": [
+      415934,
+      415328,
+      415328,
+      412096,
+      419166
+     ],
+     "spec1": 0.8284516277349646,
+     "null2_panics": 0,
+     "null2_totals": [
+      414540,
+      414540,
+      414540,
+      414540,
+      414540
+     ],
+     "spec2": 0.8258768378861935,
+     "null3_panics": 0,
+     "null3_totals": [
+      414540,
+      414540,
+      414540,
+      414540,
+      414540
+     ],
+     "spec3": 0.8258768378861935,
+     "learned_gain": 0.790013693564025
+    },
+    {
+     "seed": 94033,
+     "orig": 394117,
+     "learned_total": 86367,
+     "n_abstractions": 10,
+     "abstractions": [
+      {
+       "name": "fn_0",
+       "arity": 2,
+       "body": "(app (app (app logo_forLoop #0) (lam (lam (app (app (app logo_FWRT (app (app logo_MULL logo_UL) #1)) (app (app logo_DIVA logo_UA) #0)) $0)))))"
+      },
+      {
+       "name": "fn_1",
+       "arity": 2,
+       "body": "(lam (app (app (app logo_forLoop #0) (lam (lam (app (app logo_GETSET #1) (app (app (app logo_FWRT logo_ZL) (app (app logo_DIVA logo_UA) #0)) $0))))) $0))"
+      },
+      {
+       "name": "fn_2",
+       "arity": 1,
+       "body": "(app (app (app logo_forLoop logo_IFTY) (lam (lam (app (app (app logo_FWRT (app (app logo_MULL logo_epsL) #0)) logo_epsA) $0)))))"
+      },
+      {
+       "name": "fn_3",
+       "arity": 1,
+       "body": "(app (app logo_PT (lam (app (app (app logo_FWRT #0) logo_ZA) $0))))"
+      },
+      {
+       "name": "fn_4",
+       "arity": 2,
+       "body": "(app (app (app logo_FWRT #1) #0))"
+      },
+      {
+       "name": "fn_5",
+       "arity": 1,
+       "body": "(lam (app (app (app logo_forLoop #0) (lam (lam (fn_4 (app (app logo_DIVA logo_UA) 4) logo_UL (fn_4 (app (app logo_DIVA logo_UA) 4) logo_UL (fn_4 (app (app logo_DIVA logo_UA) 2) logo_ZL $0)))))) $0))"
+      },
+      {
+       "name": "fn_6",
+       "arity": 0,
+       "body": "(app (app logo_MULL logo_UL))"
+      },
+      {
+       "name": "fn_7",
+       "arity": 2,
+       "body": "(lam (app (app (app logo_forLoop #1) (lam (lam (app (app logo_GETSET #0) (fn_3 logo_UL $0))))) $0))"
+      },
+      {
+       "name": "fn_8",
+       "arity": 2,
+       "body": "(fn_1 #1 (lam (fn_3 logo_UL (fn_4 logo_ZA logo_UL (fn_3 logo_UL (#0 $0))))))"
+      },
+      {
+       "name": "fn_9",
+       "arity": 1,
+       "body": "(lam (app (app (app logo_forLoop #0) (lam (lam (app (app logo_GETSET (lam (fn_0 4 4 $0))) $0)))) $0))"
+      }
+     ],
+     "null1_panics": 0,
+     "null1_totals": [
+      409459,
+      415923,
+      408752,
+      410671,
+      406934
+     ],
+     "spec1": 0.8220421854423939,
+     "null2_panics": 0,
+     "null2_totals": [
+      408569,
+      408569,
+      408569,
+      408569,
+      408569
+     ],
+     "spec2": 0.8175288048980379,
+     "null3_panics": 0,
+     "null3_totals": [
+      408569,
+      408569,
+      408569,
+      408569,
+      408569
+     ],
+     "spec3": 0.8175288048980379,
+     "learned_gain": 0.7808594909633434
+    },
+    {
+     "seed": 94034,
+     "orig": 374916,
+     "learned_total": 83662,
+     "n_abstractions": 10,
+     "abstractions": [
+      {
+       "name": "fn_0",
+       "arity": 2,
+       "body": "(app (app (app logo_forLoop #0) (lam (lam (app (app (app logo_FWRT (app (app logo_MULL logo_UL) #1)) (app (app logo_DIVA logo_UA) #0)) $0)))))"
+      },
+      {
+       "name": "fn_1",
+       "arity": 2,
+       "body": "(lam (app (app (app logo_forLoop #0) (lam (lam (app (app logo_GETSET #1) (app (app (app logo_FWRT logo_ZL) (app (app logo_DIVA logo_UA) #0)) $0))))) $0))"
+      },
+      {
+       "name": "fn_2",
+       "arity": 1,
+       "body": "(app (app (app logo_forLoop logo_IFTY) (lam (lam (app (app (app logo_FWRT (app (app logo_MULL logo_epsL) #0)) logo_epsA) $0)))))"
+      },
+      {
+       "name": "fn_3",
+       "arity": 1,
+       "body": "(app (app logo_PT (lam (app (app (app logo_FWRT #0) logo_ZA) $0))))"
+      },
+      {
+       "name": "fn_4",
+       "arity": 1,
+       "body": "(app (app (app logo_FWRT #0) logo_ZA))"
+      },
+      {
+       "name": "fn_5",
+       "arity": 0,
+       "body": "(app (app logo_MULL logo_UL))"
+      },
+      {
+       "name": "fn_6",
+       "arity": 2,
+       "body": "(lam (app (app (app logo_forLoop #1) (lam (lam (app (app logo_GETSET #0) (fn_3 logo_UL $0))))) $0))"
+      },
+      {
+       "name": "fn_7",
+       "arity": 3,
+       "body": "(fn_1 #2 (lam (fn_3 logo_UL (#1 (fn_3 logo_UL (#0 $0))))))"
+      },
+      {
+       "name": "fn_8",
+       "arity": 2,
+       "body": "(app (app (app logo_FWRT #1) (app (app logo_DIVA logo_UA) #0)))"
+      },
+      {
+       "name": "fn_9",
+       "arity": 1,
+       "body": "(fn_0 #0 1)"
+      }
+     ],
+     "null1_panics": 1,
+     "null1_totals": [
+      363089,
+      387632,
+      389248,
+      386016,
+      384602
+     ],
+     "spec1": 0.7960593839686757,
+     "null2_panics": 0,
+     "null2_totals": [
+      386230,
+      386230,
+      386230,
+      386230,
+      386230
+     ],
+     "spec2": 0.8070287744454758,
+     "null3_panics": 0,
+     "null3_totals": [
+      386230,
+      386230,
+      386230,
+      386230,
+      386230
+     ],
+     "spec3": 0.8070287744454758,
+     "learned_gain": 0.7768513480352932
+    },
+    {
+     "seed": 94035,
+     "orig": 386430,
+     "learned_total": 84659,
+     "n_abstractions": 10,
+     "abstractions": [
+      {
+       "name": "fn_0",
+       "arity": 2,
+       "body": "(app (app (app logo_forLoop #0) (lam (lam (app (app (app logo_FWRT (app (app logo_MULL logo_UL) #1)) (app (app logo_DIVA logo_UA) #0)) $0)))))"
+      },
+      {
+       "name": "fn_1",
+       "arity": 2,
+       "body": "(lam (app (app (app logo_forLoop #0) (lam (lam (app (app logo_GETSET #1) (app (app (app logo_FWRT logo_ZL) (app (app logo_DIVA logo_UA) #0)) $0))))) $0))"
+      },
+      {
+       "name": "fn_2",
+       "arity": 1,
+       "body": "(app (app (app logo_forLoop logo_IFTY) (lam (lam (app (app (app logo_FWRT (app (app logo_MULL logo_epsL) #0)) logo_epsA) $0)))))"
+      },
+      {
+       "name": "fn_3",
+       "arity": 1,
+       "body": "(app (app logo_PT (lam (app (app (app logo_FWRT #0) logo_ZA) $0))))"
+      },
+      {
+       "name": "fn_4",
+       "arity": 2,
+       "body": "(app (app (app logo_FWRT #1) #0))"
+      },
+      {
+       "name": "fn_5",
+       "arity": 2,
+       "body": "(lam (app (app (app logo_forLoop #1) (lam (lam (app (app logo_GETSET #0) (fn_3 logo_UL $0))))) $0))"
+      },
+      {
+       "name": "fn_6",
+       "arity": 0,
+       "body": "(app (app logo_MULL logo_UL))"
+      },
+      {
+       "name": "fn_7",
+       "arity": 1,
+       "body": "(lam (app (app (app logo_forLoop #0) (lam (lam (fn_4 (app (app logo_DIVA logo_UA) 4) logo_UL (fn_4 (app (app logo_DIVA logo_UA) 4) logo_UL (fn_4 (app (app logo_DIVA logo_UA) 2) logo_ZL $0)))))) $0))"
+      },
+      {
+       "name": "fn_8",
+       "arity": 2,
+       "body": "(fn_1 #1 (lam (fn_3 logo_UL (fn_4 logo_ZA logo_UL (fn_3 logo_UL (#0 $0))))))"
+      },
+      {
+       "name": "fn_9",
+       "arity": 1,
+       "body": "(fn_0 #0 1)"
+      }
+     ],
+     "null1_panics": 1,
+     "null1_totals": [
+      392985,
+      401873,
+      399853,
+      402580,
+      403893
+     ],
+     "spec1": 0.8166493284682866,
+     "null2_panics": 0,
+     "null2_totals": [
+      399767,
+      399767,
+      399767,
+      399767,
+      399767
+     ],
+     "spec2": 0.8154335843490412,
+     "null3_panics": 0,
+     "null3_totals": [
+      399767,
+      399767,
+      399767,
+      399767,
+      399767
+     ],
+     "spec3": 0.8154335843490412,
+     "learned_gain": 0.7809202184095437
+    },
+    {
+     "seed": 94036,
+     "orig": 391090,
+     "learned_total": 85473,
+     "n_abstractions": 10,
+     "abstractions": [
+      {
+       "name": "fn_0",
+       "arity": 2,
+       "body": "(app (app (app logo_forLoop #0) (lam (lam (app (app (app logo_FWRT (app (app logo_MULL logo_UL) #1)) (app (app logo_DIVA logo_UA) #0)) $0)))))"
+      },
+      {
+       "name": "fn_1",
+       "arity": 1,
+       "body": "(app (app (app logo_forLoop logo_IFTY) (lam (lam (app (app (app logo_FWRT (app (app logo_MULL logo_epsL) #0)) logo_epsA) $0)))))"
+      },
+      {
+       "name": "fn_2",
+       "arity": 2,
+       "body": "(lam (app (app (app logo_forLoop #0) (lam (lam (app (app logo_GETSET #1) (app (app (app logo_FWRT logo_ZL) (app (app logo_DIVA logo_UA) #0)) $0))))) $0))"
+      },
+      {
+       "name": "fn_3",
+       "arity": 1,
+       "body": "(app (app logo_PT (lam (app (app (app logo_FWRT #0) logo_ZA) $0))))"
+      },
+      {
+       "name": "fn_4",
+       "arity": 1,
+       "body": "(app (app (app logo_FWRT (app (app logo_MULL logo_UL) #0)) logo_ZA))"
+      },
+      {
+       "name": "fn_5",
+       "arity": 1,
+       "body": "(lam (app (app (app logo_forLoop #0) (lam (lam (app (app (app logo_FWRT logo_UL) (app (app logo_DIVA logo_UA) 4)) (app (app (app logo_FWRT logo_UL) (app (app logo_DIVA logo_UA) 4)) (app (app (app logo_FWRT logo_ZL) (app (app logo_DIVA logo_UA) 2)) $0)))))) $0))"
+      },
+      {
+       "name": "fn_6",
+       "arity": 2,
+       "body": "(lam (app (app (app logo_forLoop #1) (lam (lam (app (app logo_GETSET #0) (fn_3 logo_UL $0))))) $0))"
+      },
+      {
+       "name": "fn_7",
+       "arity": 1,
+       "body": "(fn_3 (app (app logo_MULL logo_UL) #0))"
+      },
+      {
+       "name": "fn_8",
+       "arity": 0,
+       "body": "(app (app (app logo_FWRT logo_UL) logo_ZA))"
+      },
+      {
+       "name": "fn_9",
+       "arity": 1,
+       "body": "(fn_0 #0 1)"
+      }
+     ],
+     "null1_panics": 1,
+     "null1_totals": [
+      405220,
+      408048,
+      408250,
+      405119,
+      405220
+     ],
+     "spec1": 0.8205231532383851,
+     "null2_panics": 0,
+     "null2_totals": [
+      405436,
+      405436,
+      405436,
+      405436,
+      405436
+     ],
+     "spec2": 0.8181313764095222,
+     "null3_panics": 0,
+     "null3_totals": [
+      405436,
+      405436,
+      405436,
+      405436,
+      405436
+     ],
+     "spec3": 0.8181313764095222,
+     "learned_gain": 0.7814492827737861
+    },
+    {
+     "seed": 94037,
+     "orig": 377141,
+     "learned_total": 75845,
+     "n_abstractions": 10,
+     "abstractions": [
+      {
+       "name": "fn_0",
+       "arity": 2,
+       "body": "(app (app (app logo_forLoop #0) (lam (lam (app (app (app logo_FWRT (app (app logo_MULL logo_UL) #1)) (app (app logo_DIVA logo_UA) #0)) $0)))))"
+      },
+      {
+       "name": "fn_1",
+       "arity": 1,
+       "body": "(app (app (app logo_forLoop logo_IFTY) (lam (lam (app (app (app logo_FWRT (app (app logo_MULL logo_epsL) #0)) logo_epsA) $0)))))"
+      },
+      {
+       "name": "fn_2",
+       "arity": 2,
+       "body": "(lam (app (app (app logo_forLoop #0) (lam (lam (app (app logo_GETSET #1) (app (app (app logo_FWRT logo_ZL) (app (app logo_DIVA logo_UA) #0)) $0))))) $0))"
+      },
+      {
+       "name": "fn_3",
+       "arity": 1,
+       "body": "(app (app logo_PT (lam (app (app (app logo_FWRT #0) logo_ZA) $0))))"
+      },
+      {
+       "name": "fn_4",
+       "arity": 2,
+       "body": "(app (app (app logo_FWRT #1) #0))"
+      },
+      {
+       "name": "fn_5",
+       "arity": 0,
+       "body": "(app (app logo_MULL logo_UL))"
+      },
+      {
+       "name": "fn_6",
+       "arity": 2,
+       "body": "(lam (app (app (app logo_forLoop #1) #0) $0))"
+      },
+      {
+       "name": "fn_7",
+       "arity": 0,
+       "body": "(fn_6 (lam (lam (fn_4 (app (app logo_DIVA logo_UA) 4) logo_UL (fn_4 (app (app logo_DIVA logo_UA) 4) logo_UL (fn_4 (app (app logo_DIVA logo_UA) 2) logo_ZL $0))))))"
+      },
+      {
+       "name": "fn_8",
+       "arity": 3,
+       "body": "(fn_2 #2 (lam (fn_3 logo_UL (#1 (fn_3 logo_UL (#0 $0))))))"
+      },
+      {
+       "name": "fn_9",
+       "arity": 1,
+       "body": "(fn_6 (lam (lam (app (app logo_GETSET (lam (#0 $0))) (fn_3 logo_UL $0)))))"
+      }
+     ],
+     "null1_panics": 0,
+     "null1_totals": [
+      391877,
+      390463,
+      387130,
+      392382,
+      391877
+     ],
+     "spec1": 0.8349683540108341,
+     "null2_panics": 0,
+     "null2_totals": [
+      389771,
+      389771,
+      389771,
+      389771,
+      389771
+     ],
+     "spec2": 0.8323836443134001,
+     "null3_panics": 0,
+     "null3_totals": [
+      389771,
+      389771,
+      389771,
+      389771,
+      389771
+     ],
+     "spec3": 0.8323836443134001,
+     "learned_gain": 0.7988948430427877
+    },
+    {
+     "seed": 94038,
+     "orig": 397965,
+     "learned_total": 78177,
+     "n_abstractions": 10,
+     "abstractions": [
+      {
+       "name": "fn_0",
+       "arity": 2,
+       "body": "(app (app (app logo_forLoop #0) (lam (lam (app (app (app logo_FWRT (app (app logo_MULL logo_UL) #1)) (app (app logo_DIVA logo_UA) #0)) $0)))))"
+      },
+      {
+       "name": "fn_1",
+       "arity": 2,
+       "body": "(lam (app (app (app logo_forLoop #0) (lam (lam (app (app logo_GETSET #1) (app (app (app logo_FWRT logo_ZL) (app (app logo_DIVA logo_UA) #0)) $0))))) $0))"
+      },
+      {
+       "name": "fn_2",
+       "arity": 1,
+       "body": "(app (app (app logo_forLoop logo_IFTY) (lam (lam (app (app (app logo_FWRT (app (app logo_MULL logo_epsL) #0)) logo_epsA) $0)))))"
+      },
+      {
+       "name": "fn_3",
+       "arity": 1,
+       "body": "(app (app logo_PT (lam (app (app (app logo_FWRT #0) logo_ZA) $0))))"
+      },
+      {
+       "name": "fn_4",
+       "arity": 2,
+       "body": "(app (app (app logo_FWRT #1) #0))"
+      },
+      {
+       "name": "fn_5",
+       "arity": 0,
+       "body": "(app (app logo_MULL logo_UL))"
+      },
+      {
+       "name": "fn_6",
+       "arity": 1,
+       "body": "(lam (app (app (app logo_forLoop #0) (lam (lam (fn_4 (app (app logo_DIVA logo_UA) 4) logo_UL (fn_4 (app (app logo_DIVA logo_UA) 4) logo_UL (fn_4 (app (app logo_DIVA logo_UA) 2) logo_ZL $0)))))) $0))"
+      },
+      {
+       "name": "fn_7",
+       "arity": 2,
+       "body": "(lam (app (app (app logo_forLoop #1) (lam (lam (app (app logo_GETSET (lam (#0 $0))) (fn_3 logo_UL $0))))) $0))"
+      },
+      {
+       "name": "fn_8",
+       "arity": 3,
+       "body": "(fn_1 #2 (lam (fn_3 logo_UL (#1 (fn_3 logo_UL (#0 $0))))))"
+      },
+      {
+       "name": "fn_9",
+       "arity": 1,
+       "body": "(fn_0 #0 1)"
+      }
+     ],
+     "null1_panics": 0,
+     "null1_totals": [
+      412903,
+      411691,
+      409772,
+      409267,
+      412095
+     ],
+     "spec1": 0.8366780998328999,
+     "null2_panics": 0,
+     "null2_totals": [
+      411202,
+      411202,
+      411202,
+      411202,
+      411202
+     ],
+     "spec2": 0.8368198208385159,
+     "null3_panics": 0,
+     "null3_totals": [
+      411202,
+      411202,
+      411202,
+      411202,
+      411202
+     ],
+     "spec3": 0.8368198208385159,
+     "learned_gain": 0.8035581018431269
+    },
+    {
+     "seed": 94039,
+     "orig": 398567,
+     "learned_total": 81001,
+     "n_abstractions": 10,
+     "abstractions": [
+      {
+       "name": "fn_0",
+       "arity": 2,
+       "body": "(app (app (app logo_forLoop #0) (lam (lam (app (app (app logo_FWRT (app (app logo_MULL logo_UL) #1)) (app (app logo_DIVA logo_UA) #0)) $0)))))"
+      },
+      {
+       "name": "fn_1",
+       "arity": 1,
+       "body": "(app (app (app logo_forLoop logo_IFTY) (lam (lam (app (app (app logo_FWRT (app (app logo_MULL logo_epsL) #0)) logo_epsA) $0)))))"
+      },
+      {
+       "name": "fn_2",
+       "arity": 2,
+       "body": "(lam (app (app (app logo_forLoop #0) (lam (lam (app (app logo_GETSET #1) (app (app (app logo_FWRT logo_ZL) (app (app logo_DIVA logo_UA) #0)) $0))))) $0))"
+      },
+      {
+       "name": "fn_3",
+       "arity": 1,
+       "body": "(app (app logo_PT (lam (app (app (app logo_FWRT #0) logo_ZA) $0))))"
+      },
+      {
+       "name": "fn_4",
+       "arity": 2,
+       "body": "(app (app (app logo_FWRT #1) #0))"
+      },
+      {
+       "name": "fn_5",
+       "arity": 0,
+       "body": "(app (app logo_MULL logo_UL))"
+      },
+      {
+       "name": "fn_6",
+       "arity": 2,
+       "body": "(lam (app (app (app logo_forLoop #1) #0) $0))"
+      },
+      {
+       "name": "fn_7",
+       "arity": 0,
+       "body": "(fn_6 (lam (lam (fn_4 (app (app logo_DIVA logo_UA) 4) logo_UL (fn_4 (app (app logo_DIVA logo_UA) 4) logo_UL (fn_4 (app (app logo_DIVA logo_UA) 2) logo_ZL $0))))))"
+      },
+      {
+       "name": "fn_8",
+       "arity": 2,
+       "body": "(fn_2 #1 (lam (fn_3 logo_UL (fn_4 logo_ZA logo_UL (fn_3 logo_UL (#0 $0))))))"
+      },
+      {
+       "name": "fn_9",
+       "arity": 1,
+       "body": "(fn_6 (lam (lam (app (app logo_GETSET (lam (#0 $0))) (fn_3 logo_UL $0)))))"
+      }
+     ],
+     "null1_panics": 0,
+     "null1_totals": [
+      413808,
+      415121,
+      410778,
+      415020,
+      411990
+     ],
+     "spec1": 0.8338432434195506,
+     "null2_panics": 0,
+     "null2_totals": [
+      411399,
+      411399,
+      411399,
+      411399,
+      411399
+     ],
+     "spec2": 0.8289647662751808,
+     "null3_panics": 0,
+     "null3_totals": [
+      411399,
+      411399,
+      411399,
+      411399,
+      411399
+     ],
+     "spec3": 0.8289647662751808,
+     "learned_gain": 0.79676942647033
+    }
+   ],
+   "domain_verdict": "WORTH DEVELOPING"
+  },
+  "python10": {
+   "domain_verdict": "INFEASIBLE null rewrite timeout >120s/seed",
+   "spec2": {
+    "mean": null,
+    "ci95": [
+     null,
+     null
+    ]
+   },
+   "collapse_fraction_L1_to_L2": null,
+   "learned_gain": {
+    "mean": null
+   }
+  }
+ },
+ "verdict": {
+  "logo": "WORTH DEVELOPING",
+  "python10": "INFEASIBLE null rewrite timeout >120s/seed"
+ }
+}

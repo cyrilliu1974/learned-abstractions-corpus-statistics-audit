@@ -1,0 +1,3687 @@
+{
+ "nuts-bolts": {
+  "corpus": "nuts-bolts",
+  "sha256": "4e8ea30925b96736cb290f9f704167c4ca13e1a7da87eeaad2d5d0d0e29deb8d",
+  "n_programs": 250,
+  "learned_gain": {
+   "mean": 0.8981076328154932,
+   "ci95": [
+    0.8968634856676874,
+    0.8992044018422596
+   ],
+   "min": 0.888269004913828,
+   "max": 0.9036840847037507
+  },
+  "spec1": {
+   "mean": 0.9140718740984999,
+   "ci95": [
+    0.912720170525104,
+    0.9154501546352062
+   ],
+   "min": 0.9047065647327771,
+   "max": 0.923187953989893
+  },
+  "spec2": {
+   "mean": 0.9136509846054212,
+   "ci95": [
+    0.9125591341503485,
+    0.9147069301879568
+   ],
+   "min": 0.9050503886676888,
+   "max": 0.9186670357461907
+  },
+  "spec3": {
+   "mean": 0.9136509846054212,
+   "ci95": [
+    0.9125111654430668,
+    0.9146841145147407
+   ],
+   "min": 0.9050503886676888,
+   "max": 0.9186670357461907
+  },
+  "ladder_monotone_mean": true,
+  "collapse_fraction_L1_to_L2": 0.00046045557795312885,
+  "per_seed": [
+   {
+    "seed": 91000,
+    "orig": 769015,
+    "learned_total": 76852,
+    "learned_rewrite": 64843,
+    "learned_lib": 12009,
+    "n_abstractions": 10,
+    "abstractions": [
+     {
+      "name": "fn_0",
+      "arity": 2,
+      "body": "(T (repeat (T l (M 1 0 -0.5 (/ 0.5 (tan (/ pi #1))))) #1 (M 1 (/ (* 2 pi) #1) 0 0)) (M #0 0 0 0))"
+     },
+     {
+      "name": "fn_1",
+      "arity": 3,
+      "body": "(repeat (T (T #2 (M 0.5 0 0 0)) (M 1 0 (* #1 (cos (/ pi 4))) (* #1 (sin (/ pi 4))))) #0 (M 1 (/ (* 2 pi) #0) 0 0))"
+     },
+     {
+      "name": "fn_2",
+      "arity": 1,
+      "body": "(T (T c (M 2 0 0 0)) (M #0 0 0 0))"
+     },
+     {
+      "name": "fn_3",
+      "arity": 2,
+      "body": "(C #1 (T r (M #0 0 0 0)))"
+     },
+     {
+      "name": "fn_4",
+      "arity": 1,
+      "body": "(C (fn_0 4 6) (fn_0 #0 6))"
+     },
+     {
+      "name": "fn_5",
+      "arity": 3,
+      "body": "(C #2 (fn_1 #1 3 #0))"
+     },
+     {
+      "name": "fn_6",
+      "arity": 3,
+      "body": "(C #2 (fn_1 #1 1.5 #0))"
+     },
+     {
+      "name": "fn_7",
+      "arity": 2,
+      "body": "(C #1 (fn_0 #0 6))"
+     },
+     {
+      "name": "fn_8",
+      "arity": 0,
+      "body": "(fn_0 4 8)"
+     },
+     {
+      "name": "fn_9",
+      "arity": 3,
+      "body": "(fn_5 #2 #1 (C #0 (fn_2 2)))"
+     }
+    ],
+    "null1_panics": 2,
+    "null1_totals": [
+     782741,
+     783044,
+     781832,
+     777691,
+     777994
+    ],
+    "null1_mean": 780660.4,
+    "spec1": 0.9152076357418256,
+    "null2_panics": 0,
+    "null2_totals": [
+     781024,
+     781024,
+     781024,
+     781024,
+     781024
+    ],
+    "null2_mean": 781024,
+    "spec2": 0.9156804483657666,
+    "null3_panics": 0,
+    "null3_totals": [
+     781024,
+     781024,
+     781024,
+     781024,
+     781024
+    ],
+    "null3_mean": 781024,
+    "spec3": 0.9156804483657666,
+    "learned_gain": 0.9000643680552395
+   },
+   {
+    "seed": 91001,
+    "orig": 762753,
+    "learned_total": 76953,
+    "learned_rewrite": 65045,
+    "learned_lib": 11908,
+    "n_abstractions": 10,
+    "abstractions": [
+     {
+      "name": "fn_0",
+      "arity": 2,
+      "body": "(T (repeat (T l (M 1 0 -0.5 (/ 0.5 (tan (/ pi #1))))) #1 (M 1 (/ (* 2 pi) #1) 0 0)) (M #0 0 0 0))"
+     },
+     {
+      "name": "fn_1",
+      "arity": 3,
+      "body": "(repeat (T (T #2 (M 0.5 0 0 0)) (M 1 0 (* #1 (cos (/ pi 4))) (* #1 (sin (/ pi 4))))) #0 (M 1 (/ (* 2 pi) #0) 0 0))"
+     },
+     {
+      "name": "fn_2",
+      "arity": 1,
+      "body": "(T (T c (M 2 0 0 0)) (M #0 0 0 0))"
+     },
+     {
+      "name": "fn_3",
+      "arity": 2,
+      "body": "(C #1 (T r (M #0 0 0 0)))"
+     },
+     {
+      "name": "fn_4",
+      "arity": 2,
+      "body": "(C (fn_0 4 #1) (fn_0 #0 6))"
+     },
+     {
+      "name": "fn_5",
+      "arity": 3,
+      "body": "(C #2 (fn_1 #1 3 #0))"
+     },
+     {
+      "name": "fn_6",
+      "arity": 3,
+      "body": "(C #2 (fn_1 #1 1.5 #0))"
+     },
+     {
+      "name": "fn_7",
+      "arity": 2,
+      "body": "(C (fn_0 4 #1) (fn_2 #0))"
+     },
+     {
+      "name": "fn_8",
+      "arity": 0,
+      "body": "(fn_4 4.25 6)"
+     },
+     {
+      "name": "fn_9",
+      "arity": 2,
+      "body": "(C #1 (fn_0 #0 6))"
+     }
+    ],
+    "null1_panics": 0,
+    "null1_totals": [
+     769106,
+     776782,
+     772035,
+     774762,
+     777489
+    ],
+    "null1_mean": 774034.8,
+    "spec1": 0.9139024035303697,
+    "null2_panics": 0,
+    "null2_totals": [
+     774661,
+     774661,
+     774661,
+     774661,
+     774661
+    ],
+    "null2_mean": 774661,
+    "spec2": 0.9147233770303099,
+    "null3_panics": 0,
+    "null3_totals": [
+     774661,
+     774661,
+     774661,
+     774661,
+     774661
+    ],
+    "null3_mean": 774661,
+    "spec3": 0.9147233770303099,
+    "learned_gain": 0.8991115079193396
+   },
+   {
+    "seed": 91002,
+    "orig": 770328,
+    "learned_total": 77357,
+    "learned_rewrite": 65247,
+    "learned_lib": 12110,
+    "n_abstractions": 10,
+    "abstractions": [
+     {
+      "name": "fn_0",
+      "arity": 2,
+      "body": "(T (repeat (T l (M 1 0 -0.5 (/ 0.5 (tan (/ pi #1))))) #1 (M 1 (/ (* 2 pi) #1) 0 0)) (M #0 0 0 0))"
+     },
+     {
+      "name": "fn_1",
+      "arity": 3,
+      "body": "(repeat (T (T #2 (M 0.5 0 0 0)) (M 1 0 (* #1 (cos (/ pi 4))) (* #1 (sin (/ pi 4))))) #0 (M 1 (/ (* 2 pi) #0) 0 0))"
+     },
+     {
+      "name": "fn_2",
+      "arity": 1,
+      "body": "(T (T c (M 2 0 0 0)) (M #0 0 0 0))"
+     },
+     {
+      "name": "fn_3",
+      "arity": 2,
+      "body": "(C #1 (T r (M #0 0 0 0)))"
+     },
+     {
+      "name": "fn_4",
+      "arity": 1,
+      "body": "(C (fn_0 4 6) (fn_0 #0 6))"
+     },
+     {
+      "name": "fn_5",
+      "arity": 3,
+      "body": "(C #2 (fn_1 #1 #0 r))"
+     },
+     {
+      "name": "fn_6",
+      "arity": 3,
+      "body": "(C #2 (fn_1 #1 #0 c))"
+     },
+     {
+      "name": "fn_7",
+      "arity": 2,
+      "body": "(C #1 (fn_0 #0 6))"
+     },
+     {
+      "name": "fn_8",
+      "arity": 2,
+      "body": "(C (fn_0 4 #1) (fn_2 #0))"
+     },
+     {
+      "name": "fn_9",
+      "arity": 2,
+      "body": "(fn_3 #1 (fn_0 4 #0))"
+     }
+    ],
+    "null1_panics": 0,
+    "null1_totals": [
+     783751,
+     783650,
+     788700,
+     783246,
+     780822
+    ],
+    "null1_mean": 784033.8,
+    "spec1": 0.9173713015754329,
+    "null2_panics": 0,
+    "null2_totals": [
+     782438,
+     782438,
+     782438,
+     782438,
+     782438
+    ],
+    "null2_mean": 782438,
+    "spec2": 0.9152997164844067,
+    "null3_panics": 0,
+    "null3_totals": [
+     782438,
+     782438,
+     782438,
+     782438,
+     782438
+    ],
+    "null3_mean": 782438,
+    "spec3": 0.9152997164844067,
+    "learned_gain": 0.8995791403142558
+   },
+   {
+    "seed": 91003,
+    "orig": 768611,
+    "learned_total": 83619,
+    "learned_rewrite": 71711,
+    "learned_lib": 11908,
+    "n_abstractions": 10,
+    "abstractions": [
+     {
+      "name": "fn_0",
+      "arity": 2,
+      "body": "(T (repeat (T l (M 1 0 -0.5 (/ 0.5 (tan (/ pi #1))))) #1 (M 1 (/ (* 2 pi) #1) 0 0)) (M #0 0 0 0))"
+     },
+     {
+      "name": "fn_1",
+      "arity": 3,
+      "body": "(repeat (T (T #2 (M 0.5 0 0 0)) (M 1 0 (* #1 (cos (/ pi 4))) (* #1 (sin (/ pi 4))))) #0 (M 1 (/ (* 2 pi) #0) 0 0))"
+     },
+     {
+      "name": "fn_2",
+      "arity": 1,
+      "body": "(T (T c (M 2 0 0 0)) (M #0 0 0 0))"
+     },
+     {
+      "name": "fn_3",
+      "arity": 2,
+      "body": "(C #1 (T r (M #0 0 0 0)))"
+     },
+     {
+      "name": "fn_4",
+      "arity": 2,
+      "body": "(C (C (fn_0 4 #1) (fn_0 #0 6)))"
+     },
+     {
+      "name": "fn_5",
+      "arity": 3,
+      "body": "(C #2 (fn_1 #1 1.5 #0))"
+     },
+     {
+      "name": "fn_6",
+      "arity": 3,
+      "body": "(C #2 (fn_1 #1 3 #0))"
+     },
+     {
+      "name": "fn_7",
+      "arity": 1,
+      "body": "(fn_0 #0 6)"
+     },
+     {
+      "name": "fn_8",
+      "arity": 3,
+      "body": "(fn_5 #2 #1 (C #0 (fn_2 1)))"
+     },
+     {
+      "name": "fn_9",
+      "arity": 0,
+      "body": "(fn_4 4.25 6)"
+     }
+    ],
+    "null1_panics": 1,
+    "null1_totals": [
+     778095,
+     779509,
+     779004,
+     774964,
+     785569
+    ],
+    "null1_mean": 779428.2,
+    "spec1": 0.9052813451798113,
+    "null2_panics": 0,
+    "null2_totals": [
+     780519,
+     780519,
+     780519,
+     780519,
+     780519
+    ],
+    "null2_mean": 780519,
+    "spec2": 0.9067005286159059,
+    "null3_panics": 0,
+    "null3_totals": [
+     780519,
+     780519,
+     780519,
+     780519,
+     780519
+    ],
+    "null3_mean": 780519,
+    "spec3": 0.9067005286159059,
+    "learned_gain": 0.8912076460003825
+   },
+   {
+    "seed": 91004,
+    "orig": 794770,
+    "learned_total": 76549,
+    "learned_rewrite": 64641,
+    "learned_lib": 11908,
+    "n_abstractions": 10,
+    "abstractions": [
+     {
+      "name": "fn_0",
+      "arity": 2,
+      "body": "(T (repeat (T l (M 1 0 -0.5 (/ 0.5 (tan (/ pi #1))))) #1 (M 1 (/ (* 2 pi) #1) 0 0)) (M #0 0 0 0))"
+     },
+     {
+      "name": "fn_1",
+      "arity": 3,
+      "body": "(repeat (T (T #2 (M 0.5 0 0 0)) (M 1 0 (* #1 (cos (/ pi 4))) (* #1 (sin (/ pi 4))))) #0 (M 1 (/ (* 2 pi) #0) 0 0))"
+     },
+     {
+      "name": "fn_2",
+      "arity": 1,
+      "body": "(T (T c (M 2 0 0 0)) (M #0 0 0 0))"
+     },
+     {
+      "name": "fn_3",
+      "arity": 2,
+      "body": "(C #1 (T r (M #0 0 0 0)))"
+     },
+     {
+      "name": "fn_4",
+      "arity": 2,
+      "body": "(C (fn_0 4 #1) (fn_0 #0 6))"
+     },
+     {
+      "name": "fn_5",
+      "arity": 3,
+      "body": "(C #2 (fn_1 #1 #0 r))"
+     },
+     {
+      "name": "fn_6",
+      "arity": 3,
+      "body": "(C #2 (fn_1 #1 #0 c))"
+     },
+     {
+      "name": "fn_7",
+      "arity": 2,
+      "body": "(C (fn_0 4 #1) (fn_2 #0))"
+     },
+     {
+      "name": "fn_8",
+      "arity": 2,
+      "body": "(C #1 (fn_0 #0 6))"
+     },
+     {
+      "name": "fn_9",
+      "arity": 0,
+      "body": "(fn_4 4.25 6)"
+     }
+    ],
+    "null1_panics": 0,
+    "null1_totals": [
+     805668,
+     804557,
+     817586,
+     808900,
+     806476
+    ],
+    "null1_mean": 808637.4,
+    "spec1": 0.9211324030851693,
+    "null2_panics": 0,
+    "null2_totals": [
+     806678,
+     806678,
+     806678,
+     806678,
+     806678
+    ],
+    "null2_mean": 806678,
+    "spec2": 0.9186670357461907,
+    "null3_panics": 0,
+    "null3_totals": [
+     806678,
+     806678,
+     806678,
+     806678,
+     806678
+    ],
+    "null3_mean": 806678,
+    "spec3": 0.9186670357461907,
+    "learned_gain": 0.9036840847037507
+   },
+   {
+    "seed": 91005,
+    "orig": 769722,
+    "learned_total": 79781,
+    "learned_rewrite": 68075,
+    "learned_lib": 11706,
+    "n_abstractions": 10,
+    "abstractions": [
+     {
+      "name": "fn_0",
+      "arity": 2,
+      "body": "(T (repeat (T l (M 1 0 -0.5 (/ 0.5 (tan (/ pi #1))))) #1 (M 1 (/ (* 2 pi) #1) 0 0)) (M #0 0 0 0))"
+     },
+     {
+      "name": "fn_1",
+      "arity": 3,
+      "body": "(repeat (T (T #2 (M 0.5 0 0 0)) (M 1 0 (* #1 (cos (/ pi 4))) (* #1 (sin (/ pi 4))))) #0 (M 1 (/ (* 2 pi) #0) 0 0))"
+     },
+     {
+      "name": "fn_2",
+      "arity": 1,
+      "body": "(T (T c (M 2 0 0 0)) (M #0 0 0 0))"
+     },
+     {
+      "name": "fn_3",
+      "arity": 2,
+      "body": "(C #1 (T r (M #0 0 0 0)))"
+     },
+     {
+      "name": "fn_4",
+      "arity": 2,
+      "body": "(C (fn_0 4 #1) (fn_0 #0 6))"
+     },
+     {
+      "name": "fn_5",
+      "arity": 3,
+      "body": "(C #2 (fn_1 #1 1.5 #0))"
+     },
+     {
+      "name": "fn_6",
+      "arity": 3,
+      "body": "(C #2 (fn_1 #1 3 #0))"
+     },
+     {
+      "name": "fn_7",
+      "arity": 0,
+      "body": "(fn_4 4.25 6)"
+     },
+     {
+      "name": "fn_8",
+      "arity": 2,
+      "body": "(C #1 (fn_0 #0 6))"
+     },
+     {
+      "name": "fn_9",
+      "arity": 2,
+      "body": "(C #1 (fn_2 #0))"
+     }
+    ],
+    "null1_panics": 1,
+    "null1_totals": [
+     780721,
+     779509,
+     784155,
+     783953,
+     784862
+    ],
+    "null1_mean": 782640,
+    "spec1": 0.9131335729003458,
+    "null2_panics": 0,
+    "null2_totals": [
+     781428,
+     781428,
+     781428,
+     781428,
+     781428
+    ],
+    "null2_mean": 781428,
+    "spec2": 0.9115589784363706,
+    "null3_panics": 0,
+    "null3_totals": [
+     781428,
+     781428,
+     781428,
+     781428,
+     781428
+    ],
+    "null3_mean": 781428,
+    "spec3": 0.9115589784363706,
+    "learned_gain": 0.8963508903214408
+   },
+   {
+    "seed": 91006,
+    "orig": 763864,
+    "learned_total": 77256,
+    "learned_rewrite": 65247,
+    "learned_lib": 12009,
+    "n_abstractions": 10,
+    "abstractions": [
+     {
+      "name": "fn_0",
+      "arity": 2,
+      "body": "(T (repeat (T l (M 1 0 -0.5 (/ 0.5 (tan (/ pi #1))))) #1 (M 1 (/ (* 2 pi) #1) 0 0)) (M #0 0 0 0))"
+     },
+     {
+      "name": "fn_1",
+      "arity": 3,
+      "body": "(repeat (T (T #2 (M 0.5 0 0 0)) (M 1 0 (* #1 (cos (/ pi 4))) (* #1 (sin (/ pi 4))))) #0 (M 1 (/ (* 2 pi) #0) 0 0))"
+     },
+     {
+      "name": "fn_2",
+      "arity": 1,
+      "body": "(T (T c (M 2 0 0 0)) (M #0 0 0 0))"
+     },
+     {
+      "name": "fn_3",
+      "arity": 2,
+      "body": "(C #1 (T r (M #0 0 0 0)))"
+     },
+     {
+      "name": "fn_4",
+      "arity": 1,
+      "body": "(C (fn_0 4 6) (fn_0 #0 6))"
+     },
+     {
+      "name": "fn_5",
+      "arity": 3,
+      "body": "(C #2 (fn_1 #1 #0 r))"
+     },
+     {
+      "name": "fn_6",
+      "arity": 3,
+      "body": "(C #2 (fn_1 #1 #0 c))"
+     },
+     {
+      "name": "fn_7",
+      "arity": 2,
+      "body": "(C #1 (fn_0 #0 6))"
+     },
+     {
+      "name": "fn_8",
+      "arity": 0,
+      "body": "(fn_0 4 8)"
+     },
+     {
+      "name": "fn_9",
+      "arity": 3,
+      "body": "(#2 3 #1 (C #0 (fn_2 2)))"
+     }
+    ],
+    "null1_panics": 0,
+    "null1_totals": [
+     778398,
+     774560,
+     773146,
+     778398,
+     776479
+    ],
+    "null1_mean": 776196.2,
+    "spec1": 0.9150060743797325,
+    "null2_panics": 0,
+    "null2_totals": [
+     775873,
+     775873,
+     775873,
+     775873,
+     775873
+    ],
+    "null2_mean": 775873,
+    "spec2": 0.9145829624121571,
+    "null3_panics": 0,
+    "null3_totals": [
+     775873,
+     775873,
+     775873,
+     775873,
+     775873
+    ],
+    "null3_mean": 775873,
+    "spec3": 0.9145829624121571,
+    "learned_gain": 0.8988615774535781
+   },
+   {
+    "seed": 91007,
+    "orig": 745987,
+    "learned_total": 77256,
+    "learned_rewrite": 65247,
+    "learned_lib": 12009,
+    "n_abstractions": 10,
+    "abstractions": [
+     {
+      "name": "fn_0",
+      "arity": 2,
+      "body": "(T (repeat (T l (M 1 0 -0.5 (/ 0.5 (tan (/ pi #1))))) #1 (M 1 (/ (* 2 pi) #1) 0 0)) (M #0 0 0 0))"
+     },
+     {
+      "name": "fn_1",
+      "arity": 3,
+      "body": "(repeat (T (T #2 (M 0.5 0 0 0)) (M 1 0 (* #1 (cos (/ pi 4))) (* #1 (sin (/ pi 4))))) #0 (M 1 (/ (* 2 pi) #0) 0 0))"
+     },
+     {
+      "name": "fn_2",
+      "arity": 1,
+      "body": "(T (T c (M 2 0 0 0)) (M #0 0 0 0))"
+     },
+     {
+      "name": "fn_3",
+      "arity": 2,
+      "body": "(C #1 (T r (M #0 0 0 0)))"
+     },
+     {
+      "name": "fn_4",
+      "arity": 1,
+      "body": "(C (fn_0 4 6) (fn_0 #0 6))"
+     },
+     {
+      "name": "fn_5",
+      "arity": 3,
+      "body": "(C #2 (fn_1 #1 #0 c))"
+     },
+     {
+      "name": "fn_6",
+      "arity": 3,
+      "body": "(C #2 (fn_1 #1 #0 r))"
+     },
+     {
+      "name": "fn_7",
+      "arity": 2,
+      "body": "(C #1 (fn_0 #0 6))"
+     },
+     {
+      "name": "fn_8",
+      "arity": 2,
+      "body": "(C #1 (fn_2 #0))"
+     },
+     {
+      "name": "fn_9",
+      "arity": 3,
+      "body": "(fn_5 3 #2 (#1 2 #0))"
+     }
+    ],
+    "null1_panics": 0,
+    "null1_totals": [
+     752138,
+     761733,
+     754966,
+     758602,
+     754158
+    ],
+    "null1_mean": 756319.4,
+    "spec1": 0.9102885170921209,
+    "null2_panics": 0,
+    "null2_totals": [
+     757996,
+     757996,
+     757996,
+     757996,
+     757996
+    ],
+    "null2_mean": 757996,
+    "spec2": 0.9125360093406454,
+    "null3_panics": 0,
+    "null3_totals": [
+     757996,
+     757996,
+     757996,
+     757996,
+     757996
+    ],
+    "null3_mean": 757996,
+    "spec3": 0.9125360093406454,
+    "learned_gain": 0.8964378735822474
+   },
+   {
+    "seed": 91008,
+    "orig": 769419,
+    "learned_total": 77054,
+    "learned_rewrite": 65146,
+    "learned_lib": 11908,
+    "n_abstractions": 10,
+    "abstractions": [
+     {
+      "name": "fn_0",
+      "arity": 2,
+      "body": "(T (repeat (T l (M 1 0 -0.5 (/ 0.5 (tan (/ pi #1))))) #1 (M 1 (/ (* 2 pi) #1) 0 0)) (M #0 0 0 0))"
+     },
+     {
+      "name": "fn_1",
+      "arity": 3,
+      "body": "(repeat (T (T #2 (M 0.5 0 0 0)) (M 1 0 (* #1 (cos (/ pi 4))) (* #1 (sin (/ pi 4))))) #0 (M 1 (/ (* 2 pi) #0) 0 0))"
+     },
+     {
+      "name": "fn_2",
+      "arity": 1,
+      "body": "(T (T c (M 2 0 0 0)) (M #0 0 0 0))"
+     },
+     {
+      "name": "fn_3",
+      "arity": 2,
+      "body": "(C #1 (T r (M #0 0 0 0)))"
+     },
+     {
+      "name": "fn_4",
+      "arity": 2,
+      "body": "(C (fn_0 4 #1) (fn_0 #0 6))"
+     },
+     {
+      "name": "fn_5",
+      "arity": 3,
+      "body": "(C #2 (fn_1 #1 #0 r))"
+     },
+     {
+      "name": "fn_6",
+      "arity": 3,
+      "body": "(C #2 (fn_1 #1 #0 c))"
+     },
+     {
+      "name": "fn_7",
+      "arity": 2,
+      "body": "(C #1 (fn_0 #0 6))"
+     },
+     {
+      "name": "fn_8",
+      "arity": 2,
+      "body": "(C (fn_0 4 #1) (fn_2 #0))"
+     },
+     {
+      "name": "fn_9",
+      "arity": 0,
+      "body": "(fn_4 4.25 6)"
+     }
+    ],
+    "null1_panics": 0,
+    "null1_totals": [
+     778802,
+     788498,
+     779206,
+     776075,
+     780317
+    ],
+    "null1_mean": 780579.6,
+    "spec1": 0.9143595362214866,
+    "null2_panics": 0,
+    "null2_totals": [
+     781327,
+     781327,
+     781327,
+     781327,
+     781327
+    ],
+    "null2_mean": 781327,
+    "spec2": 0.9153309185242371,
+    "null3_panics": 0,
+    "null3_totals": [
+     781327,
+     781327,
+     781327,
+     781327,
+     781327
+    ],
+    "null3_mean": 781327,
+    "spec3": 0.9153309185242371,
+    "learned_gain": 0.8998543056514071
+   },
+   {
+    "seed": 91009,
+    "orig": 747401,
+    "learned_total": 72812,
+    "learned_rewrite": 61106,
+    "learned_lib": 11706,
+    "n_abstractions": 10,
+    "abstractions": [
+     {
+      "name": "fn_0",
+      "arity": 2,
+      "body": "(T (repeat (T l (M 1 0 -0.5 (/ 0.5 (tan (/ pi #1))))) #1 (M 1 (/ (* 2 pi) #1) 0 0)) (M #0 0 0 0))"
+     },
+     {
+      "name": "fn_1",
+      "arity": 3,
+      "body": "(repeat (T (T #2 (M 0.5 0 0 0)) (M 1 0 (* #1 (cos (/ pi 4))) (* #1 (sin (/ pi 4))))) #0 (M 1 (/ (* 2 pi) #0) 0 0))"
+     },
+     {
+      "name": "fn_2",
+      "arity": 1,
+      "body": "(T (T c (M 2 0 0 0)) (M #0 0 0 0))"
+     },
+     {
+      "name": "fn_3",
+      "arity": 2,
+      "body": "(C #1 (T r (M #0 0 0 0)))"
+     },
+     {
+      "name": "fn_4",
+      "arity": 1,
+      "body": "(C (fn_0 4 6) (fn_0 #0 6))"
+     },
+     {
+      "name": "fn_5",
+      "arity": 3,
+      "body": "(C #2 (fn_1 #1 1.5 #0))"
+     },
+     {
+      "name": "fn_6",
+      "arity": 3,
+      "body": "(C #2 (fn_1 #1 3 #0))"
+     },
+     {
+      "name": "fn_7",
+      "arity": 2,
+      "body": "(C #1 (fn_0 #0 6))"
+     },
+     {
+      "name": "fn_8",
+      "arity": 0,
+      "body": "(fn_0 4 8)"
+     },
+     {
+      "name": "fn_9",
+      "arity": 2,
+      "body": "(C #1 (fn_2 #0))"
+     }
+    ],
+    "null1_panics": 0,
+    "null1_totals": [
+     760925,
+     766581,
+     763349,
+     766783,
+     756380
+    ],
+    "null1_mean": 762803.6,
+    "spec1": 0.923187953989893,
+    "null2_panics": 0,
+    "null2_totals": [
+     759107,
+     759107,
+     759107,
+     759107,
+     759107
+    ],
+    "null2_mean": 759107,
+    "spec2": 0.9182420146614736,
+    "null3_panics": 0,
+    "null3_totals": [
+     759107,
+     759107,
+     759107,
+     759107,
+     759107
+    ],
+    "null3_mean": 759107,
+    "spec3": 0.9182420146614736,
+    "learned_gain": 0.9025797396578276
+   },
+   {
+    "seed": 91010,
+    "orig": 781236,
+    "learned_total": 77559,
+    "learned_rewrite": 65449,
+    "learned_lib": 12110,
+    "n_abstractions": 10,
+    "abstractions": [
+     {
+      "name": "fn_0",
+      "arity": 2,
+      "body": "(T (repeat (T l (M 1 0 -0.5 (/ 0.5 (tan (/ pi #1))))) #1 (M 1 (/ (* 2 pi) #1) 0 0)) (M #0 0 0 0))"
+     },
+     {
+      "name": "fn_1",
+      "arity": 3,
+      "body": "(repeat (T (T #2 (M 0.5 0 0 0)) (M 1 0 (* #1 (cos (/ pi 4))) (* #1 (sin (/ pi 4))))) #0 (M 1 (/ (* 2 pi) #0) 0 0))"
+     },
+     {
+      "name": "fn_2",
+      "arity": 1,
+      "body": "(T (T c (M 2 0 0 0)) (M #0 0 0 0))"
+     },
+     {
+      "name": "fn_3",
+      "arity": 2,
+      "body": "(C #1 (T r (M #0 0 0 0)))"
+     },
+     {
+      "name": "fn_4",
+      "arity": 1,
+      "body": "(C (fn_0 4 6) (fn_0 #0 6))"
+     },
+     {
+      "name": "fn_5",
+      "arity": 3,
+      "body": "(C #2 (fn_1 #1 1.5 #0))"
+     },
+     {
+      "name": "fn_6",
+      "arity": 3,
+      "body": "(C #2 (fn_1 #1 3 #0))"
+     },
+     {
+      "name": "fn_7",
+      "arity": 2,
+      "body": "(C #1 (fn_0 #0 6))"
+     },
+     {
+      "name": "fn_8",
+      "arity": 2,
+      "body": "(C (fn_0 4 #1) (fn_2 #0))"
+     },
+     {
+      "name": "fn_9",
+      "arity": 1,
+      "body": "(C (fn_2 4) (fn_2 #0))"
+     }
+    ],
+    "null1_panics": 0,
+    "null1_totals": [
+     799002,
+     793952,
+     796174,
+     789407,
+     791225
+    ],
+    "null1_mean": 793952,
+    "spec1": 0.9169994726305496,
+    "null2_panics": 0,
+    "null2_totals": [
+     793346,
+     793346,
+     793346,
+     793346,
+     793346
+    ],
+    "null2_mean": 793346,
+    "spec2": 0.9162237787301148,
+    "null3_panics": 0,
+    "null3_totals": [
+     793346,
+     793346,
+     793346,
+     793346,
+     793346
+    ],
+    "null3_mean": 793346,
+    "spec3": 0.9162237787301148,
+    "learned_gain": 0.9007227009508011
+   },
+   {
+    "seed": 91011,
+    "orig": 729524,
+    "learned_total": 76145,
+    "learned_rewrite": 64843,
+    "learned_lib": 11302,
+    "n_abstractions": 10,
+    "abstractions": [
+     {
+      "name": "fn_0",
+      "arity": 2,
+      "body": "(T (repeat (T l (M 1 0 -0.5 (/ 0.5 (tan (/ pi #1))))) #1 (M 1 (/ (* 2 pi) #1) 0 0)) (M #0 0 0 0))"
+     },
+     {
+      "name": "fn_1",
+      "arity": 3,
+      "body": "(repeat (T (T #2 (M 0.5 0 0 0)) (M 1 0 (* #1 (cos (/ pi 4))) (* #1 (sin (/ pi 4))))) #0 (M 1 (/ (* 2 pi) #0) 0 0))"
+     },
+     {
+      "name": "fn_2",
+      "arity": 1,
+      "body": "(T (T c (M 2 0 0 0)) (M #0 0 0 0))"
+     },
+     {
+      "name": "fn_3",
+      "arity": 2,
+      "body": "(C (C (fn_0 4 #1) #0))"
+     },
+     {
+      "name": "fn_4",
+      "arity": 1,
+      "body": "(T r (M #0 0 0 0))"
+     },
+     {
+      "name": "fn_5",
+      "arity": 1,
+      "body": "(C (fn_3 (fn_0 4.25 6) 6 #0))"
+     },
+     {
+      "name": "fn_6",
+      "arity": 1,
+      "body": "(C (C (fn_2 4) #0))"
+     },
+     {
+      "name": "fn_7",
+      "arity": 1,
+      "body": "(fn_0 #0 6)"
+     },
+     {
+      "name": "fn_8",
+      "arity": 1,
+      "body": "(fn_1 #0 1.5 c)"
+     },
+     {
+      "name": "fn_9",
+      "arity": 1,
+      "body": "(fn_1 #0 3 r)"
+     }
+    ],
+    "null1_panics": 1,
+    "null1_totals": [
+     740624,
+     742442,
+     737998,
+     746684,
+     742644
+    ],
+    "null1_mean": 742078.4,
+    "spec1": 0.9128327512186029,
+    "null2_panics": 0,
+    "null2_totals": [
+     740826,
+     740826,
+     740826,
+     740826,
+     740826
+    ],
+    "null2_mean": 740826,
+    "spec2": 0.9111160153744086,
+    "null3_panics": 0,
+    "null3_totals": [
+     740826,
+     740826,
+     740826,
+     740826,
+     740826
+    ],
+    "null3_mean": 740826,
+    "spec3": 0.9111160153744086,
+    "learned_gain": 0.8956237217692632
+   },
+   {
+    "seed": 91012,
+    "orig": 790730,
+    "learned_total": 76751,
+    "learned_rewrite": 65045,
+    "learned_lib": 11706,
+    "n_abstractions": 10,
+    "abstractions": [
+     {
+      "name": "fn_0",
+      "arity": 2,
+      "body": "(T (repeat (T l (M 1 0 -0.5 (/ 0.5 (tan (/ pi #1))))) #1 (M 1 (/ (* 2 pi) #1) 0 0)) (M #0 0 0 0))"
+     },
+     {
+      "name": "fn_1",
+      "arity": 3,
+      "body": "(repeat (T (T #2 (M 0.5 0 0 0)) (M 1 0 (* #1 (cos (/ pi 4))) (* #1 (sin (/ pi 4))))) #0 (M 1 (/ (* 2 pi) #0) 0 0))"
+     },
+     {
+      "name": "fn_2",
+      "arity": 1,
+      "body": "(T (T c (M 2 0 0 0)) (M #0 0 0 0))"
+     },
+     {
+      "name": "fn_3",
+      "arity": 2,
+      "body": "(C #1 (T r (M #0 0 0 0)))"
+     },
+     {
+      "name": "fn_4",
+      "arity": 1,
+      "body": "(C (fn_0 4 6) (fn_0 #0 6))"
+     },
+     {
+      "name": "fn_5",
+      "arity": 3,
+      "body": "(C #2 (fn_1 #1 #0 r))"
+     },
+     {
+      "name": "fn_6",
+      "arity": 3,
+      "body": "(C #2 (fn_1 #1 #0 c))"
+     },
+     {
+      "name": "fn_7",
+      "arity": 2,
+      "body": "(C #1 (fn_0 #0 6))"
+     },
+     {
+      "name": "fn_8",
+      "arity": 0,
+      "body": "(fn_0 4 8)"
+     },
+     {
+      "name": "fn_9",
+      "arity": 2,
+      "body": "(C #1 (fn_2 #0))"
+     }
+    ],
+    "null1_panics": 0,
+    "null1_totals": [
+     807991,
+     804355,
+     799709,
+     809809,
+     800113
+    ],
+    "null1_mean": 804395.4,
+    "spec1": 0.9202185322423584,
+    "null2_panics": 0,
+    "null2_totals": [
+     802436,
+     802436,
+     802436,
+     802436,
+     802436
+    ],
+    "null2_mean": 802436,
+    "spec2": 0.9177405688414503,
+    "null3_panics": 0,
+    "null3_totals": [
+     802436,
+     802436,
+     802436,
+     802436,
+     802436
+    ],
+    "null3_mean": 802436,
+    "spec3": 0.9177405688414503,
+    "learned_gain": 0.90293652700669
+   },
+   {
+    "seed": 91013,
+    "orig": 778004,
+    "learned_total": 79882,
+    "learned_rewrite": 68176,
+    "learned_lib": 11706,
+    "n_abstractions": 10,
+    "abstractions": [
+     {
+      "name": "fn_0",
+      "arity": 2,
+      "body": "(T (repeat (T l (M 1 0 -0.5 (/ 0.5 (tan (/ pi #1))))) #1 (M 1 (/ (* 2 pi) #1) 0 0)) (M #0 0 0 0))"
+     },
+     {
+      "name": "fn_1",
+      "arity": 3,
+      "body": "(repeat (T (T #2 (M 0.5 0 0 0)) (M 1 0 (* #1 (cos (/ pi 4))) (* #1 (sin (/ pi 4))))) #0 (M 1 (/ (* 2 pi) #0) 0 0))"
+     },
+     {
+      "name": "fn_2",
+      "arity": 1,
+      "body": "(T (T c (M 2 0 0 0)) (M #0 0 0 0))"
+     },
+     {
+      "name": "fn_3",
+      "arity": 2,
+      "body": "(C #1 (T r (M #0 0 0 0)))"
+     },
+     {
+      "name": "fn_4",
+      "arity": 2,
+      "body": "(C (fn_0 4 #1) (fn_0 #0 6))"
+     },
+     {
+      "name": "fn_5",
+      "arity": 3,
+      "body": "(C #2 (fn_1 #1 3 #0))"
+     },
+     {
+      "name": "fn_6",
+      "arity": 3,
+      "body": "(C #2 (fn_1 #1 1.5 #0))"
+     },
+     {
+      "name": "fn_7",
+      "arity": 2,
+      "body": "(C #1 (fn_0 #0 6))"
+     },
+     {
+      "name": "fn_8",
+      "arity": 0,
+      "body": "(fn_4 4.25 6)"
+     },
+     {
+      "name": "fn_9",
+      "arity": 2,
+      "body": "(C #1 (fn_2 #0))"
+     }
+    ],
+    "null1_panics": 0,
+    "null1_totals": [
+     792740,
+     790518,
+     787185,
+     794962,
+     793750
+    ],
+    "null1_mean": 791831,
+    "spec1": 0.9150968375483931,
+    "null2_panics": 0,
+    "null2_totals": [
+     789710,
+     789710,
+     789710,
+     789710,
+     789710
+    ],
+    "null2_mean": 789710,
+    "spec2": 0.9123706304851903,
+    "null3_panics": 0,
+    "null3_totals": [
+     789710,
+     789710,
+     789710,
+     789710,
+     789710
+    ],
+    "null3_mean": 789710,
+    "spec3": 0.9123706304851903,
+    "learned_gain": 0.8973244353499468
+   },
+   {
+    "seed": 91014,
+    "orig": 757905,
+    "learned_total": 75539,
+    "learned_rewrite": 63631,
+    "learned_lib": 11908,
+    "n_abstractions": 10,
+    "abstractions": [
+     {
+      "name": "fn_0",
+      "arity": 2,
+      "body": "(T (repeat (T l (M 1 0 -0.5 (/ 0.5 (tan (/ pi #1))))) #1 (M 1 (/ (* 2 pi) #1) 0 0)) (M #0 0 0 0))"
+     },
+     {
+      "name": "fn_1",
+      "arity": 3,
+      "body": "(repeat (T (T #2 (M 0.5 0 0 0)) (M 1 0 (* #1 (cos (/ pi 4))) (* #1 (sin (/ pi 4))))) #0 (M 1 (/ (* 2 pi) #0) 0 0))"
+     },
+     {
+      "name": "fn_2",
+      "arity": 1,
+      "body": "(T (T c (M 2 0 0 0)) (M #0 0 0 0))"
+     },
+     {
+      "name": "fn_3",
+      "arity": 2,
+      "body": "(C #1 (T r (M #0 0 0 0)))"
+     },
+     {
+      "name": "fn_4",
+      "arity": 2,
+      "body": "(C (fn_0 4 #1) (fn_0 #0 6))"
+     },
+     {
+      "name": "fn_5",
+      "arity": 3,
+      "body": "(C #2 (fn_1 #1 #0 c))"
+     },
+     {
+      "name": "fn_6",
+      "arity": 3,
+      "body": "(C #2 (fn_1 #1 #0 r))"
+     },
+     {
+      "name": "fn_7",
+      "arity": 2,
+      "body": "(C (fn_0 4 #1) (fn_2 #0))"
+     },
+     {
+      "name": "fn_8",
+      "arity": 2,
+      "body": "(C #1 (fn_0 #0 6))"
+     },
+     {
+      "name": "fn_9",
+      "arity": 0,
+      "body": "(fn_4 4.25 6)"
+     }
+    ],
+    "null1_panics": 0,
+    "null1_totals": [
+     766076,
+     767086,
+     771025,
+     769712,
+     768904
+    ],
+    "null1_mean": 768560.6,
+    "spec1": 0.9143911176202822,
+    "null2_panics": 0,
+    "null2_totals": [
+     769813,
+     769813,
+     769813,
+     769813,
+     769813
+    ],
+    "null2_mean": 769813,
+    "spec2": 0.9160435674655795,
+    "null3_panics": 0,
+    "null3_totals": [
+     769813,
+     769813,
+     769813,
+     769813,
+     769813
+    ],
+    "null3_mean": 769813,
+    "spec3": 0.9160435674655795,
+    "learned_gain": 0.9003318357841682
+   },
+   {
+    "seed": 91015,
+    "orig": 784670,
+    "learned_total": 78064,
+    "learned_rewrite": 65954,
+    "learned_lib": 12110,
+    "n_abstractions": 10,
+    "abstractions": [
+     {
+      "name": "fn_0",
+      "arity": 2,
+      "body": "(T (repeat (T l (M 1 0 -0.5 (/ 0.5 (tan (/ pi #1))))) #1 (M 1 (/ (* 2 pi) #1) 0 0)) (M #0 0 0 0))"
+     },
+     {
+      "name": "fn_1",
+      "arity": 3,
+      "body": "(repeat (T (T #2 (M 0.5 0 0 0)) (M 1 0 (* #1 (cos (/ pi 4))) (* #1 (sin (/ pi 4))))) #0 (M 1 (/ (* 2 pi) #0) 0 0))"
+     },
+     {
+      "name": "fn_2",
+      "arity": 1,
+      "body": "(T (T c (M 2 0 0 0)) (M #0 0 0 0))"
+     },
+     {
+      "name": "fn_3",
+      "arity": 2,
+      "body": "(C #1 (T r (M #0 0 0 0)))"
+     },
+     {
+      "name": "fn_4",
+      "arity": 1,
+      "body": "(C (fn_0 4 6) (fn_0 #0 6))"
+     },
+     {
+      "name": "fn_5",
+      "arity": 3,
+      "body": "(C #2 (fn_1 #1 #0 r))"
+     },
+     {
+      "name": "fn_6",
+      "arity": 3,
+      "body": "(C #2 (fn_1 #1 #0 c))"
+     },
+     {
+      "name": "fn_7",
+      "arity": 2,
+      "body": "(C #1 (fn_0 #0 6))"
+     },
+     {
+      "name": "fn_8",
+      "arity": 2,
+      "body": "(C (fn_0 4 #1) (fn_2 #0))"
+     },
+     {
+      "name": "fn_9",
+      "arity": 2,
+      "body": "(fn_3 #1 (fn_0 4 #0))"
+     }
+    ],
+    "null1_panics": 0,
+    "null1_totals": [
+     806577,
+     791528,
+     796780,
+     803446,
+     796679
+    ],
+    "null1_mean": 799002,
+    "spec1": 0.9187785948233015,
+    "null2_panics": 0,
+    "null2_totals": [
+     796780,
+     796780,
+     796780,
+     796780,
+     796780
+    ],
+    "null2_mean": 796780,
+    "spec2": 0.9159468311519492,
+    "null3_panics": 0,
+    "null3_totals": [
+     796780,
+     796780,
+     796780,
+     796780,
+     796780
+    ],
+    "null3_mean": 796780,
+    "spec3": 0.9159468311519492,
+    "learned_gain": 0.9005135917009698
+   },
+   {
+    "seed": 91016,
+    "orig": 755481,
+    "learned_total": 82710,
+    "learned_rewrite": 70802,
+    "learned_lib": 11908,
+    "n_abstractions": 10,
+    "abstractions": [
+     {
+      "name": "fn_0",
+      "arity": 2,
+      "body": "(T (repeat (T l (M 1 0 -0.5 (/ 0.5 (tan (/ pi #1))))) #1 (M 1 (/ (* 2 pi) #1) 0 0)) (M #0 0 0 0))"
+     },
+     {
+      "name": "fn_1",
+      "arity": 3,
+      "body": "(repeat (T (T #2 (M 0.5 0 0 0)) (M 1 0 (* #1 (cos (/ pi 4))) (* #1 (sin (/ pi 4))))) #0 (M 1 (/ (* 2 pi) #0) 0 0))"
+     },
+     {
+      "name": "fn_2",
+      "arity": 1,
+      "body": "(T (T c (M 2 0 0 0)) (M #0 0 0 0))"
+     },
+     {
+      "name": "fn_3",
+      "arity": 2,
+      "body": "(C #1 (T r (M #0 0 0 0)))"
+     },
+     {
+      "name": "fn_4",
+      "arity": 2,
+      "body": "(C (C (fn_0 4 #1) (fn_0 #0 6)))"
+     },
+     {
+      "name": "fn_5",
+      "arity": 3,
+      "body": "(C #2 (fn_1 #1 1.5 #0))"
+     },
+     {
+      "name": "fn_6",
+      "arity": 3,
+      "body": "(C #2 (fn_1 #1 3 #0))"
+     },
+     {
+      "name": "fn_7",
+      "arity": 1,
+      "body": "(fn_0 #0 6)"
+     },
+     {
+      "name": "fn_8",
+      "arity": 3,
+      "body": "(fn_5 #2 #1 (C #0 (fn_2 1)))"
+     },
+     {
+      "name": "fn_9",
+      "arity": 0,
+      "body": "(fn_0 4 8)"
+     }
+    ],
+    "null1_panics": 0,
+    "null1_totals": [
+     768803,
+     764965,
+     769712,
+     768500,
+     762844
+    ],
+    "null1_mean": 766964.8,
+    "spec1": 0.905720726265783,
+    "null2_panics": 0,
+    "null2_totals": [
+     767389,
+     767389,
+     767389,
+     767389,
+     767389
+    ],
+    "null2_mean": 767389,
+    "spec2": 0.9062822228487546,
+    "null3_panics": 0,
+    "null3_totals": [
+     767389,
+     767389,
+     767389,
+     767389,
+     767389
+    ],
+    "null3_mean": 767389,
+    "spec3": 0.9062822228487546,
+    "learned_gain": 0.8905200792607624
+   },
+   {
+    "seed": 91017,
+    "orig": 756794,
+    "learned_total": 78468,
+    "learned_rewrite": 67065,
+    "learned_lib": 11403,
+    "n_abstractions": 10,
+    "abstractions": [
+     {
+      "name": "fn_0",
+      "arity": 2,
+      "body": "(T (repeat (T l (M 1 0 -0.5 (/ 0.5 (tan (/ pi #1))))) #1 (M 1 (/ (* 2 pi) #1) 0 0)) (M #0 0 0 0))"
+     },
+     {
+      "name": "fn_1",
+      "arity": 3,
+      "body": "(repeat (T (T #2 (M 0.5 0 0 0)) (M 1 0 (* #1 (cos (/ pi 4))) (* #1 (sin (/ pi 4))))) #0 (M 1 (/ (* 2 pi) #0) 0 0))"
+     },
+     {
+      "name": "fn_2",
+      "arity": 1,
+      "body": "(T (T c (M 2 0 0 0)) (M #0 0 0 0))"
+     },
+     {
+      "name": "fn_3",
+      "arity": 2,
+      "body": "(C #1 (T r (M #0 0 0 0)))"
+     },
+     {
+      "name": "fn_4",
+      "arity": 2,
+      "body": "(C (fn_0 4 #1) (fn_0 #0 6))"
+     },
+     {
+      "name": "fn_5",
+      "arity": 3,
+      "body": "(C #2 (fn_1 #1 3 #0))"
+     },
+     {
+      "name": "fn_6",
+      "arity": 3,
+      "body": "(C #2 (fn_1 #1 1.5 #0))"
+     },
+     {
+      "name": "fn_7",
+      "arity": 0,
+      "body": "(fn_4 4.25 6)"
+     },
+     {
+      "name": "fn_8",
+      "arity": 0,
+      "body": "(C (fn_2 4))"
+     },
+     {
+      "name": "fn_9",
+      "arity": 1,
+      "body": "(fn_0 #0 6)"
+     }
+    ],
+    "null1_panics": 0,
+    "null1_totals": [
+     770924,
+     768500,
+     764056,
+     765066,
+     769914
+    ],
+    "null1_mean": 767692,
+    "spec1": 0.9107154655031621,
+    "null2_panics": 0,
+    "null2_totals": [
+     768197,
+     768197,
+     768197,
+     768197,
+     768197
+    ],
+    "null2_mean": 768197,
+    "spec2": 0.9113827540916022,
+    "null3_panics": 0,
+    "null3_totals": [
+     768197,
+     768197,
+     768197,
+     768197,
+     768197
+    ],
+    "null3_mean": 768197,
+    "spec3": 0.9113827540916022,
+    "learned_gain": 0.8963152456282687
+   },
+   {
+    "seed": 91018,
+    "orig": 741139,
+    "learned_total": 80084,
+    "learned_rewrite": 68075,
+    "learned_lib": 12009,
+    "n_abstractions": 10,
+    "abstractions": [
+     {
+      "name": "fn_0",
+      "arity": 2,
+      "body": "(T (repeat (T l (M 1 0 -0.5 (/ 0.5 (tan (/ pi #1))))) #1 (M 1 (/ (* 2 pi) #1) 0 0)) (M #0 0 0 0))"
+     },
+     {
+      "name": "fn_1",
+      "arity": 3,
+      "body": "(repeat (T (T #2 (M 0.5 0 0 0)) (M 1 0 (* #1 (cos (/ pi 4))) (* #1 (sin (/ pi 4))))) #0 (M 1 (/ (* 2 pi) #0) 0 0))"
+     },
+     {
+      "name": "fn_2",
+      "arity": 1,
+      "body": "(T (T c (M 2 0 0 0)) (M #0 0 0 0))"
+     },
+     {
+      "name": "fn_3",
+      "arity": 2,
+      "body": "(C #1 (T r (M #0 0 0 0)))"
+     },
+     {
+      "name": "fn_4",
+      "arity": 2,
+      "body": "(C (fn_0 4 #1) (fn_0 #0 6))"
+     },
+     {
+      "name": "fn_5",
+      "arity": 3,
+      "body": "(C #2 (fn_1 #1 3 #0))"
+     },
+     {
+      "name": "fn_6",
+      "arity": 3,
+      "body": "(C #2 (fn_1 #1 1.5 #0))"
+     },
+     {
+      "name": "fn_7",
+      "arity": 3,
+      "body": "(fn_5 #2 #1 (C #0 (fn_2 2)))"
+     },
+     {
+      "name": "fn_8",
+      "arity": 0,
+      "body": "(fn_4 4.25 6)"
+     },
+     {
+      "name": "fn_9",
+      "arity": 2,
+      "body": "(C #1 (fn_0 #0 6))"
+     }
+    ],
+    "null1_panics": 1,
+    "null1_totals": [
+     754865,
+     753552,
+     753451,
+     754158,
+     753148
+    ],
+    "null1_mean": 753834.8,
+    "spec1": 0.9090748159252179,
+    "null2_panics": 0,
+    "null2_totals": [
+     753148,
+     753148,
+     753148,
+     753148,
+     753148
+    ],
+    "null2_mean": 753148,
+    "spec2": 0.9081481341556712,
+    "null3_panics": 0,
+    "null3_totals": [
+     753148,
+     753148,
+     753148,
+     753148,
+     753148
+    ],
+    "null3_mean": 753148,
+    "spec3": 0.9081481341556712,
+    "learned_gain": 0.891944695934231
+   },
+   {
+    "seed": 91019,
+    "orig": 814667,
+    "learned_total": 79579,
+    "learned_rewrite": 67469,
+    "learned_lib": 12110,
+    "n_abstractions": 10,
+    "abstractions": [
+     {
+      "name": "fn_0",
+      "arity": 2,
+      "body": "(T (repeat (T l (M 1 0 -0.5 (/ 0.5 (tan (/ pi #1))))) #1 (M 1 (/ (* 2 pi) #1) 0 0)) (M #0 0 0 0))"
+     },
+     {
+      "name": "fn_1",
+      "arity": 3,
+      "body": "(repeat (T (T #2 (M 0.5 0 0 0)) (M 1 0 (* #1 (cos (/ pi 4))) (* #1 (sin (/ pi 4))))) #0 (M 1 (/ (* 2 pi) #0) 0 0))"
+     },
+     {
+      "name": "fn_2",
+      "arity": 1,
+      "body": "(T (T c (M 2 0 0 0)) (M #0 0 0 0))"
+     },
+     {
+      "name": "fn_3",
+      "arity": 2,
+      "body": "(C #1 (T r (M #0 0 0 0)))"
+     },
+     {
+      "name": "fn_4",
+      "arity": 2,
+      "body": "(C (fn_0 4 #1) (fn_0 #0 6))"
+     },
+     {
+      "name": "fn_5",
+      "arity": 3,
+      "body": "(C #2 (fn_1 #1 #0 c))"
+     },
+     {
+      "name": "fn_6",
+      "arity": 3,
+      "body": "(C #2 (fn_1 #1 #0 r))"
+     },
+     {
+      "name": "fn_7",
+      "arity": 2,
+      "body": "(C #1 (fn_0 #0 6))"
+     },
+     {
+      "name": "fn_8",
+      "arity": 2,
+      "body": "(C (fn_0 4 #1) (fn_2 #0))"
+     },
+     {
+      "name": "fn_9",
+      "arity": 1,
+      "body": "(C (fn_2 4) (fn_2 #0))"
+     }
+    ],
+    "null1_panics": 0,
+    "null1_totals": [
+     828494,
+     833746,
+     821222,
+     824252,
+     829908
+    ],
+    "null1_mean": 827524.4,
+    "spec1": 0.9180995425124622,
+    "null2_panics": 0,
+    "null2_totals": [
+     826777,
+     826777,
+     826777,
+     826777,
+     826777
+    ],
+    "null2_mean": 826777,
+    "spec2": 0.9171821124459442,
+    "null3_panics": 0,
+    "null3_totals": [
+     826777,
+     826777,
+     826777,
+     826777,
+     826777
+    ],
+    "null3_mean": 826777,
+    "spec3": 0.9171821124459442,
+    "learned_gain": 0.9023171430780921
+   },
+   {
+    "seed": 91020,
+    "orig": 770530,
+    "learned_total": 77963,
+    "learned_rewrite": 66459,
+    "learned_lib": 11504,
+    "n_abstractions": 10,
+    "abstractions": [
+     {
+      "name": "fn_0",
+      "arity": 2,
+      "body": "(T (repeat (T l (M 1 0 -0.5 (/ 0.5 (tan (/ pi #1))))) #1 (M 1 (/ (* 2 pi) #1) 0 0)) (M #0 0 0 0))"
+     },
+     {
+      "name": "fn_1",
+      "arity": 3,
+      "body": "(repeat (T (T #2 (M 0.5 0 0 0)) (M 1 0 (* #1 (cos (/ pi 4))) (* #1 (sin (/ pi 4))))) #0 (M 1 (/ (* 2 pi) #0) 0 0))"
+     },
+     {
+      "name": "fn_2",
+      "arity": 1,
+      "body": "(T (T c (M 2 0 0 0)) (M #0 0 0 0))"
+     },
+     {
+      "name": "fn_3",
+      "arity": 2,
+      "body": "(C (C (fn_0 4 #1) (fn_0 #0 6)))"
+     },
+     {
+      "name": "fn_4",
+      "arity": 1,
+      "body": "(T r (M #0 0 0 0))"
+     },
+     {
+      "name": "fn_5",
+      "arity": 2,
+      "body": "(C (C (fn_0 4 #1) #0))"
+     },
+     {
+      "name": "fn_6",
+      "arity": 1,
+      "body": "(C (C (fn_2 4) #0))"
+     },
+     {
+      "name": "fn_7",
+      "arity": 1,
+      "body": "(C (fn_3 4.25 6 #0))"
+     },
+     {
+      "name": "fn_8",
+      "arity": 1,
+      "body": "(fn_1 #0 1.5 r)"
+     },
+     {
+      "name": "fn_9",
+      "arity": 1,
+      "body": "(fn_1 #0 3)"
+     }
+    ],
+    "null1_panics": 0,
+    "null1_totals": [
+     779610,
+     778398,
+     780115,
+     777792,
+     782943
+    ],
+    "null1_mean": 779771.6,
+    "spec1": 0.9108128171518305,
+    "null2_panics": 0,
+    "null2_totals": [
+     782034,
+     782034,
+     782034,
+     782034,
+     782034
+    ],
+    "null2_mean": 782034,
+    "spec2": 0.9137489779761983,
+    "null3_panics": 0,
+    "null3_totals": [
+     782034,
+     782034,
+     782034,
+     782034,
+     782034
+    ],
+    "null3_mean": 782034,
+    "spec3": 0.9137489779761983,
+    "learned_gain": 0.8988189947179215
+   },
+   {
+    "seed": 91021,
+    "orig": 797598,
+    "learned_total": 79478,
+    "learned_rewrite": 67065,
+    "learned_lib": 12413,
+    "n_abstractions": 10,
+    "abstractions": [
+     {
+      "name": "fn_0",
+      "arity": 2,
+      "body": "(T (repeat (T l (M 1 0 -0.5 (/ 0.5 (tan (/ pi #1))))) #1 (M 1 (/ (* 2 pi) #1) 0 0)) (M #0 0 0 0))"
+     },
+     {
+      "name": "fn_1",
+      "arity": 3,
+      "body": "(repeat (T (T #2 (M 0.5 0 0 0)) (M 1 0 (* #1 (cos (/ pi 4))) (* #1 (sin (/ pi 4))))) #0 (M 1 (/ (* 2 pi) #0) 0 0))"
+     },
+     {
+      "name": "fn_2",
+      "arity": 1,
+      "body": "(T (T c (M 2 0 0 0)) (M #0 0 0 0))"
+     },
+     {
+      "name": "fn_3",
+      "arity": 2,
+      "body": "(C #1 (T r (M #0 0 0 0)))"
+     },
+     {
+      "name": "fn_4",
+      "arity": 2,
+      "body": "(C (fn_0 4 #1) (fn_0 #0 6))"
+     },
+     {
+      "name": "fn_5",
+      "arity": 3,
+      "body": "(C #2 (fn_1 #1 #0 c))"
+     },
+     {
+      "name": "fn_6",
+      "arity": 3,
+      "body": "(C #2 (fn_1 #1 #0 r))"
+     },
+     {
+      "name": "fn_7",
+      "arity": 3,
+      "body": "(#2 1.5 #1 (C #0 (fn_2 1)))"
+     },
+     {
+      "name": "fn_8",
+      "arity": 2,
+      "body": "(C #1 (fn_0 #0 6))"
+     },
+     {
+      "name": "fn_9",
+      "arity": 3,
+      "body": "(#2 3 #1 (C #0 (fn_2 2)))"
+     }
+    ],
+    "null1_panics": 0,
+    "null1_totals": [
+     810213,
+     813647,
+     815061,
+     806375,
+     808395
+    ],
+    "null1_mean": 810738.2,
+    "spec1": 0.9168280261485109,
+    "null2_panics": 0,
+    "null2_totals": [
+     810011,
+     810011,
+     810011,
+     810011,
+     810011
+    ],
+    "null2_mean": 810011,
+    "spec2": 0.9159162886566917,
+    "null3_panics": 0,
+    "null3_totals": [
+     810011,
+     810011,
+     810011,
+     810011,
+     810011
+    ],
+    "null3_mean": 810011,
+    "spec3": 0.9159162886566917,
+    "learned_gain": 0.9003533108157242
+   },
+   {
+    "seed": 91022,
+    "orig": 732251,
+    "learned_total": 78872,
+    "learned_rewrite": 67065,
+    "learned_lib": 11807,
+    "n_abstractions": 10,
+    "abstractions": [
+     {
+      "name": "fn_0",
+      "arity": 2,
+      "body": "(T (repeat (T l (M 1 0 -0.5 (/ 0.5 (tan (/ pi #1))))) #1 (M 1 (/ (* 2 pi) #1) 0 0)) (M #0 0 0 0))"
+     },
+     {
+      "name": "fn_1",
+      "arity": 3,
+      "body": "(repeat (T (T #2 (M 0.5 0 0 0)) (M 1 0 (* #1 (cos (/ pi 4))) (* #1 (sin (/ pi 4))))) #0 (M 1 (/ (* 2 pi) #0) 0 0))"
+     },
+     {
+      "name": "fn_2",
+      "arity": 1,
+      "body": "(T (T c (M 2 0 0 0)) (M #0 0 0 0))"
+     },
+     {
+      "name": "fn_3",
+      "arity": 1,
+      "body": "(C (C (fn_0 4 6) (fn_0 #0 6)))"
+     },
+     {
+      "name": "fn_4",
+      "arity": 1,
+      "body": "(T r (M #0 0 0 0))"
+     },
+     {
+      "name": "fn_5",
+      "arity": 2,
+      "body": "(C (C (fn_0 4 #1) #0))"
+     },
+     {
+      "name": "fn_6",
+      "arity": 1,
+      "body": "(C (C (fn_2 4) #0))"
+     },
+     {
+      "name": "fn_7",
+      "arity": 3,
+      "body": "(C (fn_3 4.25 #2) (fn_1 #1 1.5 #0))"
+     },
+     {
+      "name": "fn_8",
+      "arity": 1,
+      "body": "(fn_1 #0 3 r)"
+     },
+     {
+      "name": "fn_9",
+      "arity": 1,
+      "body": "(fn_0 #0 6)"
+     }
+    ],
+    "null1_panics": 0,
+    "null1_totals": [
+     738604,
+     742745,
+     744664,
+     744159,
+     747694
+    ],
+    "null1_mean": 743573.2,
+    "spec1": 0.9077504844650263,
+    "null2_panics": 0,
+    "null2_totals": [
+     744058,
+     744058,
+     744058,
+     744058,
+     744058
+    ],
+    "null2_mean": 744058,
+    "spec2": 0.9084125525263879,
+    "null3_panics": 0,
+    "null3_totals": [
+     744058,
+     744058,
+     744058,
+     744058,
+     744058
+    ],
+    "null3_mean": 744058,
+    "spec3": 0.9084125525263879,
+    "learned_gain": 0.8922883000501194
+   },
+   {
+    "seed": 91023,
+    "orig": 805779,
+    "learned_total": 79882,
+    "learned_rewrite": 67671,
+    "learned_lib": 12211,
+    "n_abstractions": 10,
+    "abstractions": [
+     {
+      "name": "fn_0",
+      "arity": 2,
+      "body": "(T (repeat (T l (M 1 0 -0.5 (/ 0.5 (tan (/ pi #1))))) #1 (M 1 (/ (* 2 pi) #1) 0 0)) (M #0 0 0 0))"
+     },
+     {
+      "name": "fn_1",
+      "arity": 3,
+      "body": "(repeat (T (T #2 (M 0.5 0 0 0)) (M 1 0 (* #1 (cos (/ pi 4))) (* #1 (sin (/ pi 4))))) #0 (M 1 (/ (* 2 pi) #0) 0 0))"
+     },
+     {
+      "name": "fn_2",
+      "arity": 1,
+      "body": "(T (T c (M 2 0 0 0)) (M #0 0 0 0))"
+     },
+     {
+      "name": "fn_3",
+      "arity": 2,
+      "body": "(C #1 (T r (M #0 0 0 0)))"
+     },
+     {
+      "name": "fn_4",
+      "arity": 1,
+      "body": "(C (fn_0 4 6) (fn_0 #0 6))"
+     },
+     {
+      "name": "fn_5",
+      "arity": 3,
+      "body": "(C #2 (fn_1 #1 3 #0))"
+     },
+     {
+      "name": "fn_6",
+      "arity": 3,
+      "body": "(C #2 (fn_1 #1 1.5 #0))"
+     },
+     {
+      "name": "fn_7",
+      "arity": 2,
+      "body": "(C #1 (fn_0 #0 6))"
+     },
+     {
+      "name": "fn_8",
+      "arity": 2,
+      "body": "(C (fn_0 4 #1) (fn_2 #0))"
+     },
+     {
+      "name": "fn_9",
+      "arity": 3,
+      "body": "(fn_5 c #2 (#1 2 #0))"
+     }
+    ],
+    "null1_panics": 0,
+    "null1_totals": [
+     817687,
+     820111,
+     818091,
+     815869,
+     821424
+    ],
+    "null1_mean": 818636.4,
+    "spec1": 0.9168201206534298,
+    "null2_panics": 0,
+    "null2_totals": [
+     817990,
+     817990,
+     817990,
+     817990,
+     817990
+    ],
+    "null2_mean": 817990,
+    "spec2": 0.9160179155823123,
+    "null3_panics": 0,
+    "null3_totals": [
+     817990,
+     817990,
+     817990,
+     817990,
+     817990
+    ],
+    "null3_mean": 817990,
+    "spec3": 0.9160179155823123,
+    "learned_gain": 0.9008636363072257
+   },
+   {
+    "seed": 91024,
+    "orig": 738715,
+    "learned_total": 74024,
+    "learned_rewrite": 62116,
+    "learned_lib": 11908,
+    "n_abstractions": 10,
+    "abstractions": [
+     {
+      "name": "fn_0",
+      "arity": 2,
+      "body": "(T (repeat (T l (M 1 0 -0.5 (/ 0.5 (tan (/ pi #1))))) #1 (M 1 (/ (* 2 pi) #1) 0 0)) (M #0 0 0 0))"
+     },
+     {
+      "name": "fn_1",
+      "arity": 3,
+      "body": "(repeat (T (T #2 (M 0.5 0 0 0)) (M 1 0 (* #1 (cos (/ pi 4))) (* #1 (sin (/ pi 4))))) #0 (M 1 (/ (* 2 pi) #0) 0 0))"
+     },
+     {
+      "name": "fn_2",
+      "arity": 1,
+      "body": "(T (T c (M 2 0 0 0)) (M #0 0 0 0))"
+     },
+     {
+      "name": "fn_3",
+      "arity": 2,
+      "body": "(C #1 (T r (M #0 0 0 0)))"
+     },
+     {
+      "name": "fn_4",
+      "arity": 2,
+      "body": "(C (fn_0 4 #1) (fn_0 #0 6))"
+     },
+     {
+      "name": "fn_5",
+      "arity": 3,
+      "body": "(C #2 (fn_1 #1 1.5 #0))"
+     },
+     {
+      "name": "fn_6",
+      "arity": 3,
+      "body": "(C #2 (fn_1 #1 3 #0))"
+     },
+     {
+      "name": "fn_7",
+      "arity": 2,
+      "body": "(C #1 (fn_0 #0 6))"
+     },
+     {
+      "name": "fn_8",
+      "arity": 0,
+      "body": "(fn_4 4.25 6)"
+     },
+     {
+      "name": "fn_9",
+      "arity": 2,
+      "body": "(C (fn_0 4 #1) (fn_2 #0))"
+     }
+    ],
+    "null1_panics": 0,
+    "null1_totals": [
+     756784,
+     750017,
+     753653,
+     751128,
+     751734
+    ],
+    "null1_mean": 752663.2,
+    "spec1": 0.9186752671869394,
+    "null2_panics": 0,
+    "null2_totals": [
+     750623,
+     750623,
+     750623,
+     750623,
+     750623
+    ],
+    "null2_mean": 750623,
+    "spec2": 0.9159134442917769,
+    "null3_panics": 0,
+    "null3_totals": [
+     750623,
+     750623,
+     750623,
+     750623,
+     750623
+    ],
+    "null3_mean": 750623,
+    "spec3": 0.9159134442917769,
+    "learned_gain": 0.8997935604394117
+   },
+   {
+    "seed": 91025,
+    "orig": 775782,
+    "learned_total": 77559,
+    "learned_rewrite": 65449,
+    "learned_lib": 12110,
+    "n_abstractions": 10,
+    "abstractions": [
+     {
+      "name": "fn_0",
+      "arity": 2,
+      "body": "(T (repeat (T l (M 1 0 -0.5 (/ 0.5 (tan (/ pi #1))))) #1 (M 1 (/ (* 2 pi) #1) 0 0)) (M #0 0 0 0))"
+     },
+     {
+      "name": "fn_1",
+      "arity": 3,
+      "body": "(repeat (T (T #2 (M 0.5 0 0 0)) (M 1 0 (* #1 (cos (/ pi 4))) (* #1 (sin (/ pi 4))))) #0 (M 1 (/ (* 2 pi) #0) 0 0))"
+     },
+     {
+      "name": "fn_2",
+      "arity": 1,
+      "body": "(T (T c (M 2 0 0 0)) (M #0 0 0 0))"
+     },
+     {
+      "name": "fn_3",
+      "arity": 2,
+      "body": "(C #1 (T r (M #0 0 0 0)))"
+     },
+     {
+      "name": "fn_4",
+      "arity": 1,
+      "body": "(C (fn_0 4 6) (fn_0 #0 6))"
+     },
+     {
+      "name": "fn_5",
+      "arity": 3,
+      "body": "(C #2 (fn_1 #1 #0 c))"
+     },
+     {
+      "name": "fn_6",
+      "arity": 3,
+      "body": "(C #2 (fn_1 #1 #0 r))"
+     },
+     {
+      "name": "fn_7",
+      "arity": 2,
+      "body": "(C #1 (fn_0 #0 6))"
+     },
+     {
+      "name": "fn_8",
+      "arity": 2,
+      "body": "(C (fn_0 4 #1) (fn_2 #0))"
+     },
+     {
+      "name": "fn_9",
+      "arity": 2,
+      "body": "(fn_3 #1 (fn_0 4 #0))"
+     }
+    ],
+    "null1_panics": 0,
+    "null1_totals": [
+     789912,
+     795669,
+     786175,
+     792942,
+     787791
+    ],
+    "null1_mean": 790497.8,
+    "spec1": 0.9189937379315324,
+    "null2_panics": 0,
+    "null2_totals": [
+     787892,
+     787892,
+     787892,
+     787892,
+     787892
+    ],
+    "null2_mean": 787892,
+    "spec2": 0.9156348046229482,
+    "null3_panics": 0,
+    "null3_totals": [
+     787892,
+     787892,
+     787892,
+     787892,
+     787892
+    ],
+    "null3_mean": 787892,
+    "spec3": 0.9156348046229482,
+    "learned_gain": 0.9000247492207862
+   },
+   {
+    "seed": 91026,
+    "orig": 768005,
+    "learned_total": 81094,
+    "learned_rewrite": 69388,
+    "learned_lib": 11706,
+    "n_abstractions": 10,
+    "abstractions": [
+     {
+      "name": "fn_0",
+      "arity": 2,
+      "body": "(T (repeat (T l (M 1 0 -0.5 (/ 0.5 (tan (/ pi #1))))) #1 (M 1 (/ (* 2 pi) #1) 0 0)) (M #0 0 0 0))"
+     },
+     {
+      "name": "fn_1",
+      "arity": 3,
+      "body": "(repeat (T (T #2 (M 0.5 0 0 0)) (M 1 0 (* #1 (cos (/ pi 4))) (* #1 (sin (/ pi 4))))) #0 (M 1 (/ (* 2 pi) #0) 0 0))"
+     },
+     {
+      "name": "fn_2",
+      "arity": 1,
+      "body": "(T (T c (M 2 0 0 0)) (M #0 0 0 0))"
+     },
+     {
+      "name": "fn_3",
+      "arity": 2,
+      "body": "(C #1 (T r (M #0 0 0 0)))"
+     },
+     {
+      "name": "fn_4",
+      "arity": 2,
+      "body": "(C (C (fn_0 4 #1) (fn_0 #0 6)))"
+     },
+     {
+      "name": "fn_5",
+      "arity": 3,
+      "body": "(C #2 (fn_1 #1 1.5 #0))"
+     },
+     {
+      "name": "fn_6",
+      "arity": 3,
+      "body": "(C #2 (fn_1 #1 3 #0))"
+     },
+     {
+      "name": "fn_7",
+      "arity": 1,
+      "body": "(fn_0 #0 6)"
+     },
+     {
+      "name": "fn_8",
+      "arity": 2,
+      "body": "(C (#1 4) (fn_2 #0))"
+     },
+     {
+      "name": "fn_9",
+      "arity": 0,
+      "body": "(fn_4 4.25 6)"
+     }
+    ],
+    "null1_panics": 1,
+    "null1_totals": [
+     782640,
+     779408,
+     777186,
+     781731,
+     777893
+    ],
+    "null1_mean": 779771.6,
+    "spec1": 0.9097305356084922,
+    "null2_panics": 0,
+    "null2_totals": [
+     779711,
+     779711,
+     779711,
+     779711,
+     779711
+    ],
+    "null2_mean": 779711,
+    "spec2": 0.9096516298722014,
+    "null3_panics": 0,
+    "null3_totals": [
+     779711,
+     779711,
+     779711,
+     779711,
+     779711
+    ],
+    "null3_mean": 779711,
+    "spec3": 0.9096516298722014,
+    "learned_gain": 0.8944095416045469
+   },
+   {
+    "seed": 91027,
+    "orig": 742957,
+    "learned_total": 77458,
+    "learned_rewrite": 65449,
+    "learned_lib": 12009,
+    "n_abstractions": 10,
+    "abstractions": [
+     {
+      "name": "fn_0",
+      "arity": 2,
+      "body": "(T (repeat (T l (M 1 0 -0.5 (/ 0.5 (tan (/ pi #1))))) #1 (M 1 (/ (* 2 pi) #1) 0 0)) (M #0 0 0 0))"
+     },
+     {
+      "name": "fn_1",
+      "arity": 3,
+      "body": "(repeat (T (T #2 (M 0.5 0 0 0)) (M 1 0 (* #1 (cos (/ pi 4))) (* #1 (sin (/ pi 4))))) #0 (M 1 (/ (* 2 pi) #0) 0 0))"
+     },
+     {
+      "name": "fn_2",
+      "arity": 1,
+      "body": "(T (T c (M 2 0 0 0)) (M #0 0 0 0))"
+     },
+     {
+      "name": "fn_3",
+      "arity": 2,
+      "body": "(C #1 (T r (M #0 0 0 0)))"
+     },
+     {
+      "name": "fn_4",
+      "arity": 0,
+      "body": "(C (fn_0 4 6) (fn_0 4.25 6))"
+     },
+     {
+      "name": "fn_5",
+      "arity": 3,
+      "body": "(C #2 (fn_1 #1 1.5 #0))"
+     },
+     {
+      "name": "fn_6",
+      "arity": 3,
+      "body": "(C #2 (fn_1 #1 3 #0))"
+     },
+     {
+      "name": "fn_7",
+      "arity": 2,
+      "body": "(C #1 (fn_0 #0 6))"
+     },
+     {
+      "name": "fn_8",
+      "arity": 3,
+      "body": "(fn_5 #2 #1 (C #0 (fn_2 1)))"
+     },
+     {
+      "name": "fn_9",
+      "arity": 0,
+      "body": "(fn_0 4 8)"
+     }
+    ],
+    "null1_panics": 1,
+    "null1_totals": [
+     748805,
+     756683,
+     755572,
+     756279,
+     753047
+    ],
+    "null1_mean": 754077.2,
+    "spec1": 0.9107111178708861,
+    "null2_panics": 0,
+    "null2_totals": [
+     754966,
+     754966,
+     754966,
+     754966,
+     754966
+    ],
+    "null2_mean": 754966,
+    "spec2": 0.911907418598923,
+    "null3_panics": 0,
+    "null3_totals": [
+     754966,
+     754966,
+     754966,
+     754966,
+     754966
+    ],
+    "null3_mean": 754966,
+    "spec3": 0.911907418598923,
+    "learned_gain": 0.8957436298466802
+   },
+   {
+    "seed": 91028,
+    "orig": 768005,
+    "learned_total": 77559,
+    "learned_rewrite": 65449,
+    "learned_lib": 12110,
+    "n_abstractions": 10,
+    "abstractions": [
+     {
+      "name": "fn_0",
+      "arity": 2,
+      "body": "(T (repeat (T l (M 1 0 -0.5 (/ 0.5 (tan (/ pi #1))))) #1 (M 1 (/ (* 2 pi) #1) 0 0)) (M #0 0 0 0))"
+     },
+     {
+      "name": "fn_1",
+      "arity": 3,
+      "body": "(repeat (T (T #2 (M 0.5 0 0 0)) (M 1 0 (* #1 (cos (/ pi 4))) (* #1 (sin (/ pi 4))))) #0 (M 1 (/ (* 2 pi) #0) 0 0))"
+     },
+     {
+      "name": "fn_2",
+      "arity": 1,
+      "body": "(T (T c (M 2 0 0 0)) (M #0 0 0 0))"
+     },
+     {
+      "name": "fn_3",
+      "arity": 2,
+      "body": "(C #1 (T r (M #0 0 0 0)))"
+     },
+     {
+      "name": "fn_4",
+      "arity": 1,
+      "body": "(C (fn_0 4 6) (fn_0 #0 6))"
+     },
+     {
+      "name": "fn_5",
+      "arity": 3,
+      "body": "(C #2 (fn_1 #1 #0 r))"
+     },
+     {
+      "name": "fn_6",
+      "arity": 3,
+      "body": "(C #2 (fn_1 #1 #0 c))"
+     },
+     {
+      "name": "fn_7",
+      "arity": 2,
+      "body": "(C #1 (fn_0 #0 6))"
+     },
+     {
+      "name": "fn_8",
+      "arity": 2,
+      "body": "(C (fn_0 4 #1) (fn_2 #0))"
+     },
+     {
+      "name": "fn_9",
+      "arity": 1,
+      "body": "(C (fn_2 4) (fn_2 #0))"
+     }
+    ],
+    "null1_panics": 0,
+    "null1_totals": [
+     781630,
+     777590,
+     775671,
+     782034,
+     782741
+    ],
+    "null1_mean": 779933.2,
+    "spec1": 0.9145437855222296,
+    "null2_panics": 0,
+    "null2_totals": [
+     780115,
+     780115,
+     780115,
+     780115,
+     780115
+    ],
+    "null2_mean": 780115,
+    "spec2": 0.914780502731102,
+    "null3_panics": 0,
+    "null3_totals": [
+     780115,
+     780115,
+     780115,
+     780115,
+     780115
+    ],
+    "null3_mean": 780115,
+    "spec3": 0.914780502731102,
+    "learned_gain": 0.899012376221509
+   },
+   {
+    "seed": 91029,
+    "orig": 769116,
+    "learned_total": 76953,
+    "learned_rewrite": 65449,
+    "learned_lib": 11504,
+    "n_abstractions": 10,
+    "abstractions": [
+     {
+      "name": "fn_0",
+      "arity": 2,
+      "body": "(T (repeat (T l (M 1 0 -0.5 (/ 0.5 (tan (/ pi #1))))) #1 (M 1 (/ (* 2 pi) #1) 0 0)) (M #0 0 0 0))"
+     },
+     {
+      "name": "fn_1",
+      "arity": 3,
+      "body": "(repeat (T (T #2 (M 0.5 0 0 0)) (M 1 0 (* #1 (cos (/ pi 4))) (* #1 (sin (/ pi 4))))) #0 (M 1 (/ (* 2 pi) #0) 0 0))"
+     },
+     {
+      "name": "fn_2",
+      "arity": 1,
+      "body": "(T (T c (M 2 0 0 0)) (M #0 0 0 0))"
+     },
+     {
+      "name": "fn_3",
+      "arity": 2,
+      "body": "(C #1 (T r (M #0 0 0 0)))"
+     },
+     {
+      "name": "fn_4",
+      "arity": 2,
+      "body": "(C (fn_0 4 #1) (fn_0 #0 6))"
+     },
+     {
+      "name": "fn_5",
+      "arity": 3,
+      "body": "(C #2 (fn_1 #1 #0 c))"
+     },
+     {
+      "name": "fn_6",
+      "arity": 3,
+      "body": "(C #2 (fn_1 #1 #0 r))"
+     },
+     {
+      "name": "fn_7",
+      "arity": 0,
+      "body": "(C (fn_4 4.25 6))"
+     },
+     {
+      "name": "fn_8",
+      "arity": 1,
+      "body": "(fn_0 #0 6)"
+     },
+     {
+      "name": "fn_9",
+      "arity": 0,
+      "body": "(C (fn_2 4))"
+     }
+    ],
+    "null1_panics": 2,
+    "null1_totals": [
+     774560,
+     782943,
+     780721,
+     781731,
+     774055
+    ],
+    "null1_mean": 778802,
+    "spec1": 0.9125398509457611,
+    "null2_panics": 0,
+    "null2_totals": [
+     780620,
+     780620,
+     780620,
+     780620,
+     780620
+    ],
+    "null2_mean": 780620,
+    "spec2": 0.9149036036176598,
+    "null3_panics": 0,
+    "null3_totals": [
+     780620,
+     780620,
+     780620,
+     780620,
+     780620
+    ],
+    "null3_mean": 780620,
+    "spec3": 0.9149036036176598,
+    "learned_gain": 0.8999461719688577
+   },
+   {
+    "seed": 91030,
+    "orig": 771540,
+    "learned_total": 75135,
+    "learned_rewrite": 63429,
+    "learned_lib": 11706,
+    "n_abstractions": 10,
+    "abstractions": [
+     {
+      "name": "fn_0",
+      "arity": 2,
+      "body": "(T (repeat (T l (M 1 0 -0.5 (/ 0.5 (tan (/ pi #1))))) #1 (M 1 (/ (* 2 pi) #1) 0 0)) (M #0 0 0 0))"
+     },
+     {
+      "name": "fn_1",
+      "arity": 3,
+      "body": "(repeat (T (T #2 (M 0.5 0 0 0)) (M 1 0 (* #1 (cos (/ pi 4))) (* #1 (sin (/ pi 4))))) #0 (M 1 (/ (* 2 pi) #0) 0 0))"
+     },
+     {
+      "name": "fn_2",
+      "arity": 1,
+      "body": "(T (T c (M 2 0 0 0)) (M #0 0 0 0))"
+     },
+     {
+      "name": "fn_3",
+      "arity": 2,
+      "body": "(C #1 (T r (M #0 0 0 0)))"
+     },
+     {
+      "name": "fn_4",
+      "arity": 1,
+      "body": "(C (fn_0 4 6) (fn_0 #0 6))"
+     },
+     {
+      "name": "fn_5",
+      "arity": 3,
+      "body": "(C #2 (fn_1 #1 #0 r))"
+     },
+     {
+      "name": "fn_6",
+      "arity": 3,
+      "body": "(C #2 (fn_1 #1 #0 c))"
+     },
+     {
+      "name": "fn_7",
+      "arity": 2,
+      "body": "(C #1 (fn_0 #0 6))"
+     },
+     {
+      "name": "fn_8",
+      "arity": 2,
+      "body": "(C #1 (fn_2 #0))"
+     },
+     {
+      "name": "fn_9",
+      "arity": 0,
+      "body": "(fn_0 4 8)"
+     }
+    ],
+    "null1_panics": 1,
+    "null1_totals": [
+     781529,
+     780923,
+     791528,
+     780418,
+     788498
+    ],
+    "null1_mean": 784579.2,
+    "spec1": 0.9195170697565906,
+    "null2_panics": 0,
+    "null2_totals": [
+     783246,
+     783246,
+     783246,
+     783246,
+     783246
+    ],
+    "null2_mean": 783246,
+    "spec2": 0.9177890971304145,
+    "null3_panics": 0,
+    "null3_totals": [
+     783246,
+     783246,
+     783246,
+     783246,
+     783246
+    ],
+    "null3_mean": 783246,
+    "spec3": 0.9177890971304145,
+    "learned_gain": 0.9026168442336107
+   },
+   {
+    "seed": 91031,
+    "orig": 775277,
+    "learned_total": 76347,
+    "learned_rewrite": 64439,
+    "learned_lib": 11908,
+    "n_abstractions": 10,
+    "abstractions": [
+     {
+      "name": "fn_0",
+      "arity": 2,
+      "body": "(T (repeat (T l (M 1 0 -0.5 (/ 0.5 (tan (/ pi #1))))) #1 (M 1 (/ (* 2 pi) #1) 0 0)) (M #0 0 0 0))"
+     },
+     {
+      "name": "fn_1",
+      "arity": 3,
+      "body": "(repeat (T (T #2 (M 0.5 0 0 0)) (M 1 0 (* #1 (cos (/ pi 4))) (* #1 (sin (/ pi 4))))) #0 (M 1 (/ (* 2 pi) #0) 0 0))"
+     },
+     {
+      "name": "fn_2",
+      "arity": 1,
+      "body": "(T (T c (M 2 0 0 0)) (M #0 0 0 0))"
+     },
+     {
+      "name": "fn_3",
+      "arity": 2,
+      "body": "(C #1 (T r (M #0 0 0 0)))"
+     },
+     {
+      "name": "fn_4",
+      "arity": 2,
+      "body": "(C (fn_0 4 #1) (fn_0 #0 6))"
+     },
+     {
+      "name": "fn_5",
+      "arity": 3,
+      "body": "(C #2 (fn_1 #1 3 #0))"
+     },
+     {
+      "name": "fn_6",
+      "arity": 3,
+      "body": "(C #2 (fn_1 #1 1.5 #0))"
+     },
+     {
+      "name": "fn_7",
+      "arity": 2,
+      "body": "(C #1 (fn_0 #0 6))"
+     },
+     {
+      "name": "fn_8",
+      "arity": 2,
+      "body": "(C (fn_0 4 #1) (fn_2 #0))"
+     },
+     {
+      "name": "fn_9",
+      "arity": 0,
+      "body": "(fn_4 4.25 6)"
+     }
+    ],
+    "null1_panics": 1,
+    "null1_totals": [
+     783145,
+     783852,
+     791124,
+     784054,
+     783953
+    ],
+    "null1_mean": 785225.6,
+    "spec1": 0.9143552562503466,
+    "null2_panics": 0,
+    "null2_totals": [
+     787185,
+     787185,
+     787185,
+     787185,
+     787185
+    ],
+    "null2_mean": 787185,
+    "spec2": 0.9168826109893625,
+    "null3_panics": 0,
+    "null3_totals": [
+     787185,
+     787185,
+     787185,
+     787185,
+     787185
+    ],
+    "null3_mean": 787185,
+    "spec3": 0.9168826109893625,
+    "learned_gain": 0.9015229395428989
+   },
+   {
+    "seed": 91032,
+    "orig": 799820,
+    "learned_total": 77660,
+    "learned_rewrite": 66156,
+    "learned_lib": 11504,
+    "n_abstractions": 10,
+    "abstractions": [
+     {
+      "name": "fn_0",
+      "arity": 2,
+      "body": "(T (repeat (T l (M 1 0 -0.5 (/ 0.5 (tan (/ pi #1))))) #1 (M 1 (/ (* 2 pi) #1) 0 0)) (M #0 0 0 0))"
+     },
+     {
+      "name": "fn_1",
+      "arity": 3,
+      "body": "(repeat (T (T #2 (M 0.5 0 0 0)) (M 1 0 (* #1 (cos (/ pi 4))) (* #1 (sin (/ pi 4))))) #0 (M 1 (/ (* 2 pi) #0) 0 0))"
+     },
+     {
+      "name": "fn_2",
+      "arity": 1,
+      "body": "(T (T c (M 2 0 0 0)) (M #0 0 0 0))"
+     },
+     {
+      "name": "fn_3",
+      "arity": 2,
+      "body": "(C #1 (T r (M #0 0 0 0)))"
+     },
+     {
+      "name": "fn_4",
+      "arity": 2,
+      "body": "(C (fn_0 4 #1) (fn_0 #0 6))"
+     },
+     {
+      "name": "fn_5",
+      "arity": 3,
+      "body": "(C #2 (fn_1 #1 #0 c))"
+     },
+     {
+      "name": "fn_6",
+      "arity": 3,
+      "body": "(C #2 (fn_1 #1 #0 r))"
+     },
+     {
+      "name": "fn_7",
+      "arity": 1,
+      "body": "(fn_0 #0 6)"
+     },
+     {
+      "name": "fn_8",
+      "arity": 0,
+      "body": "(fn_4 4.25 6)"
+     },
+     {
+      "name": "fn_9",
+      "arity": 2,
+      "body": "(C #1 (fn_2 #0))"
+     }
+    ],
+    "null1_panics": 0,
+    "null1_totals": [
+     813647,
+     810819,
+     811223,
+     815465,
+     820111
+    ],
+    "null1_mean": 814253,
+    "spec1": 0.920948463404266,
+    "null2_panics": 0,
+    "null2_totals": [
+     811324,
+     811324,
+     811324,
+     811324,
+     811324
+    ],
+    "null2_mean": 811324,
+    "spec2": 0.9172863894376234,
+    "null3_panics": 0,
+    "null3_totals": [
+     811324,
+     811324,
+     811324,
+     811324,
+     811324
+    ],
+    "null3_mean": 811324,
+    "spec3": 0.9172863894376234,
+    "learned_gain": 0.9029031532094721
+   },
+   {
+    "seed": 91033,
+    "orig": 761844,
+    "learned_total": 76246,
+    "learned_rewrite": 64237,
+    "learned_lib": 12009,
+    "n_abstractions": 10,
+    "abstractions": [
+     {
+      "name": "fn_0",
+      "arity": 2,
+      "body": "(T (repeat (T l (M 1 0 -0.5 (/ 0.5 (tan (/ pi #1))))) #1 (M 1 (/ (* 2 pi) #1) 0 0)) (M #0 0 0 0))"
+     },
+     {
+      "name": "fn_1",
+      "arity": 3,
+      "body": "(repeat (T (T #2 (M 0.5 0 0 0)) (M 1 0 (* #1 (cos (/ pi 4))) (* #1 (sin (/ pi 4))))) #0 (M 1 (/ (* 2 pi) #0) 0 0))"
+     },
+     {
+      "name": "fn_2",
+      "arity": 1,
+      "body": "(T (T c (M 2 0 0 0)) (M #0 0 0 0))"
+     },
+     {
+      "name": "fn_3",
+      "arity": 2,
+      "body": "(C #1 (T r (M #0 0 0 0)))"
+     },
+     {
+      "name": "fn_4",
+      "arity": 1,
+      "body": "(C (fn_0 4 6) (fn_0 #0 6))"
+     },
+     {
+      "name": "fn_5",
+      "arity": 3,
+      "body": "(C #2 (fn_1 #1 #0 c))"
+     },
+     {
+      "name": "fn_6",
+      "arity": 3,
+      "body": "(C #2 (fn_1 #1 #0 r))"
+     },
+     {
+      "name": "fn_7",
+      "arity": 2,
+      "body": "(C #1 (fn_0 #0 6))"
+     },
+     {
+      "name": "fn_8",
+      "arity": 0,
+      "body": "(fn_0 4 8)"
+     },
+     {
+      "name": "fn_9",
+      "arity": 3,
+      "body": "(#2 1.5 #1 (C #0 (fn_2 1)))"
+     }
+    ],
+    "null1_panics": 0,
+    "null1_totals": [
+     774762,
+     774560,
+     772843,
+     770217,
+     776984
+    ],
+    "null1_mean": 773873.2,
+    "spec1": 0.9157087277710397,
+    "null2_panics": 0,
+    "null2_totals": [
+     773853,
+     773853,
+     773853,
+     773853,
+     773853
+    ],
+    "null2_mean": 773853,
+    "spec2": 0.9156822131564992,
+    "null3_panics": 0,
+    "null3_totals": [
+     773853,
+     773853,
+     773853,
+     773853,
+     773853
+    ],
+    "null3_mean": 773853,
+    "spec3": 0.9156822131564992,
+    "learned_gain": 0.8999191435516982
+   },
+   {
+    "seed": 91034,
+    "orig": 766995,
+    "learned_total": 76347,
+    "learned_rewrite": 63934,
+    "learned_lib": 12413,
+    "n_abstractions": 10,
+    "abstractions": [
+     {
+      "name": "fn_0",
+      "arity": 2,
+      "body": "(T (repeat (T l (M 1 0 -0.5 (/ 0.5 (tan (/ pi #1))))) #1 (M 1 (/ (* 2 pi) #1) 0 0)) (M #0 0 0 0))"
+     },
+     {
+      "name": "fn_1",
+      "arity": 3,
+      "body": "(repeat (T (T #2 (M 0.5 0 0 0)) (M 1 0 (* #1 (cos (/ pi 4))) (* #1 (sin (/ pi 4))))) #0 (M 1 (/ (* 2 pi) #0) 0 0))"
+     },
+     {
+      "name": "fn_2",
+      "arity": 1,
+      "body": "(T (T c (M 2 0 0 0)) (M #0 0 0 0))"
+     },
+     {
+      "name": "fn_3",
+      "arity": 2,
+      "body": "(C #1 (T r (M #0 0 0 0)))"
+     },
+     {
+      "name": "fn_4",
+      "arity": 1,
+      "body": "(C (fn_0 4 6) (fn_0 #0 6))"
+     },
+     {
+      "name": "fn_5",
+      "arity": 3,
+      "body": "(C #2 (fn_1 #1 1.5 #0))"
+     },
+     {
+      "name": "fn_6",
+      "arity": 3,
+      "body": "(C #2 (fn_1 #1 3 #0))"
+     },
+     {
+      "name": "fn_7",
+      "arity": 2,
+      "body": "(C #1 (fn_0 #0 6))"
+     },
+     {
+      "name": "fn_8",
+      "arity": 3,
+      "body": "(fn_5 #2 #1 (C #0 (fn_2 1)))"
+     },
+     {
+      "name": "fn_9",
+      "arity": 3,
+      "body": "(fn_6 #2 #1 (C #0 (fn_2 2)))"
+     }
+    ],
+    "null1_panics": 0,
+    "null1_totals": [
+     775772,
+     779812,
+     773449,
+     780115,
+     781428
+    ],
+    "null1_mean": 778115.2,
+    "spec1": 0.91495798538452,
+    "null2_panics": 0,
+    "null2_totals": [
+     779408,
+     779408,
+     779408,
+     779408,
+     779408
+    ],
+    "null2_mean": 779408,
+    "spec2": 0.9166435244036792,
+    "null3_panics": 0,
+    "null3_totals": [
+     779408,
+     779408,
+     779408,
+     779408,
+     779408
+    ],
+    "null3_mean": 779408,
+    "spec3": 0.9166435244036792,
+    "learned_gain": 0.9004595857860873
+   },
+   {
+    "seed": 91035,
+    "orig": 745078,
+    "learned_total": 78670,
+    "learned_rewrite": 66661,
+    "learned_lib": 12009,
+    "n_abstractions": 10,
+    "abstractions": [
+     {
+      "name": "fn_0",
+      "arity": 2,
+      "body": "(T (repeat (T l (M 1 0 -0.5 (/ 0.5 (tan (/ pi #1))))) #1 (M 1 (/ (* 2 pi) #1) 0 0)) (M #0 0 0 0))"
+     },
+     {
+      "name": "fn_1",
+      "arity": 3,
+      "body": "(repeat (T (T #2 (M 0.5 0 0 0)) (M 1 0 (* #1 (cos (/ pi 4))) (* #1 (sin (/ pi 4))))) #0 (M 1 (/ (* 2 pi) #0) 0 0))"
+     },
+     {
+      "name": "fn_2",
+      "arity": 1,
+      "body": "(T (T c (M 2 0 0 0)) (M #0 0 0 0))"
+     },
+     {
+      "name": "fn_3",
+      "arity": 2,
+      "body": "(C #1 (T r (M #0 0 0 0)))"
+     },
+     {
+      "name": "fn_4",
+      "arity": 2,
+      "body": "(C (fn_0 4 #1) (fn_0 #0 6))"
+     },
+     {
+      "name": "fn_5",
+      "arity": 3,
+      "body": "(C #2 (fn_1 #1 1.5 #0))"
+     },
+     {
+      "name": "fn_6",
+      "arity": 3,
+      "body": "(C #2 (fn_1 #1 3 #0))"
+     },
+     {
+      "name": "fn_7",
+      "arity": 0,
+      "body": "(fn_4 4.25 6)"
+     },
+     {
+      "name": "fn_8",
+      "arity": 3,
+      "body": "(fn_5 #2 #1 (C #0 (fn_2 1)))"
+     },
+     {
+      "name": "fn_9",
+      "arity": 2,
+      "body": "(C #1 (fn_0 #0 6))"
+     }
+    ],
+    "null1_panics": 0,
+    "null1_totals": [
+     754966,
+     762238,
+     757996,
+     757895,
+     754057
+    ],
+    "null1_mean": 757430.4,
+    "spec1": 0.9109924061641869,
+    "null2_panics": 0,
+    "null2_totals": [
+     757087,
+     757087,
+     757087,
+     757087,
+     757087
+    ],
+    "null2_mean": 757087,
+    "spec2": 0.910531514821267,
+    "null3_panics": 0,
+    "null3_totals": [
+     757087,
+     757087,
+     757087,
+     757087,
+     757087
+    ],
+    "null3_mean": 757087,
+    "spec3": 0.910531514821267,
+    "learned_gain": 0.894413739232671
+   },
+   {
+    "seed": 91036,
+    "orig": 764874,
+    "learned_total": 81700,
+    "learned_rewrite": 70297,
+    "learned_lib": 11403,
+    "n_abstractions": 10,
+    "abstractions": [
+     {
+      "name": "fn_0",
+      "arity": 2,
+      "body": "(T (repeat (T l (M 1 0 -0.5 (/ 0.5 (tan (/ pi #1))))) #1 (M 1 (/ (* 2 pi) #1) 0 0)) (M #0 0 0 0))"
+     },
+     {
+      "name": "fn_1",
+      "arity": 3,
+      "body": "(repeat (T (T #2 (M 0.5 0 0 0)) (M 1 0 (* #1 (cos (/ pi 4))) (* #1 (sin (/ pi 4))))) #0 (M 1 (/ (* 2 pi) #0) 0 0))"
+     },
+     {
+      "name": "fn_2",
+      "arity": 1,
+      "body": "(T (T c (M 2 0 0 0)) (M #0 0 0 0))"
+     },
+     {
+      "name": "fn_3",
+      "arity": 1,
+      "body": "(C (C (fn_0 4 6) (fn_0 #0 6)))"
+     },
+     {
+      "name": "fn_4",
+      "arity": 1,
+      "body": "(T r (M #0 0 0 0))"
+     },
+     {
+      "name": "fn_5",
+      "arity": 2,
+      "body": "(C (C (fn_0 4 #1) #0))"
+     },
+     {
+      "name": "fn_6",
+      "arity": 1,
+      "body": "(C (C (fn_2 4) #0))"
+     },
+     {
+      "name": "fn_7",
+      "arity": 1,
+      "body": "(C (fn_3 4.25 #0))"
+     },
+     {
+      "name": "fn_8",
+      "arity": 1,
+      "body": "(fn_1 #0 1.5 r)"
+     },
+     {
+      "name": "fn_9",
+      "arity": 1,
+      "body": "(fn_0 #0 6)"
+     }
+    ],
+    "null1_panics": 0,
+    "null1_totals": [
+     777590,
+     776681,
+     777085,
+     773752,
+     774055
+    ],
+    "null1_mean": 775832.6,
+    "spec1": 0.9075123484390892,
+    "null2_panics": 0,
+    "null2_totals": [
+     776277,
+     776277,
+     776277,
+     776277,
+     776277
+    ],
+    "null2_mean": 776277,
+    "spec2": 0.9080933591676538,
+    "null3_panics": 0,
+    "null3_totals": [
+     776277,
+     776277,
+     776277,
+     776277,
+     776277
+    ],
+    "null3_mean": 776277,
+    "spec3": 0.9080933591676538,
+    "learned_gain": 0.8931850213237736
+   },
+   {
+    "seed": 91037,
+    "orig": 761339,
+    "learned_total": 77357,
+    "learned_rewrite": 65348,
+    "learned_lib": 12009,
+    "n_abstractions": 10,
+    "abstractions": [
+     {
+      "name": "fn_0",
+      "arity": 2,
+      "body": "(T (repeat (T l (M 1 0 -0.5 (/ 0.5 (tan (/ pi #1))))) #1 (M 1 (/ (* 2 pi) #1) 0 0)) (M #0 0 0 0))"
+     },
+     {
+      "name": "fn_1",
+      "arity": 3,
+      "body": "(repeat (T (T #2 (M 0.5 0 0 0)) (M 1 0 (* #1 (cos (/ pi 4))) (* #1 (sin (/ pi 4))))) #0 (M 1 (/ (* 2 pi) #0) 0 0))"
+     },
+     {
+      "name": "fn_2",
+      "arity": 1,
+      "body": "(T (T c (M 2 0 0 0)) (M #0 0 0 0))"
+     },
+     {
+      "name": "fn_3",
+      "arity": 2,
+      "body": "(C #1 (T r (M #0 0 0 0)))"
+     },
+     {
+      "name": "fn_4",
+      "arity": 2,
+      "body": "(C (fn_0 4 #1) (fn_0 #0 6))"
+     },
+     {
+      "name": "fn_5",
+      "arity": 3,
+      "body": "(C #2 (fn_1 #1 #0 r))"
+     },
+     {
+      "name": "fn_6",
+      "arity": 3,
+      "body": "(C #2 (fn_1 #1 #0 c))"
+     },
+     {
+      "name": "fn_7",
+      "arity": 2,
+      "body": "(C #1 (fn_0 #0 6))"
+     },
+     {
+      "name": "fn_8",
+      "arity": 3,
+      "body": "(#2 3 #1 (C #0 (fn_2 2)))"
+     },
+     {
+      "name": "fn_9",
+      "arity": 0,
+      "body": "(fn_4 4.25 6)"
+     }
+    ],
+    "null1_panics": 1,
+    "null1_totals": [
+     776984,
+     778398,
+     781226,
+     768399,
+     772439
+    ],
+    "null1_mean": 775489.2,
+    "spec1": 0.9169794270357882,
+    "null2_panics": 0,
+    "null2_totals": [
+     773348,
+     773348,
+     773348,
+     773348,
+     773348
+    ],
+    "null2_mean": 773348,
+    "spec2": 0.9141670136430683,
+    "null3_panics": 0,
+    "null3_totals": [
+     773348,
+     773348,
+     773348,
+     773348,
+     773348
+    ],
+    "null3_mean": 773348,
+    "spec3": 0.9141670136430683,
+    "learned_gain": 0.8983934883146667
+   },
+   {
+    "seed": 91038,
+    "orig": 754673,
+    "learned_total": 79175,
+    "learned_rewrite": 66964,
+    "learned_lib": 12211,
+    "n_abstractions": 10,
+    "abstractions": [
+     {
+      "name": "fn_0",
+      "arity": 2,
+      "body": "(T (repeat (T l (M 1 0 -0.5 (/ 0.5 (tan (/ pi #1))))) #1 (M 1 (/ (* 2 pi) #1) 0 0)) (M #0 0 0 0))"
+     },
+     {
+      "name": "fn_1",
+      "arity": 3,
+      "body": "(repeat (T (T #2 (M 0.5 0 0 0)) (M 1 0 (* #1 (cos (/ pi 4))) (* #1 (sin (/ pi 4))))) #0 (M 1 (/ (* 2 pi) #0) 0 0))"
+     },
+     {
+      "name": "fn_2",
+      "arity": 1,
+      "body": "(T (T c (M 2 0 0 0)) (M #0 0 0 0))"
+     },
+     {
+      "name": "fn_3",
+      "arity": 2,
+      "body": "(C #1 (T r (M #0 0 0 0)))"
+     },
+     {
+      "name": "fn_4",
+      "arity": 0,
+      "body": "(C (fn_0 4 6) (fn_0 4.25 6))"
+     },
+     {
+      "name": "fn_5",
+      "arity": 3,
+      "body": "(C #2 (fn_1 #1 #0 c))"
+     },
+     {
+      "name": "fn_6",
+      "arity": 2,
+      "body": "(C #1 (fn_0 #0 6))"
+     },
+     {
+      "name": "fn_7",
+      "arity": 3,
+      "body": "(C #2 (fn_1 #1 #0 r))"
+     },
+     {
+      "name": "fn_8",
+      "arity": 2,
+      "body": "(C (fn_0 4 #1) (fn_2 #0))"
+     },
+     {
+      "name": "fn_9",
+      "arity": 3,
+      "body": "(fn_5 3 #2 (#1 2 #0))"
+     }
+    ],
+    "null1_panics": 0,
+    "null1_totals": [
+     770823,
+     764056,
+     763248,
+     766177,
+     761531
+    ],
+    "null1_mean": 765167,
+    "spec1": 0.908992371530451,
+    "null2_panics": 0,
+    "null2_totals": [
+     766884,
+     766884,
+     766884,
+     766884,
+     766884
+    ],
+    "null2_mean": 766884,
+    "spec2": 0.9112675291152592,
+    "null3_panics": 0,
+    "null3_totals": [
+     766884,
+     766884,
+     766884,
+     766884,
+     766884
+    ],
+    "null3_mean": 766884,
+    "spec3": 0.9112675291152592,
+    "learned_gain": 0.8950870111955774
+   },
+   {
+    "seed": 91039,
+    "orig": 763763,
+    "learned_total": 85336,
+    "learned_rewrite": 72519,
+    "learned_lib": 12817,
+    "n_abstractions": 10,
+    "abstractions": [
+     {
+      "name": "fn_0",
+      "arity": 2,
+      "body": "(T (repeat (T l (M 1 0 -0.5 (/ 0.5 (tan (/ pi #1))))) #1 (M 1 (/ (* 2 pi) #1) 0 0)) (M #0 0 0 0))"
+     },
+     {
+      "name": "fn_1",
+      "arity": 3,
+      "body": "(repeat (T (T #2 (M 0.5 0 0 0)) (M 1 0 (* #1 (cos (/ pi 4))) (* #1 (sin (/ pi 4))))) #0 (M 1 (/ (* 2 pi) #0) 0 0))"
+     },
+     {
+      "name": "fn_2",
+      "arity": 1,
+      "body": "(T (T c (M 2 0 0 0)) (M #0 0 0 0))"
+     },
+     {
+      "name": "fn_3",
+      "arity": 2,
+      "body": "(C (C #1 (T r (M #0 0 0 0))))"
+     },
+     {
+      "name": "fn_4",
+      "arity": 1,
+      "body": "(C (fn_0 4 6) (fn_0 #0 6))"
+     },
+     {
+      "name": "fn_5",
+      "arity": 3,
+      "body": "(C (C #2 (fn_2 1)) (fn_1 #1 1.5 #0))"
+     },
+     {
+      "name": "fn_6",
+      "arity": 3,
+      "body": "(C (C #2 (fn_2 2)) (fn_1 #1 3 #0))"
+     },
+     {
+      "name": "fn_7",
+      "arity": 2,
+      "body": "(C (C #1 (fn_0 #0 6)))"
+     },
+     {
+      "name": "fn_8",
+      "arity": 0,
+      "body": "(fn_0 4 8)"
+     },
+     {
+      "name": "fn_9",
+      "arity": 3,
+      "body": "(fn_3 2 #2 (fn_1 #1 3 #0))"
+     }
+    ],
+    "null1_panics": 0,
+    "null1_totals": [
+     776681,
+     772136,
+     774459,
+     781731,
+     776580
+    ],
+    "null1_mean": 776317.4,
+    "spec1": 0.9047065647327771,
+    "null2_panics": 0,
+    "null2_totals": [
+     776580,
+     776580,
+     776580,
+     776580,
+     776580
+    ],
+    "null2_mean": 776580,
+    "spec2": 0.9050503886676888,
+    "null3_panics": 0,
+    "null3_totals": [
+     776580,
+     776580,
+     776580,
+     776580,
+     776580
+    ],
+    "null3_mean": 776580,
+    "spec3": 0.9050503886676888,
+    "learned_gain": 0.888269004913828
+   }
+  ]
+ }
+}

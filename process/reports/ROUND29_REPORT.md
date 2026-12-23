@@ -1,0 +1,24 @@
+> Translation note: English translation of the original round report. Numbers, verdicts, caveats, and file references are preserved; private-review provenance has been genericized where present.
+
+# Round 29: External-Review Revision -- Implanted Calibration plus Stitch L2c (Iterations 741-744)
+
+Plain-language conclusion: **The ruler's slope is right but its false-positive rate is too high: calibration FAILs; the Stitch stress test collapses 26.8%, mixed.** In bilinear implanted-effect calibration, the slope is 1.11 and R-squared 0.85, passing the thresholds, but the pure-null false-positive rate is 13.9% > 5%, so under the preregistered protocol it is downgraded to a descriptive comparison, declared workshop-level, and the evaluations track is not pursued. After adding an occurrence-count-matched null (L2c) to Stitch, collapse rises from near zero to 26.8% (the 20-50% mixed zone): about a quarter of the value comes from picking common fragments, and about three quarters is the selection itself; the earlier "content share about 99%" is revised downward. Positioning: workshop / arXiv; no top-venue claim is made.
+
+## 742 Bilinear implanted-effect calibration FAIL (false positives)
+
+9 tasks, entirely new seeds 98100-98139, 12 sparse-null draws per task. content(alpha) hierarchical means: alpha=0 -0.017, .25 -0.007, .5 0.002, .75 0.038, 1 0.102. Normalized est: -0.17/-0.07/0.02/0.37/1.00; regression slope 1.110 in [0.7,1.3], R-squared 0.850 >=0.8; both pass. False positives: of 108 pure-null dictionaries, 15 have leave-one-out spec>0.10, a false-positive rate of 0.139 > the 0.05 threshold; verdict FAIL (criteria not changed). Noise floor: spec SD 0.120, 90th percentile of |spec| 0.203; per-task SD 0.018 (trunc_le4 floor) to 0.199 (mat222R), about 0.16-0.20 for the matrix family. Reading: the protocol's hierarchical mean can linearly recover the implanted proportion (slope/R-squared), but the noise floor for per-dictionary verdicts is about 0.12-0.20, and at a 0.10 declaration threshold false positives are too frequent; content estimates can only be hierarchical-mean descriptions, not per-task binary verdicts. Under the external-review stopping condition: the protocol is not a calibratable per-case measurement, so it moves to workshop level; the evaluations track is not pursued, and thresholds are not reset for a rerun.
+
+## 743 Stitch L2c plus implantation arm MIXED (collapse 26.8%)
+
+Four domains, entirely new seeds 99100-99139, 5 L2c draws per seed, 3 implantation draws per alpha, panic 0 (after the fix). Per-domain collapse share 1-spec_L2c/gain: nuts-bolts 0.384 CI[0.373,0.396], furniture 0.205 [0.196,0.213], wheels 0.259 [0.243,0.275], dials 0.224 [0.213,0.236]; hierarchical mean 0.268, falling in the preregistered 20-50% mixed zone. Learned gain 0.73-0.90, spec_L2c 0.55-0.62: selection itself is still load-bearing, but common L2c fragments themselves can obtain about 27% of the gain. The 729 "content share about 99%" is revised down to about 73% (relative to L2c); 729 is relabeled a consistency check (external-review revision). Implantation-arm est(alpha): 0/0.17/0.30/0.63/1.00, slope 0.986, R-squared 0.956; the implanted proportion is recovered linearly and well in the Stitch environment (secondary endpoint). Contrast with 742: under a compression metric plus a strong learner, the ruler is more accurate; under the bilinear search metric, per-case noise is large. The protocol's discriminative claim narrows to hierarchical-mean and conditional.
+
+## Deviation declarations
+
+- In the first run of 743, L2c panicked almost everywhere (metavariable order must be descending by first appearance, and the head cannot be a metavariable); the fallback made collapse near zero, and that run is void and does not enter the verdict. After fixing the validity constraints, it was rerun with the same seeds, panic 0, criteria unchanged.
+- A 743 aggregation KeyError (content_1.0) occurred after all four domains had been computed; the version aggregated from partial results after fixing the key name has been voided (the panic version), and the formal version is the rerun result.
+- The runner hash was updated because of the above implementation fixes (ROUND29_HASH.txt); the preregistration file was not changed and the thresholds were not changed.
+- Pilot timing cells (segments 98000/99000) are excluded from the formal verdict.
+
+## Relation to the main axis
+
+The two priority experiments prompted by external review are done: calibration FAIL (false positives) plus L2c mixed at 26.8%. Claim ceiling: graded matched nulls are a hierarchical-mean descriptive accounting protocol, with content relative to the matched marginals; Stitch selection is load-bearing for about three quarters. Positioning: workshop / arXiv; the evaluations track is not pursued (under the preregistered stopping condition). "Why AI has not developed a dictionary of its own" is not written as a claim, only as discussion.

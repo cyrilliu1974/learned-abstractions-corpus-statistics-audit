@@ -1,0 +1,121 @@
+{
+ "rows": [
+  {
+   "task": "full",
+   "dict": 0.425,
+   "plain": 0.08333333333333333,
+   "sparse": 0.4166666666666667,
+   "perm": 0.3333333333333333,
+   "lambda1": 0.525,
+   "spec_plain": 0.3416666666666667,
+   "spec_sparse": 0.008333333333333304,
+   "spec_perm": 0.09166666666666667,
+   "dict_minus_lambda": -0.10000000000000003
+  },
+  {
+   "task": "truncated",
+   "dict": 0.4,
+   "plain": 0.30833333333333335,
+   "sparse": 0.35,
+   "perm": 0.3666666666666667,
+   "lambda1": 0.925,
+   "spec_plain": 0.09166666666666667,
+   "spec_sparse": 0.050000000000000044,
+   "spec_perm": 0.033333333333333326,
+   "dict_minus_lambda": -0.525
+  },
+  {
+   "task": "cyclic",
+   "dict": 0.3,
+   "plain": 0.049999999999999996,
+   "sparse": 0.20833333333333334,
+   "perm": 0.2583333333333333,
+   "lambda1": 0,
+   "spec_plain": 0.25,
+   "spec_sparse": 0.09166666666666665,
+   "spec_perm": 0.041666666666666685,
+   "dict_minus_lambda": 0.3
+  },
+  {
+   "task": "negacyclic",
+   "dict": 0.375,
+   "plain": 0.06666666666666667,
+   "sparse": 0.30833333333333335,
+   "perm": 0.325,
+   "lambda1": 0.35,
+   "spec_plain": 0.30833333333333335,
+   "spec_sparse": 0.06666666666666665,
+   "spec_perm": 0.04999999999999999,
+   "dict_minus_lambda": 0.025000000000000022
+  },
+  {
+   "task": "trunc_le4",
+   "dict": 0,
+   "plain": 0,
+   "sparse": 0,
+   "perm": 0.008333333333333333,
+   "lambda1": 0,
+   "spec_plain": 0,
+   "spec_sparse": 0,
+   "spec_perm": -0.008333333333333333,
+   "dict_minus_lambda": 0
+  },
+  {
+   "task": "trunc_le5",
+   "dict": 0.325,
+   "plain": 0.058333333333333334,
+   "sparse": 0.2583333333333333,
+   "perm": 0.25,
+   "lambda1": 0.225,
+   "spec_plain": 0.26666666666666666,
+   "spec_sparse": 0.06666666666666671,
+   "spec_perm": 0.07500000000000001,
+   "dict_minus_lambda": 0.1
+  },
+  {
+   "task": "mat222",
+   "dict": 0.525,
+   "plain": 0.08333333333333333,
+   "sparse": 0.5,
+   "perm": 0.5499999999999999,
+   "lambda1": 1,
+   "spec_plain": 0.4416666666666667,
+   "spec_sparse": 0.025000000000000022,
+   "spec_perm": -0.02499999999999991,
+   "dict_minus_lambda": -0.475
+  },
+  {
+   "task": "mat222T",
+   "dict": 0.85,
+   "plain": 0.08333333333333333,
+   "sparse": 0.6583333333333333,
+   "perm": 0.575,
+   "lambda1": 1,
+   "spec_plain": 0.7666666666666666,
+   "spec_sparse": 0.19166666666666665,
+   "spec_perm": 0.275,
+   "dict_minus_lambda": -0.15000000000000002
+  },
+  {
+   "task": "mat222R",
+   "dict": 0.65,
+   "plain": 0.11666666666666667,
+   "sparse": 0.44166666666666665,
+   "perm": 0.525,
+   "lambda1": 1,
+   "spec_plain": 0.5333333333333333,
+   "spec_sparse": 0.20833333333333337,
+   "spec_perm": 0.125,
+   "dict_minus_lambda": -0.35
+  }
+ ],
+ "means": {
+  "spec_plain": 0.3333333333333333,
+  "spec_sparse": 0.0787037037037037,
+  "spec_perm": 0.07314814814814816,
+  "dict_minus_lambda": -0.13055555555555556,
+  "dict": 0.42777777777777776,
+  "lambda1": 0.5583333333333333
+ },
+ "verdict": "PASS graded null ladder"
+}

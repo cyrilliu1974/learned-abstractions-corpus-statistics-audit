@@ -1,0 +1,3 @@
+dc7322682ffaf12262758959bfc96ce6afc7bbf9c77a5116891ebafea1b6e3d5  ROUND27_PREREG.md
+a9b8df6b04b71fd9561e6e0f0c910a5dd9a1c6c8d18efdb009fc6842de394b13  src/run_round27.py
+feff1408172c3d0375dbfa6e1920a8a16ee9c505f27bc0d65c58f625cc82b637  src/run_round27_stitch.py

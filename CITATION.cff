@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the paper and repository."
+title: "Can Corpus Statistics Explain Learned Abstractions? How Much, and Where the Explanation Breaks Down"
+type: software
+authors:
+  - family-names: "Liu"
+    given-names: "Hung Ming"
+    affiliation: "PARRAWA AI"
+repository-code: "https://github.com/cyrilliu1974/learned-abstractions-corpus-statistics-audit"
+license: MIT

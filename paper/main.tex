@@ -1,0 +1,924 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage[hidelinks]{hyperref}
+\usepackage{array}
+\usepackage[numbers]{natbib}
+\newtheorem{definition}{Definition}
+\title{Can Corpus Statistics Explain Learned Abstractions?\\
+How Much, and Where the Explanation Breaks Down}
+\author{Liu Hung Ming\thanks{PARRAWA AI, cyril.liu@gmail.com}}
+\date{}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Can corpus statistics explain learned abstractions? If so, how much, and
+under what structural conditions does the explanation break down? We audit
+library learning with graded null libraries: body perturbations (random,
+shape-matched, label-permuted) and corpus-derived fragments
+(occurrence-matched, most-frequent-first). The answer to the first question is
+partly. On Stitch over four CogSci corpora (40 train/held-out splits each),
+body perturbations recover none of the learned gain (slightly negative), while the
+most-frequent-first baseline recovers 41.4\% as a hierarchical mean,
+conditional on the learned library's abstraction count, arities, and target
+sizes. The residual ranges from 36\% to 82\% across corpora and is not a pure selection
+effect, since 16--38\% of baseline slots require relaxed size matching. An
+in-sample audit of DreamCoder traces reproduces the ordering of the nulls but
+not the magnitude. The explanation breaks down on a flat-sequence corpus,
+where the fragment miner yields only four two-leaf candidates and no
+corpus-derived null compresses at all. Two further results bound the claims:
+in small bilinear search tasks the answer depends on which marginals are
+matched, and a planted-effect calibration fails its preregistered
+false-positive bound (13.9\% against 5\%), so we issue no per-dictionary
+verdicts under this protocol.
+We recommend reporting corpus-derived baselines per corpus, together with
+their coverage.
+\end{abstract}
+
+\section{Introduction}
+
+Compression is an outcome, not an attribution. This paper asks three
+questions. Can corpus statistics explain learned abstractions? How much
+can they explain? And under what structural conditions does that
+explanation lose its grip---so that a near-zero recovery says more about
+the baseline than about the library? Library learning extracts
+reusable functions from a corpus of programs
+\citep{dreamcoder,stitch,babble,lilo}. Its quality is commonly reported as
+compression. Compression against no library shows that a library helps. It
+does not show why. Any library built from frequent fragments of the same
+corpus may also compress it.
+
+Recent audits question whether library learning delivers what it reports.
+\citet{berlot2024} found function reuse to be extremely rare in two LLM
+systems for mathematics. A follow-up on LEGO-Prover found its gains vanish once compute is matched
+\citep{berlot2025}; extended to three systems, improvements often vanish or
+reverse under an equal computational budget \citep{berlot2026}. Similar
+concerns appear for other learned dictionaries: random-constrained baselines
+nearly match trained sparse autoencoders on standard metrics
+\citep{korznikov2026}, and SAE interpretability metrics often fail to
+distinguish trained from randomly initialized transformers \citep{heap2025}. These
+works ask whether a learned component beats a fair control. We ask the same
+question of symbolic, compression-based library learning, where the outcome is
+deterministic and exactly measurable.
+
+We compare each learned library with null libraries of the same size. The
+nulls form a ladder: each step preserves one more property of the learned
+library or its corpus. The share of gain that a null recovers is attributable
+to the properties it preserves. What remains is relative to that null. It is
+not an absolute measure of content.
+
+The answers are as follows. \emph{Can they?} Partly: body perturbations
+recover nothing, whereas corpus-derived fragments recover a substantial
+minority of Stitch's gain. \emph{How much?} 41.4\% under most-frequent-first
+as a hierarchical mean, with large differences between corpora; the figure
+barely moves under a uniform cost model (Section~\ref{sec:costrobust}), and
+the ordering, but not the magnitude, recurs in DreamCoder traces
+(Section~\ref{sec:dreamcoder}). \emph{When does the explanation break down?}
+When the baseline's candidate pool cannot represent the corpus structure
+(Section~\ref{sec:bridge}), a condition we observed on one corpus.
+
+Two results bound these answers and are not further research questions. In
+bilinear search environments the explained share depends on which marginals
+are matched (Section~\ref{sec:bilinear}), and the audit fails calibration for
+per-instance use: it describes effects in aggregate but cannot certify an
+individual library.
+
+Our contributions are: (1) an empirical audit of library-learning
+evaluation using graded matched nulls, with total description length as the
+endpoint, including library cost charged once; (2) a preregistered
+audit of Stitch on four corpora, reported per corpus, with a paired
+cost-model check (42.0\% main-cost subsample, 42.6\% under uniform cost);
+(3) a structural
+boundary case (bridge) in which corpus-fragment baselines lose measurement
+capacity for a diagnosed representation-level reason; (4) negative results
+that bound the audit---failed definition robustness, failed per-instance
+calibration, and a failed prediction of where bilinear collapse occurs; and
+(5) preregistered criteria with declared deviations, including the negative
+results above.
+
+We do not propose a new library learner, and we do not claim to establish a
+validated new matched-null method: the calibration failure below rules that
+out. We also do not claim that Stitch's search
+is unnecessary: a substantial residual remains over every baseline tested,
+although that residual is not uniquely attributable to search-based
+selection (Section~8.2). The
+findings cover one compressor version, four related corpora, one
+boundary corpus on which the baseline itself breaks down, and one
+in-sample trace audit of a second system.
+
+\section{Related Work}
+
+\subsection{Library learning}
+DreamCoder alternates program synthesis with wake--sleep library induction
+\citep{dreamcoder}. Stitch learns abstractions by corpus-guided top-down
+synthesis and measures library quality by compressivity \citep{stitch}.
+babble uses e-graphs and anti-unification to find abstractions modulo an
+equational theory \citep{babble}. LILO iteratively combines LLM-guided
+synthesis, Stitch compression, and LLM-generated documentation (AutoDoc)
+\citep{lilo}. In all four, compression or downstream solve rate
+is the headline quantity. We are not aware of a reported comparison against a
+corpus-statistics baseline of the same size, and we make no priority claim.
+
+\subsection{Audits of learned libraries}
+\citet{berlot2024} showed that two LLM library-learning systems for mathematics
+almost never reuse the functions they learn, and that self-correction and
+self-consistency drive the reported gains. \citet{berlot2025,berlot2026}
+extended this to compute-matched baselines (the 2026 work extends the 2025
+case study to three systems): improvements often vanish or reverse once the
+baseline receives an equal computational budget, with no evidence of direct
+lemma reuse in the system examined in depth (LEGO-Prover). Those audits intervene
+on reuse behaviour and compute. We intervene on the library itself: the learner,
+corpus, and endpoint are fixed, and only the library bodies are replaced by
+matched nulls. The two designs answer different questions---whether a system
+behaves as if it learned a library, versus how much of a compression gain
+remains beyond declared corpus statistics.
+
+\subsection{Null and random baselines}
+Random and frozen baselines are now standard sanity checks for learned
+dictionaries. \citet{korznikov2026} found that three of four SAE architectures recover
+only 7--9\% of synthetic ground-truth features despite around 71\% explained
+variance, and that baselines constraining feature directions or activation
+patterns to random values nearly match fully trained SAEs on interpretability,
+sparse probing, and causal-editing metrics. \citet{heap2025} found that, in
+many settings, SAE quality and auto-interpretability metrics do not
+distinguish SAEs trained on trained transformers from those trained on
+randomly initialized ones. \citet{xu2026} audited LLM self-improvement against a
+frozen control pushed through the identical pipeline, identified seven
+measurement failures, and replaced a thresholded expansion statistic with
+per-problem exact tests against a pooled baseline under false-discovery-rate
+control; that work is a preprint and we cite it for the measured-null
+principle, not as settled evidence. Model-X knockoffs provide the theoretical background
+for matched fake variables with false-discovery control \citep{candes2018},
+although our nulls are libraries, not covariates, and we claim no knockoff
+guarantee.
+
+\subsection{Positioning}
+Table~\ref{tab:positioning} summarizes the difference. Prior audits establish
+that reported gains can be artifacts of compute, reuse accounting, or weak
+metrics. This paper provides a graded empirical audit: corpus-derived nulls recover
+far more than body-perturbation nulls, and the residual relative to the
+declared statistics is reported per corpus with its uncertainty and its
+failure modes. The two corpus-derived nulls are not strictly ordered (on
+dials, L2c exceeds L2f).
+
+\begin{table}[t]
+\centering\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.22\textwidth}>{\raggedright\arraybackslash}p{0.19\textwidth}>{\raggedright\arraybackslash}p{0.26\textwidth}>{\raggedright\arraybackslash}p{0.21\textwidth}@{}}
+\toprule
+Work & Object & Intervention & Endpoint \\
+\midrule
+Berlot-Attwell et al. & LLM libraries & compute matching, reuse trace & accuracy, reuse rate \\
+Korznikov et al. & SAE dictionaries & frozen random components & interpretability metrics \\
+Xu et al. & self-training & frozen control pipeline; per-problem exact tests under FDR control & per-problem transitions \\
+This paper & Stitch; mined dictionaries & graded matched null libraries & total description length \\
+\bottomrule
+\end{tabular}
+\caption{Positioning against prior audits. This paper replaces the learned
+library with size-matched null libraries and reports the recovered share.}
+\label{tab:positioning}
+\end{table}
+
+\section{Method: Graded Matched Nulls}
+
+\subsection{Setup and notation}
+Let $\mathcal{C}$ be a corpus of programs split into training and held-out
+parts. A learner produces a library $\mathcal{L}$ of $K$ abstractions from the
+training part. The endpoint is total description length on the held-out part,
+including the cost of the library itself. Pricing follows the compressor's
+cost model (leaf 100, application 1, lambda 1): each abstraction body is
+charged once, as part of the library, and each use in a rewritten program is
+charged as a call (the abstraction name and its arguments), not the full body
+again. The endpoint is therefore rewrite cost plus library body cost, charged
+once. Write $C_0$ for the held-out cost
+with no library, $C_{\mathcal{L}}$ with the learned library, and $C_{\mathcal{N}}$
+with a null library $\mathcal{N}$ of the same size $K$ and the same usage
+interface.
+
+\subsection{Estimands}
+\begin{definition}[Recovery and selection share]
+The \emph{recovery} of a null $\mathcal{N}$ and the residual \emph{selection
+share} are
+\begin{equation}
+\mathrm{recovery}(\mathcal{N}) =
+\frac{C_0 - C_{\mathcal{N}}}{C_0 - C_{\mathcal{L}}},
+\qquad
+\mathrm{share}(\mathcal{N}) = 1 - \mathrm{recovery}(\mathcal{N}).
+\label{eq:recovery}
+\end{equation}
+\end{definition}
+Recovery is the fraction of the learned gain that the null already achieves.
+The selection share is thus a residual share relative to a specified null
+(here L2f), not a causal effect of Stitch's search: no intervention on the
+search itself is performed, and a different null defines a different share.
+In the bilinear environments of Section~\ref{sec:bilinear} the endpoint is
+search success rather than description length, and we report
+\emph{specificity}, the success-rate advantage of the mined dictionary over a
+null, and \emph{collapse}, one minus the ratio of specificity under a
+corpus-statistics null to specificity under plain random. We reserve the word collapse for
+that bilinear specificity ratio. Every description-length fraction of the
+form in Equation~\ref{eq:recovery}---for the weak nulls, for L2c, and for
+L2f alike---is called recovery; in particular the L2c figure in
+Section~5.2 is a recovery, computed by exactly Equation~\ref{eq:recovery},
+not a second statistic. Both are instances of the same
+question: how much of the apparent benefit survives a stronger control?
+Recovery is a ratio and can in principle be negative (a null that hurts) or
+exceed one (a null that beats the learned library). On the four main
+corpora neither occurred for the corpus-derived nulls (per-split L2f
+recovery ranges 0.12--0.77); both occur outside them
+(Sections~\ref{sec:dreamcoder} and~\ref{sec:bridge}). The denominator is stable in these experiments: learned gain per
+split has standard deviation at most 0.016 within a corpus, so ratio noise
+comes from the numerator, not from a near-zero denominator. Where plain
+specificity is near zero we do not report collapse ratios at all
+(Appendix~\ref{app:decomp}).
+
+\subsection{The null ladder}
+The ladder has two paths that should not be conflated. L1--L3 are
+\emph{body-perturbation} nulls: they destroy the learned bodies while
+preserving size, shape, or label-equality pattern. L2c and L2f are
+\emph{corpus-statistics} nulls: they ignore the learned bodies and ask what
+frequency alone buys. Only the second path is informative for a strong
+compressor (Section~5.1). The labels are retained from the code and result
+files and should not be read as a single sequence: L2c and L2f are not
+rungs between L2 and L3. Read L1--L3 as the body-perturbation path and
+L2c (occurrence-matched) and L2f (most-frequent-first) as the two
+corpus-statistics rungs. Within each path, each rung preserves one more
+property:
+\begin{itemize}
+\item \textbf{L1, random bodies.} Random abstraction bodies with leaf-count
+distribution matched to the learned library. Preserves size and arity profile.
+\item \textbf{L2, shape-matched.} Exact tree shape and variable positions of
+each learned body, with primitives resampled by corpus frequency. Preserves
+shape.
+\item \textbf{L3, label permutation.} Shapes and variable positions
+preserved; primitive labels are relabelled by a single global bijection over
+the corpus vocabulary. This preserves shape and the equality pattern among
+labels (which positions share a label), but not the original label
+composition of each body: a body using a frequent primitive may receive a
+rare one. It destroys label identity.
+\item \textbf{L2c, occurrence-matched fragments.} Fragments drawn from training
+corpus subtrees, matched in size and arity to the learned abstractions, weighted
+by occurrence, but not selected for compression benefit. Preserves being a real,
+frequent corpus fragment.
+\item \textbf{L2f, most-frequent-first.} The most frequent size-matched,
+mutually non-overlapping corpus patterns, with variable positions placed where
+occurrences actually vary. Preserves frequency optimality under a greedy rule.
+L2f is not independent of the learned library: it uses the number of learned
+abstractions, and for each slot the learned abstraction's arity and target
+size (leaf count, subject to the relaxation declared in
+Section~\ref{sec:relax}). What it does not use is which bodies Stitch
+selected. L2f is therefore not a fully independent control: it is conditioned
+on the learned library's size profile, and the residual share is relative to
+that conditioning.
+\end{itemize}
+For the bilinear dictionaries the ladder is plain random, a
+corpus-statistics null reproducing the sparsity marginals (jointly form
+size and non-unit coefficient count), and coordinate permutation.
+
+\subsection{Measurement conditions}
+\label{sec:conditions}
+A recovery value is interpretable only if the baseline could be built. For
+each corpus-derived null we therefore record (i) the size of the candidate
+pool, (ii) the share of slots matched by a candidate, (iii) the share that
+fell back to another construction, and (iv) the share filled under relaxed
+size matching, and whether the selected fragments can save any cost under the
+cost model. These diagnostics were assembled post hoc; we set no numerical
+threshold for them.
+
+\subsection{What the residual means}
+The residual share is relative to the statistics the null preserves. It is not
+``absolute content.'' We use \emph{residual specificity} for this measured
+residual and reserve \emph{genuine content} for what would remain under every
+declared statistic; the latter is not identified by any single null, and no
+claim below uses ``content'' in the genuine sense. Matching more marginals moves the null closer to the
+learned library itself, so recovery must eventually approach 100\% (and
+bilinear collapse likewise); the
+informative statement is always of the form ``beyond these declared
+statistics, the residual is $x$.'' Section~\ref{sec:bilinear} shows this is
+not a caveat in principle only: which marginals are matched changes the
+conclusion.
+
+\subsection{Preregistration and statistics}
+Each experimental round froze its criteria, seed ranges, and interpretation
+rules before running, with hashes recorded; deviations are declared in
+the appendix and criteria were never changed after seeing results. Intervals are bootstrap 95\% intervals over seeds or splits unless
+stated otherwise. The sampling unit is the split (Stitch: 40 splits per
+corpus, each a fresh 150/100 draw; L2c additionally averages 40 null draws
+per split, L2f is deterministic given a split). Bootstrap inference is
+therefore conditional on these fixed corpora and this learner: it quantifies
+split-to-split variation, not variation over new corpora, new program
+distributions, or other library learners. The 40 Stitch splits per corpus overlap (each draws 150
+training and 100 held-out programs from the same 250), so split-level intervals
+understate uncertainty about corpus-level differences. We therefore also report
+a post-hoc sensitivity analysis using the Nadeau--Bengio corrected resampled
+variance \citep{nadeau2003},
+\begin{equation}
+\widehat{\mathrm{SE}}_{\mathrm{corr}} =
+\sqrt{\left(\frac{1}{J} + \frac{n_{\mathrm{test}}}{n_{\mathrm{train}}}\right) s^2},
+\qquad J=40,\ n_{\mathrm{train}}=150,\ n_{\mathrm{test}}=100,
+\label{eq:nadeau}
+\end{equation}
+applied to per-split selection shares. This correction was designed for
+comparing learning procedures under resampling; applied to a ratio estimand it
+is an approximation. Its purpose here is narrow: to check how sensitive the
+interval widths are to the overlap between splits drawn from the same fixed
+corpus. It is not a complete estimate of corpus-population uncertainty---the
+four corpora are fixed, and no new corpus is sampled---and the corrected
+intervals are not a formal cross-corpus significance test. It is reported as
+a sensitivity analysis, clearly marked post-hoc, and does not replace the
+preregistered verdict. Under it, only four of the six pairwise intervals
+separate (Section~5.3); that limitation is retained wherever the corrected
+intervals are mentioned.
+
+\subsection{Two groups of evidence}
+The experiments divide by the question they answer. Stitch on the four
+main corpora, the DreamCoder trace audit, and the bridge boundary case
+(Section~5) answer how much corpus statistics explain, whether the
+ordering across nulls recurs in a second system, and where the
+explanation breaks down. The bilinear dictionaries, addition chains, and
+grid environment (Section~6), together with the planted-effect
+calibration (Section~7), answer a different question: how the explained
+share moves when the matched marginals change, and whether the audit can
+support per-instance verdicts. The second group bounds the first; it is
+not pooled with it, and no headline number mixes the two.
+
+\section{Experimental Setup}
+
+\subsection{Stitch and corpora}
+We audit Stitch (stitch-core 0.1.29) \citep{stitch} on four CogSci corpora
+of \citet{wong2022}---nuts-bolts, furniture, wheels, and dials, as named in
+the Stitch data release (the original subdomains include vehicles and
+gadgets)---250 programs each. Each of 40 fresh splits per corpus trains on 150 programs and evaluates
+on 100 held-out programs, learning $K=10$ abstractions of maximum arity 3.
+Corpus files were verified by SHA256 against the recorded hashes before each
+round. Four further tower-construction corpora from the same suite (bridge,
+castle, city, house) were later attempted as a cross-corpus check: bridge
+completed (Section~\ref{sec:bridge}); castle, city, and house timed out in
+rewriting and are declared incomplete, not silent.
+
+\subsection{Secondary environments}
+Three self-built environments provide the negative and boundary results.
+\emph{Bilinear dictionaries}: nine polynomial- and matrix-multiplication search
+tasks (full, truncated, two truncated variants with restricted product budgets,
+cyclic, and negacyclic polynomial multiplication, and three $2\times2$ matrix
+formats, with product budgets at or near the known optima).
+A dictionary of 40 product forms is mined by frequency from successful search
+solutions on the other tasks of the same family; the target task's own
+solutions are excluded from mining, so the dictionary is held out from the
+target, though transfer is same-family and cross-task, not to a new function
+family. It is used as a soft bias: sampling weights of
+dictionary forms are multiplied by 10, with no hard restriction of the pool.
+Specificity is measured against plain-random, corpus-statistics
+(sparsity-marginal), and coordinate-permuted dictionaries of the same size, under the same $\times10$
+bias usage and search budget (40 seeds per cell unless stated). The form pool
+itself encodes human priors (symmetric forms, a bounded coefficient alphabet),
+so residuals are relative to those priors as well. \emph{Addition chains}: a mined dictionary evaluated by held-out chain
+cost against marginal-matched and uniform random dictionaries, 40 seeds.
+\emph{Grid}: a communication-priced grid environment in which a mined dictionary
+is compared with formation-symmetric random-admission controls. These
+environments are small and their solutions are known; they bound the method
+rather than establish external validity.
+
+\section{Results: Auditing Stitch}
+
+\subsection{Weak nulls do not compress}
+Against L1--L3, recovery is slightly negative on all four CogSci corpora:
+$-1.8\%$ to $-1.7\%$ on nuts-bolts, $-1.5\%$ to $-0.3\%$ on furniture,
+$-2.6\%$ to $-2.2\%$ on wheels, and $-2.2\%$ to $-1.8\%$ on dials (40
+splits per corpus), with learned gains of 0.72--0.90 of held-out
+description length. A negative value means that the null library does not
+repay its own body cost. (A separate LOGO program-synthesis corpus, not part
+of the four-corpus audit, gives $-4.8\%$ to $-2.9\%$ and is not pooled with
+the CogSci figures.) This is not evidence that the content share is about
+100\%. Under a compression endpoint, a random or shape-matched body almost
+never matches a corpus subtree exactly, so such nulls cannot compress; the
+learned library wins by construction of the control. We report this rung
+because it makes explicit the implicit control of no baseline.
+
+\subsection{Corpus-derived nulls}
+Occurrence-matched fragments (L2c) recover a hierarchical mean of 26.5\% of
+the learned gain (40 draws per split, 40 splits per corpus), consistent across
+three independent executions (26.8\%, 26.3\%, 26.5\%). The
+most-frequent-first baseline (L2f) recovers 41.4\% hierarchically (41.0\% in
+an independent execution on fresh seeds),
+inside the preregistered 30--60\% ``mixed'' band: neither ``the value is mostly
+a frequency heuristic'' ($\geq$60\%) nor ``selection is load-bearing''
+($\leq$30\%) at the pooled level. A planted-effect arm in the Stitch
+environment, mixing learned abstractions with occurrence-matched fragments in
+known proportions $\alpha\in\{0,0.25,0.5,0.75,1\}$, gives aggregate
+estimates $0, 0.17, 0.30, 0.63, 1.00$ (slope 0.99, $R^2=0.96$). The endpoints
+are fixed by the normalization, and the three intermediate estimates all lie
+below the identity line, so the $R^2$ overstates the tracking quality; we read
+this arm as monotone but biased downward at intermediate proportions, not as
+accurate recovery.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.72\textwidth]{figures/fig_summary.pdf}
+\caption{Summary: recovery of Stitch's learned gain by corpus-derived nulls
+(L2c occurrence-matched, L2f most-frequent-first), 40 splits per corpus.
+Weak body-perturbation nulls (L1--L3) are slightly negative (Section~5.1) and are omitted.
+The residual selection share relative to L2f is $1-\text{recovery}$ and varies
+by corpus; it is a residual relative to L2f, not a causal effect.}
+\label{fig:summary}
+\end{figure}
+
+\subsection{Variation across corpora}
+Table~\ref{tab:main} and Figure~\ref{fig:summary} give the main result. The selection share relative to L2f
+ranges from 36.0\% (nuts-bolts) to 81.6\% (dials). Under the preregistered bootstrap, all six pairwise intervals are disjoint.
+Non-overlap of intervals is not itself a test of a corpus effect, and the
+splits overlap, so we state the result descriptively: the measured shares on
+these four fixed corpora differ, with disjoint preregistered intervals.
+Under the post-hoc overlap correction of Equation~\ref{eq:nadeau}---a
+sensitivity analysis, not the preregistered verdict---only four of six pairs
+remain disjoint: wheels overlaps both nuts-bolts and furniture. Part of the
+measured difference is therefore sensitive to split overlap, and no law of
+the form ``selection share is a function of the corpus'' is claimed. The pooled figure (58.6\%
+residual share) should not be quoted without the per-corpus values, because
+it averages over exactly the variation that matters.
+
+The two corpus-derived nulls do not rank the same way everywhere: on dials,
+occurrence-matched fragments recover more (22.3\%) than most-frequent-first
+(18.4\%). Taking the stronger of the two per corpus, a post-hoc summary, the
+residual is 36.0\%, 60.8\%, 56.1\%, and 77.7\% respectively, so the range is
+36--78\% rather than 36--82\%.
+
+\begin{table}[htbp]
+\centering\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lcccccc@{}}
+\toprule
+Corpus & L2c rec. & L2f rec. & $1-{}$L2f & Prereg. 95\% CI & Corrected 95\% CI & Relaxed \\
+\midrule
+nuts-bolts & 37.7\% & 64.0\% & 36.0\% & [34.3, 37.6] & [26.9, 45.1] & 30.8\% \\
+furniture & 19.8\% & 39.2\% & 60.8\% & [60.7, 60.9] & [60.2, 61.4] & 24.5\% \\
+wheels & 26.2\% & 43.9\% & 56.1\% & [53.6, 58.8] & [41.6, 70.6] & 38.2\% \\
+dials & 22.3\% & 18.4\% & 81.6\% & [80.5, 82.6] & [75.7, 87.4] & 15.8\% \\
+\midrule
+Hierarchical mean & 26.5\% & 41.4\% & 58.6\% & --- & --- & --- \\
+\bottomrule
+\end{tabular}
+\caption{Stitch audit, 40 fresh splits per corpus. Recovery is defined in
+Equation~\ref{eq:recovery}; selection share is $1-\text{recovery}$, intervals are
+for the share. Relaxed slots: share of L2f slots filled only after the first
+matching stage (leaf-count tolerance 2) in this same 40-split execution (Section~\ref{sec:relax}); counts
+are 123, 98, 153, and 63 of 400 slots respectively. Corrected intervals (post-hoc) use
+Equation~\ref{eq:nadeau} on stored per-split shares; post-hoc and approximate
+for a ratio estimand. Four of six pairwise corrected intervals separate. The hierarchical
+41.4\% is the main estimate; a paired 12-seed-per-corpus subsample
+recomputed on identical splits and libraries (run 757) gives 42.0\%
+under the main cost model and is used only for the cost-model
+comparison of Section~\ref{sec:costrobust}, not as the main estimate.}
+\label{tab:main}
+\end{table}
+
+\subsection{Matching relaxation as a confound}
+\label{sec:relax}
+Size matching in L2f is imperfect. In the Table~\ref{tab:main} execution
+itself (40 fresh splits per corpus, 400 slots per corpus), slots filled
+only after the first matching stage (leaf-count tolerance 2; later stages
+allow a difference of up to 4, then any size) comprise 30.8\% (nuts-bolts,
+123/400), 24.5\% (furniture, 98/400), 38.2\% (wheels, 153/400), and
+15.8\% (dials, 63/400) of slots, computed from the
+stored per-split relaxation counts. The earlier independent execution
+mentioned in Section~5.2, on different splits, had different relaxed-slot
+shares---31.5\% (126/400), 23.0\% (92/400), 38.8\% (155/400), and
+17.2\% (69/400) respectively; the two sets describe two executions and are
+not interchangeable, and Table~\ref{tab:main} uses only the former. Most relaxed slots were filled with no size limit at all: 117 of 123 on
+nuts-bolts, 56 of 98 on furniture, 92 of 153 on wheels, and 52 of 63 on dials
+(the rest within a difference of 4). The residual share is therefore not a
+pure selection effect; it includes a matching-relaxation component, and
+cross-corpus differences may partly reflect it. Strict size matching is
+listed as future work, not assumed away.
+
+\subsection{Robustness to the cost model}
+\label{sec:costrobust}
+A natural worry is that the explanation share is an artifact of the
+leaf$=100$ price: a fragment baseline may simply be good at replacing
+expensive leaves. Run 757 recomputes recovery under a uniform AST cost
+(every node cost 1) on the same splits and the same libraries: a paired
+12-seed $\times$ 4-corpora subsample of the main execution, used for this
+comparison only. Its main-cost hierarchical L2f recovery is 42.0\%, a
+subsample value, not a replacement for the 41.4\% main estimate of
+Table~\ref{tab:main}.
+\begin{center}\small
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Cost model & $L_1$ & L2c & L2f \\
+\midrule
+Main (leaf 100, app 1, lam 1) & $-0.019$ & $0.262$ & $0.420$ \\
+Uniform (every node 1)        & \phantom{$-$}0.012 & $0.269$ & $0.426$ \\
+\midrule
+Difference & 0.031 & 0.007 & 0.006 \\
+\bottomrule
+\end{tabular}
+\end{center}
+The corpus ordering is preserved in 3 of 4 corpora (dials reverses under
+\emph{both} cost models: L2c $>$ L2f), and the hierarchical L2f
+difference is $0.006$, well inside the preregistered tolerance of
+$0.15$. The explanation share is therefore insensitive to the choice between these
+two cost models. The body-perturbation null L1 is more sensitive: on the
+subsample its hierarchical recovery moves from $-1.9\%$ to $1.2\%$, a change
+driven by nuts-bolts ($6.0\%$ under uniform pricing), while the other three
+corpora stay slightly negative;
+the robustness claim is scoped to the corpus-derived share, and the
+``slightly negative'' weak-null result of Section~5.1 is a main-cost,
+40-split statement (hierarchical L1 recovery $-0.020$). Both cost models were measured with the Stitch rewrite
+engine on identical splits and abstractions. It says nothing about semantic
+equivalence, which would require a second learner with a different
+abstraction language.
+
+\subsection{Cross-system ordering: DreamCoder traces}
+\label{sec:dreamcoder}
+Does the ordering of the nulls recur in a second system? A preregistered
+audit applied L1, L2c, and L2f to public DreamCoder compression traces (27
+runs, 177 benches, six domains; per-iteration inventions, in-sample). The
+estimand differs from the Stitch audit, so magnitudes are neither comparable
+nor pooled. Five domains enter the aggregate (143 benches with positive
+learned gain; 30 benches in these domains show no gain under our matcher and
+are excluded by the preregistered rule). Origami (1 of 4 benches) is
+descriptive only. Table~\ref{tab:dreamcoder} reports aggregate recovery,
+total null gain over total learned gain, per domain; the headline is the
+unweighted mean of the five domain values.
+
+The ordering L1 $<$ L2c $<$ L2f holds in the aggregate ($-290\%$, $-64\%$,
+$70\%$) and within each of the five domains. It is an ordering only: L2c is
+negative in every domain, so occurrence-matched fragments do not repay their
+own cost here. The magnitude did not replicate: 70.1\% lies above the
+preregistered band of 10--60\%, and the frozen verdict is
+\textbf{not replicated}. The magnitude also depends heavily on single
+domains. In a post-hoc leave-one-domain-out check the L2f mean ranges from
+36\% (without list) to 112\% (without physics), and the median bench recovers
+26\%. Recovery above 100\% is possible because per-iteration learned gains
+are small (median 1.8\% among included benches).
+
+\emph{Instrument.} Recovery was computed with our own syntactic matcher,
+not the DreamCoder engine. The matcher failed badly on higher-order
+abstractions from a tower corpus (Appendix~\ref{app:prereg}), at least one
+DreamCoder invention places a variable in head position, and the traces'
+own description lengths were not extracted, so the matcher is not validated
+on this representation. The cross-system result is therefore suggestive
+evidence on ordering, not an independent measurement of magnitude.
+
+\begin{table}[t]
+\centering\small
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+Domain & Benches included & L1 & L2c & L2f \\
+\midrule
+list & 48/59 & $-210\%$ & $-44\%$ & $205\%$ \\
+logo & 12/12 & $-139\%$ & $-12\%$ & $33\%$ \\
+text & 53/66 & $-337\%$ & $-114\%$ & $97\%$ \\
+towers & 16/18 & $-161\%$ & $-16\%$ & $115\%$ \\
+physics & 14/18 & $-604\%$ & $-132\%$ & $-99\%$ \\
+\midrule
+Aggregate & 143 & $-290\%$ & $-64\%$ & $70\%$ \\
+\bottomrule
+\end{tabular}
+\caption{DreamCoder trace audit: aggregate recovery by domain (total null
+gain over total learned gain, benches with positive learned gain only).
+Per-iteration inventions, in-sample; magnitudes are not comparable to
+the held-out Stitch audit and are not pooled with it. Origami (1/4
+benches included) is excluded as descriptive only.}
+\label{tab:dreamcoder}
+\end{table}
+
+\subsection{Where the explanation breaks down: structural support}
+\label{sec:bridge}
+The third question---where corpus statistics lose their grip---has a
+concrete answer on bridge, a tower-construction corpus whose programs are
+flat sequences. The learned gain there is large (about 76\%), yet both
+corpus-derived baselines recover approximately nothing (L2c and L2f
+aggregate recovery about $-0.3\%$, six splits). Read naively, that would
+say corpus statistics explain nothing and the residual share is near
+100\%. A post-hoc coverage diagnostic on stored data shows the opposite
+reading is correct: the baseline could not be built. The candidate pool
+shrank to 4 fragments per seed, against a mean of 120--352 per split
+on the four main corpora; only 20\% of L2f slots matched a candidate, against
+100\%, and 80\% fell back to L2c. All four candidates have two leaves. The
+only two ever selected, \texttt{(r \#0)} and \texttt{(l \#0)}, cannot compress
+under this cost model: a call costs 201, exactly as much as the subtree it
+replaces. The two zero-arity candidates could save cost, but no learned
+abstraction has arity zero. The fallback and L2c libraries are built from the
+same two-leaf pool, so they are not size-matched either. In all six splits
+both corpus-derived totals equal the unrewritten cost plus the null library's
+body cost, which is the whole of the $-0.3\%$. All L1 draws panicked in the
+backend, so bridge provides no weak-null measurement. Crucially, bridge abstractions are not larger, deeper, or
+higher-arity than on the main corpora (mean leaves 10.1 against
+11.8--26.4, depth 3.27 against 3.07--5.44, arity 1.70 against
+1.92--2.78), so ``the abstractions are too complex to match'' is refuted
+by the same data. The mechanism is representation-level: bridge programs
+are flat sequences whose top-level head is a list (250 of 250), while the
+candidate miner pools only repeated subtrees whose head is a string, so
+sequence structure never enters the pool. We call this a
+\emph{structural-support mismatch}: the statistics the baseline can
+represent do not cover the structure the corpus actually has, and the
+measurement breaks down before any attribution question can be asked.
+Repairing it (mining sequence fragments) would be a new baseline design,
+not a correction applied after the fact, and we do not apply it. Table~\ref{tab:coverage} puts the four main corpora and bridge on one
+diagnostic dimension. Coverage degrades in steps: on the main corpora
+every slot matches but 15.8--38.2\% fill only under relaxed size
+matching; on bridge matching itself breaks down. Recovery is interpretable
+only at the first step, and even there the relaxed share is part of what
+the residual contains (Section~\ref{sec:relax}).
+\begin{table}[t]
+\centering\small
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+Corpus & Splits & Candidates (mean) & Slots matched & Fallback & Relaxed slots \\
+\midrule
+nuts-bolts & 40 & 120 & 100\% & 0\% & 30.8\% (123/400) \\
+furniture & 40 & 314 & 100\% & 0\% & 24.5\% (98/400) \\
+wheels & 40 & 237 & 100\% & 0\% & 38.2\% (153/400) \\
+dials & 40 & 352 & 100\% & 0\% & 15.8\% (63/400) \\
+bridge & 6 & 4 & 20\% & 80\% & 10.0\% (6/60) \\
+\bottomrule
+\end{tabular}
+\caption{Baseline coverage and fit for the most-frequent-first baseline
+(L2f). Candidates are the mean candidate-pool size per split. Relaxed
+slots fill only after the first matching stage (leaf-count tolerance 2);
+on bridge that is 6 of the 12 matched slots. A near-zero recovery at
+20\% coverage is a measurement breakdown, not an attribution result.}
+\label{tab:coverage}
+\end{table}
+The
+diagnostic is post-hoc and rests on one completed boundary corpus, with
+three further corpora incomplete; it identifies a failure mode and its
+mechanism, not a general law of when mismatch occurs.
+
+\section{Results: Where the Conclusion Depends on the Null}
+\label{sec:bilinear}
+
+\subsection{Bilinear dictionaries}
+In the nine bilinear tasks, specificity falls from 0.333 against plain random
+to 0.079 against the joint corpus-statistics null and 0.073 against coordinate
+permutation in the original run; across three executions with fresh seeds, the
+collapse under joint matching is 66--86\%. We report the range, not a single
+number. A simple two-dimensional prior, $\exp(-0.5\cdot\mathrm{form}
+-1.5\cdot\mathrm{nonunit})$, reaches mean success 0.803 against the mined
+dictionary's 0.403 on the same tasks: on these tasks the declared sparsity
+prior performs better than the mined dictionary. This deserves emphasis: a
+two-parameter declared prior, with no mining and no search over solutions,
+outperforms the mined dictionary it is meant to control for. Any claim that
+mining adds value in such environments must first beat the best declared
+prior, not merely a random dictionary; here it does not. We make no per-task claims; per-task noise (standard deviation 0.02--0.20) does not support
+them, and the nine tasks are correlated, so sign tests over tasks are not
+independent-sample inference.
+
+\subsection{Single-marginal matching fails}
+Matching only form size collapses 47.6\% of specificity; matching only the
+non-unit count collapses 39.9\%, against a preregistered 40\% robustness
+threshold. The definition-robustness test therefore \textbf{fails}, and the
+threshold was not moved. The correct statement is conditional: content is the
+residual relative to the matched marginals, and single-marginal matching leaves
+different false content in different task families. ``Match all known
+marginals'' is a post-hoc recommendation, not a validated norm; a falsifiable
+version---add marginals until specificity saturates---remains untested.
+
+\subsection{Other environments}
+Addition chains retain a residual: mined dictionary cost 12.14 versus
+marginal-matched random 12.98 and uniform random 14.22 over 40 seeds, with the
+paired difference negative in 37 of 40 seeds. The grid environment does not:
+under formation-symmetric controls, marginal-matched specificity is $-0.389$
+with interval $[-1.213, 0.477]$, indistinguishable from zero; an earlier large
+grid specificity is re-read as a formation-asymmetry artifact. A greedy
+maximum-cover MDL-style learner, stronger than frequency mining, does not
+enlarge the bilinear residual (specificity $-0.019$, interval
+$[-0.106, 0.056]$); it is not Stitch, and we do not claim it represents
+compression-based learning.
+
+\subsection{A failed predictor}
+A preregistered predictor of collapse (form gap) correlates with collapse share
+at Spearman $-0.31$ over eight effective tasks: \textbf{fail}. The decomposition
+of specificity into marginal and content components holds as an identity
+(Appendix~\ref{app:decomp}) and is descriptive only; it does not predict
+where collapse will
+occur. We cannot yet say in advance which tasks will show false benefit.
+
+\section{Limits of the Measurement}
+
+\subsection{Planted-effect calibration}
+Dictionaries with known planted content proportion
+$\alpha\in\{0,0.25,0.5,0.75,1\}$ were constructed in the bilinear environment.
+Hierarchical-mean content estimates are $-0.017, -0.007, 0.002, 0.038, 0.102$;
+the regression on $\alpha$ has slope 1.11 and $R^2=0.85$, inside the
+preregistered bands. But among 108 pure-null dictionaries, 15 exceed the 0.10
+declaration threshold: a false-positive rate of 13.9\%, above the preregistered
+5\% bound. The calibration therefore \textbf{fails} as a whole, and the
+stopping rule attached to it was honoured: no threshold was reset and rerun.
+The largest hierarchical-mean null specificity observed was 0.075, below the
+mined dictionary's 0.102; partial plantings ($\alpha=0.25$--$0.75$) lie inside
+null noise. We state this as an observed null maximum, not a detection limit
+guarantee.
+
+\subsection{Aggregate versus per-instance}
+The protocol is an aggregate descriptive accounting. Hierarchical-mean
+estimates move monotonically with planted content (Section~7.1), but the
+calibration failed its false-positive bound, so even aggregate tracking should
+be read as descriptive, not validated measurement. Corpus shares differing by
+about 20 percentage points (nuts-bolts versus wheels) were not separated after
+the overlap correction; only larger contrasts were. The protocol cannot certify that a single dictionary, or a single
+task's dictionary, contains real content: null dictionaries differ in quality
+among themselves by about 0.09 in specificity units, a heterogeneity floor that
+more seeds do not remove, because a lucky null is genuinely better, not merely
+better measured. Raising the declaration threshold to control false positives
+near 5\% puts it near 0.20--0.25, above the mined content itself (0.102), so
+power falls away. This is a limit of this estimand and threshold rule at this effect
+size. A different design, for example per-instance exact tests against a
+pooled baseline under false-discovery-rate control, as in \citet{xu2026},
+might support per-instance verdicts. We did not adopt that test here. The
+calibration was preregistered with a thresholded rule and a stopping
+condition, and changing the test after seeing its failure would be a new,
+post-hoc analysis. We therefore report the failure as a limit of this
+protocol and issue no per-dictionary verdicts under it; we do not claim that
+per-library certification is impossible in principle.
+
+\section{Discussion}
+
+\subsection{Reporting recommendations}
+Report at least one corpus-derived baseline (occurrence-matched or
+most-frequent-first), per corpus, with the matched statistics declared.
+Report weak-null results, if at all, as consistency checks. Report
+baseline coverage alongside recovery---candidate-pool size, slot match
+rate, and fallback share---because a near-zero recovery with low
+coverage (Section~\ref{sec:bridge}) is a measurement breakdown, not
+evidence about the library. State whether intervals account for split
+overlap. A pooled selection share across corpora
+with different shares is a misleading headline even when each component is
+measured well.
+
+\subsection{Threats to validity}
+One external system (Stitch 0.1.29) and four related corpora bound the external
+validity. The DreamCoder trace audit (Section~\ref{sec:dreamcoder})
+replicated the ordering across nulls but not the magnitude, under a
+different, in-sample per-iteration estimand; it does not supply a
+second held-out estimate, and a second runnable learner such as babble
+\citep{babble} with a held-out estimand remains the strengthening step.
+Two further preregistered checks bound the phenomenon. The paired
+uniform-cost comparison (Section~\ref{sec:costrobust}) shows the result
+is insensitive to replacing the leaf-weighted cost model with a uniform
+one; it does not establish semantic equivalence. On previously
+unused tower-construction corpora from the same suite, however, the
+corpus-fragment baselines recovered approximately nothing on the one
+corpus that completed (bridge, $-0.3\%$; three further corpora timed out
+in rewriting and are reported incomplete), for the diagnosed
+representation-level reason of Section~\ref{sec:bridge}: a
+structural-support mismatch in which the measurement itself breaks
+down, rather than evidence that corpus statistics explain nothing there
+or that the residual share is near 100\%. That boundary rests on one
+completed corpus and a post-hoc diagnostic; how often such mismatch
+occurs in other representations is unknown. Split
+overlap widens intervals materially (Section~5.3). Baseline construction has
+researcher degrees of freedom---variable placement, overlap rules, size
+relaxation---each declared but not eliminated. Preregistration and fresh seeds
+discipline individual experiments but do not erase researcher degrees of
+freedom across the many design choices behind them; overlapping splits in
+particular must not be treated as independent samples.
+
+The strongest objection is that the residual share is an artifact of baseline
+choice: a stronger frequency heuristic would recover more, a weaker one less,
+so ``36--82\%'' measures our baseline, not Stitch. The objection is partly
+correct and is the paper's point---the share is relative to declared statistics,
+and we report two corpus-derived rungs (26.5\% and 41.4\% recovery) so the
+dependence is visible rather than hidden. What the objection cannot explain
+away is the ordering: weak nulls recover nothing, corpus statistics recover a
+substantial minority, and a substantial residual remains on every corpus under
+every baseline tested. The results show a residual advantage of the learned
+library over the declared corpus-frequency baselines. However, this residual
+cannot yet be uniquely attributed to search-based selection: matching
+relaxation, unmatched corpus statistics, and learner-specific effects are
+not fully separated. Its exact size is baseline-relative, and per-instance
+certification is beyond the method.
+
+\subsection{What would strengthen this}
+A second compression learner, an independent corpus family, a
+sequence-aware fragment miner that restores coverage on flat-sequence
+corpora, strict size matching in the most-frequent-first baseline, a
+downstream search endpoint
+(solve rate or time) alongside description length, and a saturation test that
+adds matched marginals until specificity stops falling. Each is future work;
+none is claimed.
+
+\section{Conclusion}
+Can corpus statistics explain learned abstractions? Partly. How much?
+41.4\% of Stitch's gain as a hierarchical mean under a most-frequent-first
+baseline conditioned on the learned library's size profile, with the residual share ranging from 36\% to 82\% across corpora
+so the pooled figure is always read with the
+per-corpus values; in bilinear environments
+most mined benefit is marginal statistics, and which marginals are matched
+decides how much. And where does the explanation break down? We observed one such condition:
+on flat-sequence bridge programs the candidate pool held only two-leaf
+fragments, coverage fell to 20\%, and no corpus-derived null compressed
+anything. The near-zero recovery measured the baseline's blindness, not the
+library's necessity. The strength of the control determines the conclusion, and a
+control that cannot be built determines nothing. This is an empirical
+audit of evaluation practice, not a validated attribution method: it
+describes effects in aggregate and does not judge individual dictionaries;
+claims should be sized accordingly.
+
+\bibliographystyle{plainnat}
+\bibliography{refs}
+
+\appendix
+\section{Preregistration and Deviations}
+\label{app:prereg}
+Experimental criteria, seed ranges, and interpretation rules were frozen in
+preregistration files with recorded hashes before execution. Thresholds changed
+after seeing results: zero. Implementation deviations, enumerated here, none
+of which changed a criterion or interpretation rule:
+\begin{enumerate}
+\item L1 random bodies received a validity constraint (non-numeric primitive
+head, as in learned bodies) after a backend panic; panicking draws were
+redrawn (13 times on nuts-bolts, 0 elsewhere) and counted in the results.
+\item Tower-construction corpora have two distinct statuses, by round.
+In the earlier Stitch rounds the house corpus timed out and bridge,
+castle, and city were excluded because null rewriting exploded. In a
+later preregistered cross-corpus round, bridge was rerun and completed
+on six splits (reduced from twelve seeds per corpus for compute;
+Section~\ref{sec:bridge}), while castle, city, and house again timed
+out in rewriting (over eight minutes per seed) and are declared
+incomplete, not rerun. On the six completed bridge splits, L2c and L2f
+had zero panics and no timeout; all 20 L1 draws per split panicked in
+the backend and are counted as such in the stored results. One run was
+repeated in parallel on the same seeds after a timeout with no results
+written; one aggregation error was fixed and the affected partial
+results discarded. An earlier execution in that round (run 756) used a
+syntactic matcher on Stitch high-order abstractions; the instrument is
+invalid on this representation (on house it scored learned gain 0.024
+against a rewrite value of 0.875; bridge aggregate L2f recovery under
+that run was $-0.038$) and its outputs are void, retained in the
+release flagged \texttt{void} and not used as evidence.
+\item The first L2c execution panicked almost everywhere (metavariable order
+and head constraints); it was discarded, the validity constraints were fixed,
+and the same seeds were rerun with zero panics.
+\item A pilot run (excluded from verdicts) showed the original greedy L2f
+candidate generation produced no arity-3 candidates and filled 3 of 10 slots
+from L2c. After seeing the pilot recovery value (0.493), candidate generation
+was replaced, before the formal seeds ran, by exact most-frequent-pattern
+selection; interpretation rules and thresholds were unchanged, and the pilot
+value was declared in the preregistration amendment.
+\item Two executions were stopped for slowness before producing results and
+rerun with equivalent implementations (bucketed candidate matching; occurrence
+pool built once per seed), with pilot equivalence verified item by item;
+criteria, seeds, and draw counts were unchanged and runner hashes updated.
+\item The uniform-cost check (Section~\ref{sec:costrobust}) ran on the first 12 seeds per
+corpus of the main 40-split execution, with the main cost model recomputed
+on the same subsample for pairing; its 42.0\% and 42.6\% figures are
+subsample values, not replacements for the 41.4\% main result. The
+DreamCoder audit (Section~\ref{sec:dreamcoder}) used public traces
+because a full rerun of the official system was infeasible in this
+environment; origami was excluded from the aggregate under the
+preregistered inclusion rule and reported descriptively.
+\item Pilot and timing seeds were excluded from all verdicts. The post-hoc
+overlap correction of Section~5.3 is labelled post-hoc wherever it appears
+and does not replace any preregistered verdict.
+\end{enumerate}
+
+\section{Specificity Decomposition}
+\label{app:decomp}
+For a mined dictionary, specificity against plain random decomposes exactly as
+\begin{equation}
+\mathrm{spec}_{\mathrm{plain}} =
+\underbrace{(\mathrm{spec}_{\mathrm{plain}}-\mathrm{spec}_{\mathrm{matched}})}_{\text{marginal component}}
++ \underbrace{\mathrm{spec}_{\mathrm{matched}}}_{\text{content component}},
+\end{equation}
+where $\mathrm{spec}_{\mathrm{matched}}$ is specificity against the
+joint corpus-statistics null. This is an accounting identity, not a causal
+decomposition: the marginal component is defined by the choice of matched
+statistics. Collapse (Section~3.2) is the marginal component divided by
+$\mathrm{spec}_{\mathrm{plain}}$ when the latter is bounded away from zero;
+we do not report collapse ratios where plain specificity is near zero.
+
+\section{Data Availability}
+Per-split and per-seed results are stored as structured data files, including
+learned abstractions, null totals, panic and fallback counts, and corpus
+hashes. The post-hoc sensitivity analysis of Section~5.3 reads only stored
+per-split shares and runs no new experiment. Reproducibility: Stitch is
+stitch-core 0.1.29; corpora are the public CogSci corpora of \citet{wong2022}
+as distributed with Stitch, verified by SHA256 before each run; seed ranges,
+preregistration files, and runner hashes are recorded with the results, and
+code, per-split results, preregistrations, and a curated research-process archive documenting withdrawn claims and failed controls are available at \url{https://github.com/cyrilliu1974/learned-abstractions-corpus-statistics-audit}.
+Multiple comparisons: the experiments reported here were selected from a
+larger preregistered programme; a ledger of preregistered primary endpoints,
+their verdicts, downgraded or withdrawn positive results, and declared
+deviations is included in the repository, together with the
+DreamCoder trace-audit, bridge, uniform-cost, and coverage-diagnostic
+result files behind Sections~5.5--5.7. Thresholds changed after
+seeing results: zero. Headline claims are limited to the endpoints above;
+exploratory analyses are labelled as such where they appear.
+
+\section{Null Construction Details}
+L2c draws fragments from training-corpus subtree occurrences, matched in size
+and arity, with declared validity constraints (metavariable order,
+non-metavariable head). L2f selects exact most-frequent patterns per shape
+group and variable subset, places variables where occurrences vary, enforces
+mutual overlap at most 0.5, and relaxes size matching on a declared ladder;
+relaxation shares are reported in Section~\ref{sec:relax}. L2f uses the
+learned library's abstraction count, arities, and target sizes, but not the
+selected bodies. Bilinear nulls match form size and non-unit count jointly or
+singly as labelled; coordinate permutation permutes form coordinates under two
+definitions that agree within resolution.
+
+\end{document}

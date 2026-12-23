@@ -1,0 +1,89 @@
+{
+ "rows": [
+  {
+   "task": "full",
+   "form_gap": 1.8121951219512198,
+   "spec_plain": 0.14166666666666666,
+   "marginal_component": 0.2666666666666666,
+   "content_component": -0.12499999999999994,
+   "decomp_sum": 0.14166666666666666,
+   "collapse_fraction": 1.8823529411764701
+  },
+  {
+   "task": "truncated",
+   "form_gap": 1.7121951219512197,
+   "spec_plain": 0.15000000000000002,
+   "marginal_component": 0.041666666666666685,
+   "content_component": 0.10833333333333334,
+   "decomp_sum": 0.15000000000000002,
+   "collapse_fraction": 0.2777777777777777
+  },
+  {
+   "task": "cyclic",
+   "form_gap": 1.6621951219512194,
+   "spec_plain": 0.2916666666666667,
+   "marginal_component": 0.3,
+   "content_component": -0.00833333333333336,
+   "decomp_sum": 0.29166666666666663,
+   "collapse_fraction": 1.0285714285714285
+  },
+  {
+   "task": "negacyclic",
+   "form_gap": 1.8621951219512196,
+   "spec_plain": 0.2833333333333333,
+   "marginal_component": 0.2,
+   "content_component": 0.08333333333333334,
+   "decomp_sum": 0.2833333333333333,
+   "collapse_fraction": 0.7058823529411763
+  },
+  {
+   "task": "trunc_le4",
+   "form_gap": 1.7121951219512197,
+   "spec_plain": 0,
+   "marginal_component": 0.016666666666666666,
+   "content_component": -0.016666666666666666,
+   "decomp_sum": 0.0,
+   "collapse_fraction": null
+  },
+  {
+   "task": "trunc_le5",
+   "form_gap": 1.6621951219512194,
+   "spec_plain": 0.15833333333333335,
+   "marginal_component": 0.18333333333333332,
+   "content_component": -0.024999999999999967,
+   "decomp_sum": 0.15833333333333335,
+   "collapse_fraction": 1.157894736842105
+  },
+  {
+   "task": "mat222",
+   "form_gap": 4.3,
+   "spec_plain": 0.5416666666666666,
+   "marginal_component": 0.45,
+   "content_component": 0.09166666666666662,
+   "decomp_sum": 0.5416666666666666,
+   "collapse_fraction": 0.8307692307692307
+  },
+  {
+   "task": "mat222T",
+   "form_gap": 4.3,
+   "spec_plain": 0.55,
+   "marginal_component": 0.44166666666666665,
+   "content_component": 0.10833333333333334,
+   "decomp_sum": 0.55,
+   "collapse_fraction": 0.803030303030303
+  },
+  {
+   "task": "mat222R",
+   "form_gap": 4.25,
+   "spec_plain": 0.47500000000000003,
+   "marginal_component": 0.32499999999999996,
+   "content_component": 0.14999999999999997,
+   "decomp_sum": 0.4749999999999999,
+   "collapse_fraction": 0.6842105263157895
+  }
+ ],
+ "n_effective": 8,
+ "spearman_formgap_collapse": -0.30952380952380953,
+ "pearson_formgap_marginal": 0.7769876261760579,
+ "verdict": "FAIL explanation decomposition predictive (descriptive only)"
+}

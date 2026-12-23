@@ -1,0 +1,74 @@
+{
+ "targets": {
+  "full": {
+   "k_ref": 9,
+   "free_rates_by_budget": {
+    "1000": 0.0,
+    "2000": 0.0,
+    "4000": 0.1,
+    "8000": 0.15,
+    "20000": 0.2
+   },
+   "chosen_budget": 4000,
+   "eligible": true,
+   "k_minus1_probe_rates_20k": {
+    "free": 0.0,
+    "bias": 0.0,
+    "grammar": 0.0
+   }
+  },
+  "truncated": {
+   "k_ref": 8,
+   "free_rates_by_budget": {
+    "1000": 0.0,
+    "2000": 0.05,
+    "4000": 0.5,
+    "8000": 0.7,
+    "20000": 0.85
+   },
+   "chosen_budget": 4000,
+   "eligible": true,
+   "k_minus1_probe_rates_20k": {
+    "free": 0.0,
+    "bias": 0.0,
+    "grammar": 0.0
+   }
+  },
+  "cyclic": {
+   "k_ref": 5,
+   "free_rates_by_budget": {
+    "1000": 0.0,
+    "2000": 0.0,
+    "4000": 0.0,
+    "8000": 0.2,
+    "20000": 0.8
+   },
+   "chosen_budget": 8000,
+   "eligible": true,
+   "k_minus1_probe_rates_20k": {
+    "free": 0.0,
+    "bias": 0.0,
+    "grammar": 0.0
+   }
+  },
+  "negacyclic": {
+   "k_ref": 8,
+   "free_rates_by_budget": {
+    "1000": 0.0,
+    "2000": 0.0,
+    "4000": 0.0,
+    "8000": 0.0,
+    "20000": 0.0
+   },
+   "chosen_budget": null,
+   "eligible": false,
+   "k_minus1_probe_rates_20k": {
+    "free": 0.0,
+    "bias": 0.0,
+    "grammar": 0.0
+   }
+  }
+ },
+ "verdict": "STEP0 titration done; eligible=['full', 'truncated', 'cyclic']",
+ "note": "k_ref reference hill-climb upper bounds, not certificates; all candidates listed incl excluded"
+}

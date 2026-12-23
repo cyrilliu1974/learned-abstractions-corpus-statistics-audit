@@ -1,0 +1,45 @@
+{
+ "rows": [
+  {
+   "task": "h5full",
+   "k": 13,
+   "free": 0,
+   "bias": 0.125,
+   "sparse": 0,
+   "combined": 0.1
+  },
+  {
+   "task": "h5truncated",
+   "k": 11,
+   "free": 0.3,
+   "bias": 0.725,
+   "sparse": 0.975,
+   "combined": 0.975
+  },
+  {
+   "task": "h5cyclic",
+   "k": 7,
+   "free": 0,
+   "bias": 0,
+   "sparse": 0,
+   "combined": 0
+  },
+  {
+   "task": "h5negacyclic",
+   "k": 11,
+   "free": 0.175,
+   "bias": 0.475,
+   "sparse": 0,
+   "combined": 0.4
+  }
+ ],
+ "means": {
+  "free": 0.11875,
+  "bias": 0.33125,
+  "sparse": 0.24375,
+  "combined": 0.36875
+ },
+ "best_a": 0.5,
+ "best_b": 1.5,
+ "verdict": "PASS prior extrapolation h5"
+}

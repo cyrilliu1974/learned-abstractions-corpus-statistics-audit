@@ -1,0 +1,3887 @@
+{
+ "rows": [
+  {
+   "domain": "nuts-bolts",
+   "seed": 102100,
+   "gain_main": 0.8993587662123385,
+   "learned_gain_abs_main": 681356,
+   "recovery_l1_main": -0.01185144036304076,
+   "null_gain_abs_l1_main": -8075.05,
+   "recovery_l2c_main": 0.39657719312664746,
+   "null_gain_abs_l2c_main": 270210.25,
+   "recovery_l2f_main": 0.7078311484745126,
+   "null_gain_abs_l2f_main": 482285,
+   "gain_uniform": 0.9126409017713365,
+   "learned_gain_abs_uniform": 13602,
+   "recovery_l1_uniform": 0.08114615497720924,
+   "null_gain_abs_l1_uniform": 1103.75,
+   "recovery_l2c_uniform": 0.40152918688428174,
+   "null_gain_abs_l2c_uniform": 5461.6,
+   "recovery_l2f_uniform": 0.7101161593883253,
+   "null_gain_abs_l2f_uniform": 9659,
+   "l2f_info": {
+    "n_candidates": 119,
+    "relax": {},
+    "l2c_fallback_slots": 0,
+    "selected": [
+     {
+      "body": "(C (T (T c (M 2 0 0 0)) (M #1 0 0 0)) (T (T c (M 2 0 0 0)) (M #0 0 0 0)))",
+      "arity": 2,
+      "count": 18
+     },
+     {
+      "body": "(repeat (T (T #2 (M 0.5 0 0 0)) (M 1 0 (* 3 (cos (/ pi 4))) (* 3 (sin (/ pi 4))))) #1 (M 1 (/ (* 2 pi) #0) 0 0))",
+      "arity": 3,
+      "count": 65
+     },
+     {
+      "body": "(T l (M 1 0 -0.5 (/ 0.5 (tan (/ pi #0)))))",
+      "arity": 1,
+      "count": 198
+     },
+     {
+      "body": "(T #1 (M #0 0 0 0))",
+      "arity": 2,
+      "count": 257
+     },
+     {
+      "body": "(M 1 (/ (* 2 pi) #0) 0 0)",
+      "arity": 1,
+      "count": 312
+     },
+     {
+      "body": "(/ (* 2 pi) #0)",
+      "arity": 1,
+      "count": 312
+     },
+     {
+      "body": "(M #0 0 0 0)",
+      "arity": 1,
+      "count": 552
+     },
+     {
+      "body": "(* 2 pi)",
+      "arity": 0,
+      "count": 312
+     },
+     {
+      "body": "(/ pi #0)",
+      "arity": 1,
+      "count": 426
+     },
+     {
+      "body": "(tan (/ pi #0))",
+      "arity": 1,
+      "count": 198
+     }
+    ]
+   }
+  },
+  {
+   "domain": "nuts-bolts",
+   "seed": 102101,
+   "gain_main": 0.8998131346401661,
+   "learned_gain_abs_main": 685699,
+   "recovery_l1_main": -0.015679693276495956,
+   "null_gain_abs_l1_main": -10751.550000000001,
+   "recovery_l2c_main": 0.38112553759010875,
+   "null_gain_abs_l2c_main": 261337.4,
+   "recovery_l2f_main": 0.7412027726451402,
+   "null_gain_abs_l2f_main": 508242,
+   "gain_uniform": 0.9134204909284952,
+   "learned_gain_abs_uniform": 13694,
+   "recovery_l1_uniform": 0.07696071272089967,
+   "null_gain_abs_l1_uniform": 1053.9,
+   "recovery_l2c_uniform": 0.3861618226960713,
+   "null_gain_abs_l2c_uniform": 5288.1,
+   "recovery_l2f_uniform": 0.7444866364831313,
+   "null_gain_abs_l2f_uniform": 10195,
+   "l2f_info": {
+    "n_candidates": 113,
+    "relax": {
+     "stage2": 1
+    },
+    "l2c_fallback_slots": 0,
+    "selected": [
+     {
+      "body": "(C (T (T c (M 2 0 0 0)) (M #1 0 0 0)) (T (T c (M 2 0 0 0)) (M #0 0 0 0)))",
+      "arity": 2,
+      "count": 19
+     },
+     {
+      "body": "(repeat (T (T #2 (M 0.5 0 0 0)) (M 1 0 (* 3 (cos (/ pi 4))) (* 3 (sin (/ pi 4))))) #1 (M 1 (/ (* 2 pi) #0) 0 0))",
+      "arity": 3,
+      "count": 61
+     },
+     {
+      "body": "(T l (M 1 0 -0.5 (/ 0.5 (tan (/ pi #0)))))",
+      "arity": 1,
+      "count": 193
+     },
+     {
+      "body": "(T #1 (M #0 0 0 0))",
+      "arity": 2,
+      "count": 262
+     },
+     {
+      "body": "(M 1 (/ (* 2 pi) #0) 0 0)",
+      "arity": 1,
+      "count": 309
+     },
+     {
+      "body": "(/ (* 2 pi) #0)",
+      "arity": 1,
+      "count": 309
+     },
+     {
+      "body": "(M #0 0 0 0)",
+      "arity": 1,
+      "count": 554
+     },
+     {
+      "body": "(* #1 (#0 (/ pi 4)))",
+      "arity": 2,
+      "count": 232
+     },
+     {
+      "body": "(/ pi #0)",
+      "arity": 1,
+      "count": 425
+     },
+     {
+      "body": "(repeat (T l (M 1 0 -0.5 (/ 0.5 (tan (/ pi #2))))) #1 (M 1 (/ (* 2 pi) #0) 0 0))",
+      "arity": 3,
+      "count": 193
+     }
+    ]
+   }
+  },
+  {
+   "domain": "nuts-bolts",
+   "seed": 102102,
+   "gain_main": 0.8933365347390742,
+   "learned_gain_abs_main": 662267,
+   "recovery_l1_main": -0.013611353124948095,
+   "null_gain_abs_l1_main": -9014.35,
+   "recovery_l2c_main": 0.3788182862803069,
+   "null_gain_abs_l2c_main": 250878.85,
+   "recovery_l2f_main": 0.7088651555943449,
+   "null_gain_abs_l2f_main": 469458,
+   "gain_uniform": 0.9075572623782746,
+   "learned_gain_abs_uniform": 13234,
+   "recovery_l1_uniform": -0.0009520930935469242,
+   "null_gain_abs_l1_uniform": -12.599999999999994,
+   "recovery_l2c_uniform": 0.3842753513676893,
+   "null_gain_abs_l2c_uniform": 5085.5,
+   "recovery_l2f_uniform": 0.7136164424965996,
+   "null_gain_abs_l2f_uniform": 9444,
+   "l2f_info": {
+    "n_candidates": 117,
+    "relax": {
+     "stage2": 2
+    },
+    "l2c_fallback_slots": 0,
+    "selected": [
+     {
+      "body": "(C (T (T c (M 2 0 0 0)) (M #1 0 0 0)) (T (T c (M 2 0 0 0)) (M #0 0 0 0)))",
+      "arity": 2,
+      "count": 15
+     },
+     {
+      "body": "(repeat (T (T #2 (M 0.5 0 0 0)) (M 1 0 (* 1.5 (cos (/ pi 4))) (* 1.5 (sin (/ pi 4))))) #1 (M 1 (/ (* 2 pi) #0) 0 0))",
+      "arity": 3,
+      "count": 65
+     },
+     {
+      "body": "(T l (M 1 0 -0.5 (/ 0.5 (tan (/ pi #0)))))",
+      "arity": 1,
+      "count": 205
+     },
+     {
+      "body": "(T #1 (M #0 0 0 0))",
+      "arity": 2,
+      "count": 252
+     },
+     {
+      "body": "(M 1 (/ (* 2 pi) #0) 0 0)",
+      "arity": 1,
+      "count": 320
+     },
+     {
+      "body": "(/ (* 2 pi) #0)",
+      "arity": 1,
+      "count": 320
+     },
+     {
+      "body": "(M #0 0 0 0)",
+      "arity": 1,
+      "count": 548
+     },
+     {
+      "body": "(/ pi #0)",
+      "arity": 1,
+      "count": 435
+     },
+     {
+      "body": "(repeat (T l (M 1 0 -0.5 (/ 0.5 (tan (/ pi #2))))) #1 (M 1 (/ (* 2 pi) #0) 0 0))",
+      "arity": 3,
+      "count": 205
+     },
+     {
+      "body": "(T (T #2 (M 0.5 0 0 0)) (M 1 0 (* #1 (cos (/ pi 4))) (* #0 (sin (/ pi 4)))))",
+      "arity": 3,
+      "count": 115
+     }
+    ]
+   }
+  },
+  {
+   "domain": "nuts-bolts",
+   "seed": 102103,
+   "gain_main": 0.8993078392271792,
+   "learned_gain_abs_main": 683679,
+   "recovery_l1_main": -0.017343665667659824,
+   "null_gain_abs_l1_main": -11857.500000000002,
+   "recovery_l2c_main": 0.38114363612163016,
+   "null_gain_abs_l2c_main": 260579.9,
+   "recovery_l2f_main": 0.62269720146443,
+   "null_gain_abs_l2f_main": 425725,
+   "gain_uniform": 0.9131452259962557,
+   "learned_gain_abs_uniform": 13657,
+   "recovery_l1_uniform": -0.0037526543164677455,
+   "null_gain_abs_l1_uniform": -51.25,
+   "recovery_l2c_uniform": 0.3863439994142198,
+   "null_gain_abs_l2c_uniform": 5276.3,
+   "recovery_l2f_uniform": 0.6296404774108516,
+   "null_gain_abs_l2f_uniform": 8599,
+   "l2f_info": {
+    "n_candidates": 119,
+    "relax": {
+     "stage2": 3
+    },
+    "l2c_fallback_slots": 0,
+    "selected": [
+     {
+      "body": "(C (T (T c (M 2 0 0 0)) (M #1 0 0 0)) (T (T c (M 2 0 0 0)) (M #0 0 0 0)))",
+      "arity": 2,
+      "count": 12
+     },
+     {
+      "body": "(repeat (T (T #2 (M 0.5 0 0 0)) (M 1 0 (* 1.5 (cos (/ pi 4))) (* 1.5 (sin (/ pi 4))))) #1 (M 1 (/ (* 2 pi) #0) 0 0))",
+      "arity": 3,
+      "count": 61
+     },
+     {
+      "body": "(T l (M 1 0 -0.5 (/ 0.5 (tan (/ pi #0)))))",
+      "arity": 1,
+      "count": 198
+     },
+     {
+      "body": "(T #1 (M #0 0 0 0))",
+      "arity": 2,
+      "count": 256
+     },
+     {
+      "body": "(M #0 0 0 0)",
+      "arity": 1,
+      "count": 539
+     },
+     {
+      "body": "(T (T #2 (M 0.5 0 0 0)) (M 1 0 (* #1 (cos (/ pi 4))) (* #0 (sin (/ pi 4)))))",
+      "arity": 3,
+      "count": 116
+     },
+     {
+      "body": "(T (repeat (T l (M 1 0 -0.5 (/ 0.5 (tan (/ pi #2))))) #1 (M 1 (/ (* 2 pi) #0) 0 0)) (M 4 0 0 0))",
+      "arity": 3,
+      "count": 102
+     },
+     {
+      "body": "(* #1 (#0 (/ pi 4)))",
+      "arity": 2,
+      "count": 232
+     },
+     {
+      "body": "(* 2 pi)",
+      "arity": 0,
+      "count": 314
+     },
+     {
+      "body": "(repeat (T l (M 1 0 -0.5 (/ 0.5 (tan (/ pi #2))))) #1 (M 1 (/ (* 2 pi) #0) 0 0))",
+      "arity": 3,
+      "count": 198
+     }
+    ]
+   }
+  },
+  {
+   "domain": "nuts-bolts",
+   "seed": 102104,
+   "gain_main": 0.8970825736212131,
+   "learned_gain_abs_main": 680447,
+   "recovery_l1_main": -0.018027193888723148,
+   "null_gain_abs_l1_main": -12266.55,
+   "recovery_l2c_main": 0.3511673208934715,
+   "null_gain_abs_l2c_main": 238950.75000000003,
+   "recovery_l2f_main": 0.6559349956719627,
+   "null_gain_abs_l2f_main": 446329,
+   "gain_uniform": 0.9109368717330116,
+   "learned_gain_abs_uniform": 13593,
+   "recovery_l1_uniform": 0.04952549106157581,
+   "null_gain_abs_l1_uniform": 673.2,
+   "recovery_l2c_uniform": 0.35664312513793867,
+   "null_gain_abs_l2c_uniform": 4847.85,
+   "recovery_l2f_uniform": 0.6633561391892886,
+   "null_gain_abs_l2f_uniform": 9017,
+   "l2f_info": {
+    "n_candidates": 120,
+    "relax": {
+     "stage2": 4
+    },
+    "l2c_fallback_slots": 0,
+    "selected": [
+     {
+      "body": "(C (T (T c (M 2 0 0 0)) (M #1 0 0 0)) (T (T c (M 2 0 0 0)) (M #0 0 0 0)))",
+      "arity": 2,
+      "count": 15
+     },
+     {
+      "body": "(repeat (T (T #2 (M 0.5 0 0 0)) (M 1 0 (* 3 (cos (/ pi 4))) (* 3 (sin (/ pi 4))))) #1 (M 1 (/ (* 2 pi) #0) 0 0))",
+      "arity": 3,
+      "count": 60
+     },
+     {
+      "body": "(T l (M 1 0 -0.5 (/ 0.5 (tan (/ pi #0)))))",
+      "arity": 1,
+      "count": 198
+     },
+     {
+      "body": "(M 1 0 (* #1 (cos (/ pi 4))) (* #0 (sin (/ pi 4))))",
+      "arity": 2,
+      "count": 115
+     },
+     {
+      "body": "(T #1 (M #0 0 0 0))",
+      "arity": 2,
+      "count": 257
+     },
+     {
+      "body": "(T (T #2 (M 0.5 0 0 0)) (M 1 0 (* #1 (cos (/ pi 4))) (* #0 (sin (/ pi 4)))))",
+      "arity": 3,
+      "count": 115
+     },
+     {
+      "body": "(T (repeat (T l (M 1 0 -0.5 (/ 0.5 (tan (/ pi #2))))) #1 (M 1 (/ (* 2 pi) #0) 0 0)) (M 4 0 0 0))",
+      "arity": 3,
+      "count": 90
+     },
+     {
+      "body": "(* #1 (#0 (/ pi 4)))",
+      "arity": 2,
+      "count": 230
+     },
+     {
+      "body": "(* 2 pi)",
+      "arity": 0,
+      "count": 313
+     },
+     {
+      "body": "(repeat (T l (M 1 0 -0.5 (/ 0.5 (tan (/ pi #2))))) #1 (M 1 (/ (* 2 pi) #0) 0 0))",
+      "arity": 3,
+      "count": 198
+     }
+    ]
+   }
+  },
+  {
+   "domain": "nuts-bolts",
+   "seed": 102105,
+   "gain_main": 0.900313537440059,
+   "learned_gain_abs_main": 693173,
+   "recovery_l1_main": -0.01761609295226444,
+   "null_gain_abs_l1_main": -12211.0,
+   "recovery_l2c_main": 0.3808263593648339,
+   "null_gain_abs_l2c_main": 263978.55,
+   "recovery_l2f_main": 0.6491380939534575,
+   "null_gain_abs_l2f_main": 449965,
+   "gain_uniform": 0.9139160285186163,
+   "learned_gain_abs_uniform": 13844,
+   "recovery_l1_uniform": 0.07674082635076568,
+   "null_gain_abs_l1_uniform": 1062.4,
+   "recovery_l2c_uniform": 0.3859686506789945,
+   "null_gain_abs_l2c_uniform": 5343.349999999999,
+   "recovery_l2f_uniform": 0.6586969084079746,
+   "null_gain_abs_l2f_uniform": 9119,
+   "l2f_info": {
+    "n_candidates": 116,
+    "relax": {
+     "stage2": 4
+    },
+    "l2c_fallback_slots": 0,
+    "selected": [
+     {
+      "body": "(C (T (T c (M 2 0 0 0)) (M #1 0 0 0)) (T (T c (M 2 0 0 0)) (M #0 0 0 0)))",
+      "arity": 2,
+      "count": 17
+     },
+     {
+      "body": "(repeat (T (T #2 (M 0.5 0 0 0)) (M 1 0 (* 1.5 (cos (/ pi 4))) (* 1.5 (sin (/ pi 4))))) #1 (M 1 (/ (* 2 pi) #0) 0 0))",
+      "arity": 3,
+      "count": 58
+     },
+     {
+      "body": "(T l (M 1 0 -0.5 (/ 0.5 (tan (/ pi #0)))))",
+      "arity": 1,
+      "count": 190
+     },
+     {
+      "body": "(M 1 0 (* #1 (cos (/ pi 4))) (* #0 (sin (/ pi 4))))",
+      "arity": 2,
+      "count": 116
+     },
+     {
+      "body": "(T #1 (M #0 0 0 0))",
+      "arity": 2,
+      "count": 265
+     },
+     {
+      "body": "(repeat (T l (M 1 0 -0.5 (/ 0.5 (tan (/ pi #2))))) #1 (M 1 (/ (* 2 pi) #0) 0 0))",
+      "arity": 3,
+      "count": 190
+     },
+     {
+      "body": "(T (T #2 (M 0.5 0 0 0)) (M 1 0 (* #1 (cos (/ pi 4))) (* #0 (sin (/ pi 4)))))",
+      "arity": 3,
+      "count": 116
+     },
+     {
+      "body": "(* #1 (#0 (/ pi 4)))",
+      "arity": 2,
+      "count": 232
+     },
+     {
+      "body": "(* 2 pi)",
+      "arity": 0,
+      "count": 306
+     },
+     {
+      "body": "(C (T (repeat (T l (M 1 0 -0.5 (/ 0.5 (tan (/ pi 6))))) 6 (M 1 (/ (* 2 pi) 6) 0 0)) (M #1 0 0 0)) (T (repeat (T l (M 1 0 -0.5 (/ 0.5 (tan (/ pi 6))))) 6 (M 1 (/ (* 2 pi) 6) 0 0)) (M #0 0 0 0)))",
+      "arity": 2,
+      "count": 43
+     }
+    ]
+   }
+  },
+  {
+   "domain": "nuts-bolts",
+   "seed": 102106,
+   "gain_main": 0.9008404696420386,
+   "learned_gain_abs_main": 691759,
+   "recovery_l1_main": -0.018199618653317123,
+   "null_gain_abs_l1_main": -12589.75,
+   "recovery_l2c_main": 0.37585221153609855,
+   "null_gain_abs_l2c_main": 259999.15,
+   "recovery_l2f_main": 0.601991444997463,
+   "null_gain_abs_l2f_main": 416433,
+   "gain_uniform": 0.9145485835319036,
+   "learned_gain_abs_uniform": 13817,
+   "recovery_l1_uniform": 0.022284142722732863,
+   "null_gain_abs_l1_uniform": 307.9,
+   "recovery_l2c_uniform": 0.3809546211189115,
+   "null_gain_abs_l2c_uniform": 5263.65,
+   "recovery_l2f_uniform": 0.6090323514511109,
+   "null_gain_abs_l2f_uniform": 8415,
+   "l2f_info": {
+    "n_candidates": 122,
+    "relax": {
+     "stage2": 3
+    },
+    "l2c_fallback_slots": 0,
+    "selected": [
+     {
+      "body": "(C (T (T c (M 2 0 0 0)) (M #1 0 0 0)) (T (T c (M 2 0 0 0)) (M #0 0 0 0)))",
+      "arity": 2,
+      "count": 18
+     },
+     {
+      "body": "(repeat (T (T #2 (M 0.5 0 0 0)) (M 1 0 (* 3 (cos (/ pi 4))) (* 3 (sin (/ pi 4))))) #1 (M 1 (/ (* 2 pi) #0) 0 0))",
+      "arity": 3,
+      "count": 65
+     },
+     {
+      "body": "(T l (M 1 0 -0.5 (/ 0.5 (tan (/ pi #0)))))",
+      "arity": 1,
+      "count": 187
+     },
+     {
+      "body": "(T #1 (M #0 0 0 0))",
+      "arity": 2,
+      "count": 272
+     },
+     {
+      "body": "(M #0 0 0 0)",
+      "arity": 1,
+      "count": 565
+     },
+     {
+      "body": "(T (T #2 (M 0.5 0 0 0)) (M 1 0 (* #1 (cos (/ pi 4))) (* #0 (sin (/ pi 4)))))",
+      "arity": 3,
+      "count": 116
+     },
+     {
+      "body": "(T (repeat (T l (M 1 0 -0.5 (/ 0.5 (tan (/ pi #2))))) #1 (M 1 (/ (* 2 pi) #0) 0 0)) (M 4 0 0 0))",
+      "arity": 3,
+      "count": 93
+     },
+     {
+      "body": "(* #1 (#0 (/ pi 4)))",
+      "arity": 2,
+      "count": 232
+     },
+     {
+      "body": "(repeat (T l (M 1 0 -0.5 (/ 0.5 (tan (/ pi #2))))) #1 (M 1 (/ (* 2 pi) #0) 0 0))",
+      "arity": 3,
+      "count": 187
+     },
+     {
+      "body": "(* 2 pi)",
+      "arity": 0,
+      "count": 303
+     }
+    ]
+   }
+  },
+  {
+   "domain": "nuts-bolts",
+   "seed": 102107,
+   "gain_main": 0.8985149834182032,
+   "learned_gain_abs_main": 691153,
+   "recovery_l1_main": -0.017894084233158216,
+   "null_gain_abs_l1_main": -12367.550000000001,
+   "recovery_l2c_main": 0.3599245029682285,
+   "null_gain_abs_l2c_main": 248762.90000000002,
+   "recovery_l2f_main": 0.5683242350101931,
+   "null_gain_abs_l2f_main": 392799,
+   "gain_uniform": 0.9122505616492665,
+   "learned_gain_abs_uniform": 13806,
+   "recovery_l1_uniform": -0.0048746921628277555,
+   "null_gain_abs_l1_uniform": -67.3,
+   "recovery_l2c_uniform": 0.3652035346950601,
+   "null_gain_abs_l2c_uniform": 5042.0,
+   "recovery_l2f_uniform": 0.5786614515428075,
+   "null_gain_abs_l2f_uniform": 7989,
+   "l2f_info": {
+    "n_candidates": 120,
+    "relax": {
+     "stage2": 4
+    },
+    "l2c_fallback_slots": 0,
+    "selected": [
+     {
+      "body": "(C (T (T c (M 2 0 0 0)) (M #1 0 0 0)) (T (T c (M 2 0 0 0)) (M #0 0 0 0)))",
+      "arity": 2,
+      "count": 15
+     },
+     {
+      "body": "(repeat (T (T #2 (M 0.5 0 0 0)) (M 1 0 (* 1.5 (cos (/ pi 4))) (* 1.5 (sin (/ pi 4))))) #1 (M 1 (/ (* 2 pi) #0) 0 0))",
+      "arity": 3,
+      "count": 56
+     },
+     {
+      "body": "(T l (M 1 0 -0.5 (/ 0.5 (tan (/ pi #0)))))",
+      "arity": 1,
+      "count": 198
+     },
+     {
+      "body": "(M 1 0 (* #1 (cos (/ pi 4))) (* #0 (sin (/ pi 4))))",
+      "arity": 2,
+      "count": 111
+     },
+     {
+      "body": "(M #0 0 0 0)",
+      "arity": 1,
+      "count": 547
+     },
+     {
+      "body": "(repeat (T l (M 1 0 -0.5 (/ 0.5 (tan (/ pi #2))))) #1 (M 1 (/ (* 2 pi) #0) 0 0))",
+      "arity": 3,
+      "count": 198
+     },
+     {
+      "body": "(T (T #2 (M 0.5 0 0 0)) (M 1 0 (* #1 (cos (/ pi 4))) (* #0 (sin (/ pi 4)))))",
+      "arity": 3,
+      "count": 111
+     },
+     {
+      "body": "(* #1 (#0 (/ pi 4)))",
+      "arity": 2,
+      "count": 222
+     },
+     {
+      "body": "(T #1 (M #0 0 0 0))",
+      "arity": 2,
+      "count": 255
+     },
+     {
+      "body": "(C (T (repeat (T l (M 1 0 -0.5 (/ 0.5 (tan (/ pi 6))))) 6 (M 1 (/ (* 2 pi) 6) 0 0)) (M #1 0 0 0)) (T (repeat (T l (M 1 0 -0.5 (/ 0.5 (tan (/ pi 6))))) 6 (M 1 (/ (* 2 pi) 6) 0 0)) (M #0 0 0 0)))",
+      "arity": 2,
+      "count": 51
+     }
+    ]
+   }
+  },
+  {
+   "domain": "nuts-bolts",
+   "seed": 102108,
+   "gain_main": 0.9008305721508081,
+   "learned_gain_abs_main": 710949,
+   "recovery_l1_main": -0.016095950623743756,
+   "null_gain_abs_l1_main": -11443.4,
+   "recovery_l2c_main": 0.35123088997945,
+   "null_gain_abs_l2c_main": 249707.25,
+   "recovery_l2f_main": 0.6519440916296387,
+   "null_gain_abs_l2f_main": 463499,
+   "gain_uniform": 0.9140373470701867,
+   "learned_gain_abs_uniform": 14195,
+   "recovery_l1_uniform": 0.07690031701303277,
+   "null_gain_abs_l1_uniform": 1091.6000000000001,
+   "recovery_l2c_uniform": 0.35648820007044735,
+   "null_gain_abs_l2c_uniform": 5060.35,
+   "recovery_l2f_uniform": 0.657344135258894,
+   "null_gain_abs_l2f_uniform": 9331,
+   "l2f_info": {
+    "n_candidates": 122,
+    "relax": {
+     "stage2": 3
+    },
+    "l2c_fallback_slots": 0,
+    "selected": [
+     {
+      "body": "(C (T (T c (M 2 0 0 0)) (M #1 0 0 0)) (T (T c (M 2 0 0 0)) (M #0 0 0 0)))",
+      "arity": 2,
+      "count": 22
+     },
+     {
+      "body": "(repeat (T (T #2 (M 0.5 0 0 0)) (M 1 0 (* 3 (cos (/ pi 4))) (* 3 (sin (/ pi 4))))) #1 (M 1 (/ (* 2 pi) #0) 0 0))",
+      "arity": 3,
+      "count": 56
+     },
+     {
+      "body": "(T l (M 1 0 -0.5 (/ 0.5 (tan (/ pi #0)))))",
+      "arity": 1,
+      "count": 187
+     },
+     {
+      "body": "(M 1 0 (* #1 (cos (/ pi 4))) (* #0 (sin (/ pi 4))))",
+      "arity": 2,
+      "count": 111
+     },
+     {
+      "body": "(T #1 (M #0 0 0 0))",
+      "arity": 2,
+      "count": 264
+     },
+     {
+      "body": "(repeat (T l (M 1 0 -0.5 (/ 0.5 (tan (/ pi #2))))) #1 (M 1 (/ (* 2 pi) #0) 0 0))",
+      "arity": 3,
+      "count": 187
+     },
+     {
+      "body": "(T (T #2 (M 0.5 0 0 0)) (M 1 0 (* #1 (cos (/ pi 4))) (* #0 (sin (/ pi 4)))))",
+      "arity": 3,
+      "count": 111
+     },
+     {
+      "body": "(* #1 (#0 (/ pi 4)))",
+      "arity": 2,
+      "count": 222
+     },
+     {
+      "body": "(/ pi 4)",
+      "arity": 0,
+      "count": 222
+     },
+     {
+      "body": "(* 2 pi)",
+      "arity": 0,
+      "count": 298
+     }
+    ]
+   }
+  },
+  {
+   "domain": "nuts-bolts",
+   "seed": 102109,
+   "gain_main": 0.899721942773187,
+   "learned_gain_abs_main": 689537,
+   "recovery_l1_main": -0.017511243051496875,
+   "null_gain_abs_l1_main": -12074.650000000001,
+   "recovery_l2c_main": 0.3662974575693545,
+   "null_gain_abs_l2c_main": 252575.65,
+   "recovery_l2f_main": 0.6469950125954083,
+   "null_gain_abs_l2f_main": 446127,
+   "gain_uniform": 0.9133174161029314,
+   "learned_gain_abs_uniform": 13771,
+   "recovery_l1_uniform": 0.13098903492847289,
+   "null_gain_abs_l1_uniform": 1803.8500000000001,
+   "recovery_l2c_uniform": 0.3714762907559364,
+   "null_gain_abs_l2c_uniform": 5115.6,
+   "recovery_l2f_uniform": 0.6526032967830949,
+   "null_gain_abs_l2f_uniform": 8987,
+   "l2f_info": {
+    "n_candidates": 122,
+    "relax": {
+     "stage2": 3
+    },
+    "l2c_fallback_slots": 0,
+    "selected": [
+     {
+      "body": "(C (T (T c (M 2 0 0 0)) (M #1 0 0 0)) (T (T c (M 2 0 0 0)) (M #0 0 0 0)))",
+      "arity": 2,
+      "count": 20
+     },
+     {
+      "body": "(repeat (T (T #2 (M 0.5 0 0 0)) (M 1 0 (* 1.5 (cos (/ pi 4))) (* 1.5 (sin (/ pi 4))))) #1 (M 1 (/ (* 2 pi) #0) 0 0))",
+      "arity": 3,
+      "count": 62
+     },
+     {
+      "body": "(T l (M 1 0 -0.5 (/ 0.5 (tan (/ pi #0)))))",
+      "arity": 1,
+      "count": 191
+     },
+     {
+      "body": "(M 1 0 (* #1 (cos (/ pi 4))) (* #0 (sin (/ pi 4))))",
+      "arity": 2,
+      "count": 115
+     },
+     {
+      "body": "(T #1 (M #0 0 0 0))",
+      "arity": 2,
+      "count": 266
+     },
+     {
+      "body": "(repeat (T l (M 1 0 -0.5 (/ 0.5 (tan (/ pi #2))))) #1 (M 1 (/ (* 2 pi) #0) 0 0))",
+      "arity": 3,
+      "count": 191
+     },
+     {
+      "body": "(T (T #2 (M 0.5 0 0 0)) (M 1 0 (* #1 (cos (/ pi 4))) (* #0 (sin (/ pi 4)))))",
+      "arity": 3,
+      "count": 115
+     },
+     {
+      "body": "(/ pi 4)",
+      "arity": 0,
+      "count": 230
+     },
+     {
+      "body": "(* #1 (#0 (/ pi 4)))",
+      "arity": 2,
+      "count": 230
+     },
+     {
+      "body": "(* 2 pi)",
+      "arity": 0,
+      "count": 306
+     }
+    ]
+   }
+  },
+  {
+   "domain": "nuts-bolts",
+   "seed": 102110,
+   "gain_main": 0.9016168710689386,
+   "learned_gain_abs_main": 697819,
+   "recovery_l1_main": -0.018352753364411115,
+   "null_gain_abs_l1_main": -12806.9,
+   "recovery_l2c_main": 0.33699025105364,
+   "null_gain_abs_l2c_main": 235158.2,
+   "recovery_l2f_main": 0.6005267841660946,
+   "null_gain_abs_l2f_main": 419059,
+   "gain_uniform": 0.9152219595482007,
+   "learned_gain_abs_uniform": 13937,
+   "recovery_l1_uniform": 0.10371313769103825,
+   "null_gain_abs_l1_uniform": 1445.45,
+   "recovery_l2c_uniform": 0.3423584702590227,
+   "null_gain_abs_l2c_uniform": 4771.45,
+   "recovery_l2f_uniform": 0.6075195522709335,
+   "null_gain_abs_l2f_uniform": 8467,
+   "l2f_info": {
+    "n_candidates": 124,
+    "relax": {
+     "stage2": 3
+    },
+    "l2c_fallback_slots": 0,
+    "selected": [
+     {
+      "body": "(C (T (T c (M 2 0 0 0)) (M #1 0 0 0)) (T (T c (M 2 0 0 0)) (M #0 0 0 0)))",
+      "arity": 2,
+      "count": 20
+     },
+     {
+      "body": "(repeat (T (T #2 (M 0.5 0 0 0)) (M 1 0 (* 1.5 (cos (/ pi 4))) (* 1.5 (sin (/ pi 4))))) #1 (M 1 (/ (* 2 pi) #0) 0 0))",
+      "arity": 3,
+      "count": 64
+     },
+     {
+      "body": "(T l (M 1 0 -0.5 (/ 0.5 (tan (/ pi #0)))))",
+      "arity": 1,
+      "count": 189
+     },
+     {
+      "body": "(T #1 (M #0 0 0 0))",
+      "arity": 2,
+      "count": 269
+     },
+     {
+      "body": "(M #0 0 0 0)",
+      "arity": 1,
+      "count": 557
+     },
+     {
+      "body": "(T (T #2 (M 0.5 0 0 0)) (M 1 0 (* #1 (cos (/ pi 4))) (* #0 (sin (/ pi 4)))))",
+      "arity": 3,
+      "count": 114
+     },
+     {
+      "body": "(T (repeat (T l (M 1 0 -0.5 (/ 0.5 (tan (/ pi #2))))) #1 (M 1 (/ (* 2 pi) #0) 0 0)) (M 4 0 0 0))",
+      "arity": 3,
+      "count": 97
+     },
+     {
+      "body": "(* #1 (#0 (/ pi 4)))",
+      "arity": 2,
+      "count": 228
+     },
+     {
+      "body": "(* 2 pi)",
+      "arity": 0,
+      "count": 303
+     },
+     {
+      "body": "(repeat (T l (M 1 0 -0.5 (/ 0.5 (tan (/ pi #2))))) #1 (M 1 (/ (* 2 pi) #0) 0 0))",
+      "arity": 3,
+      "count": 189
+     }
+    ]
+   }
+  },
+  {
+   "domain": "nuts-bolts",
+   "seed": 102111,
+   "gain_main": 0.9043681005666684,
+   "learned_gain_abs_main": 719130,
+   "recovery_l1_main": -0.012506987610028785,
+   "null_gain_abs_l1_main": -8994.15,
+   "recovery_l2c_main": 0.39185536690167283,
+   "null_gain_abs_l2c_main": 281794.94999999995,
+   "recovery_l2f_main": 0.639190410635073,
+   "null_gain_abs_l2f_main": 459661,
+   "gain_uniform": 0.9175613496932515,
+   "learned_gain_abs_uniform": 14358,
+   "recovery_l1_uniform": 0.10604192784510377,
+   "null_gain_abs_l1_uniform": 1522.55,
+   "recovery_l2c_uniform": 0.3966534336258532,
+   "null_gain_abs_l2c_uniform": 5695.150000000001,
+   "recovery_l2f_uniform": 0.6484886474439336,
+   "null_gain_abs_l2f_uniform": 9311,
+   "l2f_info": {
+    "n_candidates": 119,
+    "relax": {
+     "stage2": 4
+    },
+    "l2c_fallback_slots": 0,
+    "selected": [
+     {
+      "body": "(C (T (T c (M 2 0 0 0)) (M #1 0 0 0)) (T (T c (M 2 0 0 0)) (M #0 0 0 0)))",
+      "arity": 2,
+      "count": 21
+     },
+     {
+      "body": "(repeat (T (T #2 (M 0.5 0 0 0)) (M 1 0 (* 3 (cos (/ pi 4))) (* 3 (sin (/ pi 4))))) #1 (M 1 (/ (* 2 pi) #0) 0 0))",
+      "arity": 3,
+      "count": 58
+     },
+     {
+      "body": "(T l (M 1 0 -0.5 (/ 0.5 (tan (/ pi #0)))))",
+      "arity": 1,
+      "count": 181
+     },
+     {
+      "body": "(M 1 0 (* #1 (cos (/ pi 4))) (* #0 (sin (/ pi 4))))",
+      "arity": 2,
+      "count": 114
+     },
+     {
+      "body": "(T #1 (M #0 0 0 0))",
+      "arity": 2,
+      "count": 269
+     },
+     {
+      "body": "(repeat (T l (M 1 0 -0.5 (/ 0.5 (tan (/ pi #2))))) #1 (M 1 (/ (* 2 pi) #0) 0 0))",
+      "arity": 3,
+      "count": 181
+     },
+     {
+      "body": "(T (T #2 (M 0.5 0 0 0)) (M 1 0 (* #1 (cos (/ pi 4))) (* #0 (sin (/ pi 4)))))",
+      "arity": 3,
+      "count": 114
+     },
+     {
+      "body": "(* #1 (#0 (/ pi 4)))",
+      "arity": 2,
+      "count": 228
+     },
+     {
+      "body": "(* 2 pi)",
+      "arity": 0,
+      "count": 295
+     },
+     {
+      "body": "(C (T (repeat (T l (M 1 0 -0.5 (/ 0.5 (tan (/ pi 6))))) 6 (M 1 (/ (* 2 pi) 6) 0 0)) (M #1 0 0 0)) (T (repeat (T l (M 1 0 -0.5 (/ 0.5 (tan (/ pi 6))))) 6 (M 1 (/ (* 2 pi) 6) 0 0)) (M #0 0 0 0)))",
+      "arity": 2,
+      "count": 42
+     }
+    ]
+   }
+  },
+  {
+   "domain": "furniture",
+   "seed": 102100,
+   "gain_main": 0.7896682633217318,
+   "learned_gain_abs_main": 1374923,
+   "recovery_l1_main": -0.012561503444192875,
+   "null_gain_abs_l1_main": -17271.100000000002,
+   "recovery_l2c_main": 0.2087620906770779,
+   "null_gain_abs_l2c_main": 287031.8,
+   "recovery_l2f_main": 0.39367222746291974,
+   "null_gain_abs_l2f_main": 541269,
+   "gain_uniform": 0.7969458987783595,
+   "learned_gain_abs_uniform": 27399,
+   "recovery_l1_uniform": -0.003184422789152889,
+   "null_gain_abs_l1_uniform": -87.25,
+   "recovery_l2c_uniform": 0.21358078761998614,
+   "null_gain_abs_l2c_uniform": 5851.900000000001,
+   "recovery_l2f_uniform": 0.39756925435234863,
+   "null_gain_abs_l2f_uniform": 10893,
+   "l2f_info": {
+    "n_candidates": 336,
+    "relax": {
+     "stage1": 1,
+     "stage2": 2
+    },
+    "l2c_fallback_slots": 0,
+    "selected": [
+     {
+      "body": "(T (T #2 (M #1 0 0 0)) (M 1 0 0 #0))",
+      "arity": 3,
+      "count": 284
+     },
+     {
+      "body": "(repeat (repeat (T (T (T (T l (M 1 0 -0.5 0)) (M 1 1.5708 0 0)) (M #2 0 0 0)) (M 1 0 0 #1)) 2 (M 1 0 #0 0)) 1 (M 1 0 0 0))",
+      "arity": 3,
+      "count": 40
+     },
+     {
+      "body": "(M #2 0 #1 #0)",
+      "arity": 3,
+      "count": 3608
+     },
+     {
+      "body": "(T (T (r_s #2 #1) (M 1 0 0 #0)) (M 1 0 0 0))",
+      "arity": 3,
+      "count": 293
+     },
+     {
+      "body": "(repeat (T (T #1 (M 0.84375 0 0 0)) (M 1 0 0 0)) 2 (M 1 0 #0 0))",
+      "arity": 2,
+      "count": 85
+     },
+     {
+      "body": "(r_s #1 #0)",
+      "arity": 2,
+      "count": 474
+     },
+     {
+      "body": "(T (repeat (repeat (T (T (T (T l (M 1 0 -0.5 0)) (M 1 1.5708 0 0)) (M 3 0 0 0)) (M 1 0 0 -1.5)) #2 (M 1 0 #1 0)) 1 (M 1 0 0 0)) (M 1 0 #0 0))",
+      "arity": 3,
+      "count": 42
+     },
+     {
+      "body": "(T (r_s #2 #1) (M 1 0 0 #0))",
+      "arity": 3,
+      "count": 474
+     },
+     {
+      "body": "(T #2 (M #1 0 #0 0))",
+      "arity": 3,
+      "count": 423
+     },
+     {
+      "body": "(T (T (T empt (M #2 0 0 0)) (M 1 0 0 #1)) (M 1 0 #0 0))",
+      "arity": 3,
+      "count": 101
+     }
+    ]
+   }
+  },
+  {
+   "domain": "furniture",
+   "seed": 102101,
+   "gain_main": 0.7653707395975438,
+   "learned_gain_abs_main": 1269075,
+   "recovery_l1_main": -0.015968914366763193,
+   "null_gain_abs_l1_main": -20265.75,
+   "recovery_l2c_main": 0.16592380276973387,
+   "null_gain_abs_l2c_main": 210569.75,
+   "recovery_l2f_main": 0.3930807871875185,
+   "null_gain_abs_l2f_main": 498849,
+   "gain_uniform": 0.7738880742913001,
+   "learned_gain_abs_uniform": 25334,
+   "recovery_l1_uniform": -0.003572274413831215,
+   "null_gain_abs_l1_uniform": -90.5,
+   "recovery_l2c_uniform": 0.17258032683350438,
+   "null_gain_abs_l2c_uniform": 4372.15,
+   "recovery_l2f_uniform": 0.3976079576853241,
+   "null_gain_abs_l2f_uniform": 10073,
+   "l2f_info": {
+    "n_candidates": 309,
+    "relax": {
+     "stage1": 1,
+     "stage2": 1
+    },
+    "l2c_fallback_slots": 0,
+    "selected": [
+     {
+      "body": "(T (T #2 (M #1 0 0 0)) (M 1 0 0 #0))",
+      "arity": 3,
+      "count": 312
+     },
+     {
+      "body": "(repeat (repeat (T (T (T (T l (M 1 0 -0.5 0)) (M 1 1.5708 0 0)) (M #2 0 0 0)) (M 1 0 0 #1)) 2 (M 1 0 #0 0)) 1 (M 1 0 0 0))",
+      "arity": 3,
+      "count": 39
+     },
+     {
+      "body": "(M #2 0 #1 #0)",
+      "arity": 3,
+      "count": 3728
+     },
+     {
+      "body": "(T (T (r_s #2 #1) (M 1 0 0 #0)) (M 1 0 0 0))",
+      "arity": 3,
+      "count": 298
+     },
+     {
+      "body": "(repeat (T (T #1 (M 0.84375 0 0 0)) (M 1 0 0 0)) 2 (M 1 0 #0 0))",
+      "arity": 2,
+      "count": 96
+     },
+     {
+      "body": "(r_s #1 #0)",
+      "arity": 2,
+      "count": 482
+     },
+     {
+      "body": "(T (repeat (repeat (T (T (T (T l (M 1 0 -0.5 0)) (M 1 1.5708 0 0)) (M 3 0 0 0)) (M 1 0 0 -1.5)) #2 (M 1 0 #1 0)) 1 (M 1 0 0 0)) (M 1 0 #0 0))",
+      "arity": 3,
+      "count": 48
+     },
+     {
+      "body": "(T (r_s #2 #1) (M 1 0 0 #0))",
+      "arity": 3,
+      "count": 482
+     },
+     {
+      "body": "(repeat (repeat (T (T (T (T l (M 1 0 -0.5 0)) (M 1 1.5708 0 0)) (M 3 0 0 0)) (M 1 0 0 -1.5)) #1 (M 1 0 #0 0)) 1 (M 1 0 0 0))",
+      "arity": 2,
+      "count": 48
+     },
+     {
+      "body": "(T #2 (M #1 0 #0 0))",
+      "arity": 3,
+      "count": 443
+     }
+    ]
+   }
+  },
+  {
+   "domain": "furniture",
+   "seed": 102102,
+   "gain_main": 0.7863550298984597,
+   "learned_gain_abs_main": 1339371,
+   "recovery_l1_main": -0.012597069818593952,
+   "null_gain_abs_l1_main": -16872.15,
+   "recovery_l2c_main": 0.20161971552318214,
+   "null_gain_abs_l2c_main": 270043.6,
+   "recovery_l2f_main": 0.3912269266693097,
+   "null_gain_abs_l2f_main": 523998,
+   "gain_uniform": 0.7937853107344632,
+   "learned_gain_abs_uniform": 26695,
+   "recovery_l1_uniform": -0.0030024349129050385,
+   "null_gain_abs_l1_uniform": -80.15,
+   "recovery_l2c_uniform": 0.2065892489230193,
+   "null_gain_abs_l2c_uniform": 5514.900000000001,
+   "recovery_l2f_uniform": 0.3953923955796966,
+   "null_gain_abs_l2f_uniform": 10555,
+   "l2f_info": {
+    "n_candidates": 294,
+    "relax": {
+     "stage1": 1,
+     "stage2": 2
+    },
+    "l2c_fallback_slots": 0,
+    "selected": [
+     {
+      "body": "(T (T #2 (M #1 0 0 0)) (M 1 0 0 #0))",
+      "arity": 3,
+      "count": 288
+     },
+     {
+      "body": "(repeat (repeat (T (T (T (T l (M 1 0 -0.5 0)) (M 1 1.5708 0 0)) (M #2 0 0 0)) (M 1 0 0 #1)) 2 (M 1 0 #0 0)) 1 (M 1 0 0 0))",
+      "arity": 3,
+      "count": 43
+     },
+     {
+      "body": "(M #2 0 #1 #0)",
+      "arity": 3,
+      "count": 3656
+     },
+     {
+      "body": "(T (T (r_s #2 #1) (M 1 0 0 #0)) (M 1 0 0 0))",
+      "arity": 3,
+      "count": 304
+     },
+     {
+      "body": "(repeat (T (T #1 (M 0.84375 0 0 0)) (M 1 0 0 0)) 2 (M 1 0 #0 0))",
+      "arity": 2,
+      "count": 87
+     },
+     {
+      "body": "(r_s #1 #0)",
+      "arity": 2,
+      "count": 493
+     },
+     {
+      "body": "(C (T (T (r_s #2 3) (M 1 0 0 0)) (M 1 0 0 0)) (T (repeat (repeat (T (T c (M 0.84375 0 0 0)) (M 1 0 0 0)) 2 (M 1 0 #1 0)) 1 (M 1 0 0 0)) (M 1 0 #0 0)))",
+      "arity": 3,
+      "count": 47
+     },
+     {
+      "body": "(T (r_s #2 #1) (M 1 0 0 #0))",
+      "arity": 3,
+      "count": 493
+     },
+     {
+      "body": "(T #2 (M #1 0 #0 0))",
+      "arity": 3,
+      "count": 416
+     },
+     {
+      "body": "(T (T (T #2 (M #1 0 0 0)) (M 1 0 0 0.75)) (M 1 0 #0 0))",
+      "arity": 3,
+      "count": 111
+     }
+    ]
+   }
+  },
+  {
+   "domain": "furniture",
+   "seed": 102103,
+   "gain_main": 0.7830484548875769,
+   "learned_gain_abs_main": 1353511,
+   "recovery_l1_main": -0.011577482562018336,
+   "null_gain_abs_l1_main": -15670.25,
+   "recovery_l2c_main": 0.20047229021411722,
+   "null_gain_abs_l2c_main": 271341.45,
+   "recovery_l2f_main": 0.39340795900439673,
+   "null_gain_abs_l2f_main": 532482,
+   "gain_uniform": 0.7903603867565192,
+   "learned_gain_abs_uniform": 26975,
+   "recovery_l1_uniform": -0.0029879518072289156,
+   "null_gain_abs_l1_uniform": -80.6,
+   "recovery_l2c_uniform": 0.20546061167747914,
+   "null_gain_abs_l2c_uniform": 5542.3,
+   "recovery_l2f_uniform": 0.39736793327154774,
+   "null_gain_abs_l2f_uniform": 10719,
+   "l2f_info": {
+    "n_candidates": 306,
+    "relax": {
+     "stage1": 1,
+     "stage2": 2
+    },
+    "l2c_fallback_slots": 0,
+    "selected": [
+     {
+      "body": "(T (T #2 (M #1 0 0 0)) (M 1 0 0 #0))",
+      "arity": 3,
+      "count": 292
+     },
+     {
+      "body": "(repeat (repeat (T (T (T (T l (M 1 0 -0.5 0)) (M 1 1.5708 0 0)) (M #2 0 0 0)) (M 1 0 0 #1)) 2 (M 1 0 #0 0)) 1 (M 1 0 0 0))",
+      "arity": 3,
+      "count": 42
+     },
+     {
+      "body": "(M #2 0 #1 #0)",
+      "arity": 3,
+      "count": 3625
+     },
+     {
+      "body": "(T (T (r_s #2 #1) (M 1 0 0 #0)) (M 1 0 0 0))",
+      "arity": 3,
+      "count": 296
+     },
+     {
+      "body": "(repeat (T (T #1 (M 0.84375 0 0 0)) (M 1 0 0 0)) 2 (M 1 0 #0 0))",
+      "arity": 2,
+      "count": 88
+     },
+     {
+      "body": "(r_s #1 #0)",
+      "arity": 2,
+      "count": 478
+     },
+     {
+      "body": "(T (repeat (repeat (T (T (T (T l (M 1 0 -0.5 0)) (M 1 1.5708 0 0)) (M 3 0 0 0)) (M 1 0 0 -1.5)) #2 (M 1 0 #1 0)) 1 (M 1 0 0 0)) (M 1 0 #0 0))",
+      "arity": 3,
+      "count": 42
+     },
+     {
+      "body": "(T (r_s #2 #1) (M 1 0 0 #0))",
+      "arity": 3,
+      "count": 478
+     },
+     {
+      "body": "(T #2 (M #1 0 #0 0))",
+      "arity": 3,
+      "count": 420
+     },
+     {
+      "body": "(T (T (T #2 (M #1 0 0 0)) (M 1 0 0 0.75)) (M 1 0 #0 0))",
+      "arity": 3,
+      "count": 111
+     }
+    ]
+   }
+  },
+  {
+   "domain": "furniture",
+   "seed": 102104,
+   "gain_main": 0.7798532293564274,
+   "learned_gain_abs_main": 1357046,
+   "recovery_l1_main": -0.016545054478624897,
+   "null_gain_abs_l1_main": -22452.4,
+   "recovery_l2c_main": 0.16882124850594601,
+   "null_gain_abs_l2c_main": 229098.2,
+   "recovery_l2f_main": 0.39134119256090066,
+   "null_gain_abs_l2f_main": 531068,
+   "gain_uniform": 0.7887077997671711,
+   "learned_gain_abs_uniform": 27100,
+   "recovery_l1_uniform": -0.0037011070110701105,
+   "null_gain_abs_l1_uniform": -100.3,
+   "recovery_l2c_uniform": 0.175739852398524,
+   "null_gain_abs_l2c_uniform": 4762.55,
+   "recovery_l2f_uniform": 0.3966420664206642,
+   "null_gain_abs_l2f_uniform": 10749,
+   "l2f_info": {
+    "n_candidates": 289,
+    "relax": {
+     "stage1": 2
+    },
+    "l2c_fallback_slots": 0,
+    "selected": [
+     {
+      "body": "(T (T #2 (M #1 0 0 0)) (M 1 0 0 #0))",
+      "arity": 3,
+      "count": 293
+     },
+     {
+      "body": "(T (repeat (repeat (T (C (T (T (r_s #2 #1) (M 1 0 0 0)) (M 1 0 0 0)) empt) (M 1 0 0 #0)) 1 (M 1 0 0 0)) 1 (M 1 0 0 0)) (M 1 0 0 0))",
+      "arity": 3,
+      "count": 35
+     },
+     {
+      "body": "(M #2 0 #1 #0)",
+      "arity": 3,
+      "count": 3609
+     },
+     {
+      "body": "(T #2 (M #1 0 #0 0))",
+      "arity": 3,
+      "count": 411
+     },
+     {
+      "body": "(repeat (T (T #1 (M 0.84375 0 0 0)) (M 1 0 0 0)) 2 (M 1 0 #0 0))",
+      "arity": 2,
+      "count": 88
+     },
+     {
+      "body": "(T (T (r_s #1 #0) (M 1 0 0 0)) (M 1 0 0 0))",
+      "arity": 2,
+      "count": 152
+     },
+     {
+      "body": "(C (T (T (r_s #2 3) (M 1 0 0 0)) (M 1 0 0 0)) (T (repeat (repeat (T (T r (M 0.84375 0 0 0)) (M 1 0 0 0)) 2 (M 1 0 #1 0)) 1 (M 1 0 0 0)) (M 1 0 #0 0)))",
+      "arity": 3,
+      "count": 41
+     },
+     {
+      "body": "(T (r_s #2 #1) (M 1 0 0 #0))",
+      "arity": 3,
+      "count": 482
+     },
+     {
+      "body": "(repeat (repeat (T (T (T (T l (M 1 0 -0.5 0)) (M 1 1.5708 0 0)) (M 3 0 0 0)) (M 1 0 0 -1.5)) #1 (M 1 0 #0 0)) 1 (M 1 0 0 0))",
+      "arity": 2,
+      "count": 39
+     },
+     {
+      "body": "(T (repeat (repeat (T (T #2 (M 0.84375 0 0 0)) (M 1 0 0 0)) 2 (M 1 0 #1 0)) 1 (M 1 0 0 0)) (M 1 0 #0 0))",
+      "arity": 3,
+      "count": 88
+     }
+    ]
+   }
+  },
+  {
+   "domain": "furniture",
+   "seed": 102105,
+   "gain_main": 0.7807223016095353,
+   "learned_gain_abs_main": 1326544,
+   "recovery_l1_main": -0.012281085286277726,
+   "null_gain_abs_l1_main": -16291.4,
+   "recovery_l2c_main": 0.22598040472083852,
+   "null_gain_abs_l2c_main": 299772.95,
+   "recovery_l2f_main": 0.39089845493251635,
+   "null_gain_abs_l2f_main": 518544,
+   "gain_uniform": 0.7881542863956122,
+   "learned_gain_abs_uniform": 26441,
+   "recovery_l1_uniform": -0.00319768541280587,
+   "null_gain_abs_l1_uniform": -84.55,
+   "recovery_l2c_uniform": 0.23089898264059605,
+   "null_gain_abs_l2c_uniform": 6105.2,
+   "recovery_l2f_uniform": 0.3951060852463976,
+   "null_gain_abs_l2f_uniform": 10447,
+   "l2f_info": {
+    "n_candidates": 326,
+    "relax": {
+     "stage1": 1,
+     "stage2": 2
+    },
+    "l2c_fallback_slots": 0,
+    "selected": [
+     {
+      "body": "(T (T #2 (M #1 0 0 0)) (M 1 0 0 #0))",
+      "arity": 3,
+      "count": 297
+     },
+     {
+      "body": "(repeat (repeat (T (T (T (T l (M 1 0 -0.5 0)) (M 1 1.5708 0 0)) (M #2 0 0 0)) (M 1 0 0 #1)) 2 (M 1 0 #0 0)) 1 (M 1 0 0 0))",
+      "arity": 3,
+      "count": 40
+     },
+     {
+      "body": "(M #2 0 #1 #0)",
+      "arity": 3,
+      "count": 3668
+     },
+     {
+      "body": "(T (T (r_s #2 #1) (M 1 0 0 #0)) (M 1 0 0 0))",
+      "arity": 3,
+      "count": 303
+     },
+     {
+      "body": "(repeat (T (T #1 (M 0.84375 0 0 0)) (M 1 0 0 0)) 2 (M 1 0 #0 0))",
+      "arity": 2,
+      "count": 91
+     },
+     {
+      "body": "(C (T (T (r_s #2 3) (M 1 0 0 0)) (M 1 0 0 0)) (T (repeat (repeat (T (T c (M 0.84375 0 0 0)) (M 1 0 0 0)) 2 (M 1 0 #1 0)) 1 (M 1 0 0 0)) (M 1 0 #0 0)))",
+      "arity": 3,
+      "count": 44
+     },
+     {
+      "body": "(r_s #1 #0)",
+      "arity": 2,
+      "count": 485
+     },
+     {
+      "body": "(T (r_s #2 #1) (M 1 0 0 #0))",
+      "arity": 3,
+      "count": 485
+     },
+     {
+      "body": "(T #2 (M #1 0 #0 0))",
+      "arity": 3,
+      "count": 427
+     },
+     {
+      "body": "(T (T (T #2 (M #1 0 0 0)) (M 1 0 0 0.75)) (M 1 0 #0 0))",
+      "arity": 3,
+      "count": 111
+     }
+    ]
+   }
+  },
+  {
+   "domain": "furniture",
+   "seed": 102106,
+   "gain_main": 0.7757558338181382,
+   "learned_gain_abs_main": 1344118,
+   "recovery_l1_main": -0.016843201266555467,
+   "null_gain_abs_l1_main": -22639.25,
+   "recovery_l2c_main": 0.19451305614536818,
+   "null_gain_abs_l2c_main": 261448.5,
+   "recovery_l2f_main": 0.39029609007542493,
+   "null_gain_abs_l2f_main": 524604,
+   "gain_uniform": 0.7839354612416696,
+   "learned_gain_abs_uniform": 26820,
+   "recovery_l1_uniform": -0.0037714392244593588,
+   "null_gain_abs_l1_uniform": -101.15,
+   "recovery_l2c_uniform": 0.20055369127516778,
+   "null_gain_abs_l2c_uniform": 5378.85,
+   "recovery_l2f_uniform": 0.3945935868754661,
+   "null_gain_abs_l2f_uniform": 10583,
+   "l2f_info": {
+    "n_candidates": 313,
+    "relax": {
+     "stage1": 1,
+     "stage2": 1
+    },
+    "l2c_fallback_slots": 0,
+    "selected": [
+     {
+      "body": "(T (T #2 (M #1 0 0 0)) (M 1 0 0 #0))",
+      "arity": 3,
+      "count": 295
+     },
+     {
+      "body": "(repeat (repeat (T (T (T (T l (M 1 0 -0.5 0)) (M 1 1.5708 0 0)) (M #2 0 0 0)) (M 1 0 0 #1)) 2 (M 1 0 #0 0)) 1 (M 1 0 0 0))",
+      "arity": 3,
+      "count": 38
+     },
+     {
+      "body": "(M #2 0 #1 #0)",
+      "arity": 3,
+      "count": 3620
+     },
+     {
+      "body": "(T (T (r_s #2 #1) (M 1 0 0 #0)) (M 1 0 0 0))",
+      "arity": 3,
+      "count": 303
+     },
+     {
+      "body": "(repeat (T (T #1 (M 0.84375 0 0 0)) (M 1 0 0 0)) 2 (M 1 0 #0 0))",
+      "arity": 2,
+      "count": 89
+     },
+     {
+      "body": "(T (repeat (repeat (T (T (T (T l (M 1 0 -0.5 0)) (M 1 1.5708 0 0)) (M 3 0 0 0)) (M 1 0 0 -1.5)) #2 (M 1 0 #1 0)) 1 (M 1 0 0 0)) (M 1 0 #0 0))",
+      "arity": 3,
+      "count": 42
+     },
+     {
+      "body": "(r_s #1 #0)",
+      "arity": 2,
+      "count": 483
+     },
+     {
+      "body": "(T (r_s #2 #1) (M 1 0 0 #0))",
+      "arity": 3,
+      "count": 483
+     },
+     {
+      "body": "(repeat (repeat (T (T (T (T l (M 1 0 -0.5 0)) (M 1 1.5708 0 0)) (M 3 0 0 0)) (M 1 0 0 -1.5)) #1 (M 1 0 #0 0)) 1 (M 1 0 0 0))",
+      "arity": 2,
+      "count": 42
+     },
+     {
+      "body": "(T #2 (M #1 0 #0 0))",
+      "arity": 3,
+      "count": 415
+     }
+    ]
+   }
+  },
+  {
+   "domain": "furniture",
+   "seed": 102107,
+   "gain_main": 0.7888474471572527,
+   "learned_gain_abs_main": 1448148,
+   "recovery_l1_main": -0.0146847214511224,
+   "null_gain_abs_l1_main": -21265.65,
+   "recovery_l2c_main": 0.17059088573819803,
+   "null_gain_abs_l2c_main": 247040.85,
+   "recovery_l2f_main": 0.392597303590517,
+   "null_gain_abs_l2f_main": 568539,
+   "gain_uniform": 0.7967396701053677,
+   "learned_gain_abs_uniform": 28885,
+   "recovery_l1_uniform": -0.003498355547862212,
+   "null_gain_abs_l1_uniform": -101.05,
+   "recovery_l2c_uniform": 0.17654145750389474,
+   "null_gain_abs_l2c_uniform": 5099.4,
+   "recovery_l2f_uniform": 0.3967110957244244,
+   "null_gain_abs_l2f_uniform": 11459,
+   "l2f_info": {
+    "n_candidates": 332,
+    "relax": {
+     "stage1": 1,
+     "stage2": 1
+    },
+    "l2c_fallback_slots": 0,
+    "selected": [
+     {
+      "body": "(T (T #2 (M #1 0 0 0)) (M 1 0 0 #0))",
+      "arity": 3,
+      "count": 275
+     },
+     {
+      "body": "(repeat (repeat (T (T (T (T l (M 1 0 -0.5 0)) (M 1 1.5708 0 0)) (M #2 0 0 0)) (M 1 0 0 #1)) 2 (M 1 0 #0 0)) 1 (M 1 0 0 0))",
+      "arity": 3,
+      "count": 39
+     },
+     {
+      "body": "(M #2 0 #1 #0)",
+      "arity": 3,
+      "count": 3480
+     },
+     {
+      "body": "(T (T (r_s #2 #1) (M 1 0 0 #0)) (M 1 0 0 0))",
+      "arity": 3,
+      "count": 289
+     },
+     {
+      "body": "(repeat (T (T #1 (M 0.84375 0 0 0)) (M 1 0 0 0)) 2 (M 1 0 #0 0))",
+      "arity": 2,
+      "count": 82
+     },
+     {
+      "body": "(T (repeat (repeat (T (T (T (T l (M 1 0 -0.5 0)) (M 1 1.5708 0 0)) (M 3 0 0 0)) (M 1 0 0 -1.5)) #2 (M 1 0 #1 0)) 1 (M 1 0 0 0)) (M 1 0 #0 0))",
+      "arity": 3,
+      "count": 39
+     },
+     {
+      "body": "(r_s #1 #0)",
+      "arity": 2,
+      "count": 456
+     },
+     {
+      "body": "(T (repeat (repeat (T (T (T (T l (M 1 0 -0.5 0)) (M 1 1.5708 0 0)) (M 1 0 0 0)) (M 1 0 0 -0.5)) 2 (M 1 0 #1 0)) 1 (M 1 0 0 0)) (M 1 0 #0 0))",
+      "arity": 2,
+      "count": 20
+     },
+     {
+      "body": "(T (r_s #2 #1) (M 1 0 0 #0))",
+      "arity": 3,
+      "count": 456
+     },
+     {
+      "body": "(T #2 (M #1 0 #0 0))",
+      "arity": 3,
+      "count": 407
+     }
+    ]
+   }
+  },
+  {
+   "domain": "furniture",
+   "seed": 102108,
+   "gain_main": 0.7802832306718094,
+   "learned_gain_abs_main": 1355430,
+   "recovery_l1_main": -0.01646045904251787,
+   "null_gain_abs_l1_main": -22311.0,
+   "recovery_l2c_main": 0.15720442959060962,
+   "null_gain_abs_l2c_main": 213079.6,
+   "recovery_l2f_main": 0.39024294873213666,
+   "null_gain_abs_l2f_main": 528947,
+   "gain_uniform": 0.7892711370262391,
+   "learned_gain_abs_uniform": 27072,
+   "recovery_l1_uniform": -0.0037714243498817965,
+   "null_gain_abs_l1_uniform": -102.1,
+   "recovery_l2c_uniform": 0.16429890661938534,
+   "null_gain_abs_l2c_uniform": 4447.9,
+   "recovery_l2f_uniform": 0.3951315011820331,
+   "null_gain_abs_l2f_uniform": 10697,
+   "l2f_info": {
+    "n_candidates": 306,
+    "relax": {},
+    "l2c_fallback_slots": 0,
+    "selected": [
+     {
+      "body": "(T (T #2 (M #1 0 0 0)) (M 1 0 0 #0))",
+      "arity": 3,
+      "count": 287
+     },
+     {
+      "body": "(repeat (repeat (T (T (T (T l (M 1 0 -0.5 0)) (M 1 1.5708 0 0)) (M #2 0 0 0)) (M 1 0 0 #1)) 2 (M 1 0 #0 0)) 1 (M 1 0 0 0))",
+      "arity": 3,
+      "count": 37
+     },
+     {
+      "body": "(M #2 0 #1 #0)",
+      "arity": 3,
+      "count": 3612
+     },
+     {
+      "body": "(T (r_s #2 #1) (M 1 0 0 #0))",
+      "arity": 3,
+      "count": 473
+     },
+     {
+      "body": "(T (T (T empt (M #1 0 0 0)) (M 1 0 0 0.75)) (M 1 0 #0 0))",
+      "arity": 2,
+      "count": 59
+     },
+     {
+      "body": "(repeat (T (T #2 (M 0.84375 0 0 0)) (M 1 0 0 0)) #1 (M 1 0 #0 0))",
+      "arity": 3,
+      "count": 87
+     },
+     {
+      "body": "(T (C (T (T (r_s #2 #1) (M 1 0 0 0)) (M 1 0 0 0)) empt) (M 1 0 0 #0))",
+      "arity": 3,
+      "count": 37
+     },
+     {
+      "body": "(T (repeat (repeat (T (T (T (T l (M 1 0 -0.5 0)) (M 1 1.5708 0 0)) (M 1 0 0 0)) (M 1 0 0 -0.5)) #2 (M 1 0 #1 0)) 1 (M 1 0 0 0)) (M 1 0 #0 0))",
+      "arity": 3,
+      "count": 42
+     },
+     {
+      "body": "(repeat (repeat (T (r_s 1 #2) (M 1 0 0 #1)) 2 (M 1 0 #0 0)) 1 (M 1 0 0 0))",
+      "arity": 3,
+      "count": 34
+     },
+     {
+      "body": "(repeat (repeat (T (T #2 (M 0.84375 0 0 0)) (M 1 0 0 0)) #1 (M 1 0 #0 0)) 1 (M 1 0 0 0))",
+      "arity": 3,
+      "count": 87
+     }
+    ]
+   }
+  },
+  {
+   "domain": "furniture",
+   "seed": 102109,
+   "gain_main": 0.7861786783646882,
+   "learned_gain_abs_main": 1334624,
+   "recovery_l1_main": -0.012365655045915554,
+   "null_gain_abs_l1_main": -16503.5,
+   "recovery_l2c_main": 0.22176684219675355,
+   "null_gain_abs_l2c_main": 295975.35000000003,
+   "recovery_l2f_main": 0.3948887476922339,
+   "null_gain_abs_l2f_main": 527028,
+   "gain_uniform": 0.7936332716749209,
+   "learned_gain_abs_uniform": 26601,
+   "recovery_l1_uniform": -0.002734859591744671,
+   "null_gain_abs_l1_uniform": -72.75,
+   "recovery_l2c_uniform": 0.22661742039772942,
+   "null_gain_abs_l2c_uniform": 6028.25,
+   "recovery_l2f_uniform": 0.3988947783917898,
+   "null_gain_abs_l2f_uniform": 10611,
+   "l2f_info": {
+    "n_candidates": 333,
+    "relax": {
+     "stage1": 1,
+     "stage2": 2
+    },
+    "l2c_fallback_slots": 0,
+    "selected": [
+     {
+      "body": "(T (T #2 (M #1 0 0 0)) (M 1 0 0 #0))",
+      "arity": 3,
+      "count": 288
+     },
+     {
+      "body": "(repeat (repeat (T (T (T (T l (M 1 0 -0.5 0)) (M 1 1.5708 0 0)) (M #2 0 0 0)) (M 1 0 0 #1)) 2 (M 1 0 #0 0)) 1 (M 1 0 0 0))",
+      "arity": 3,
+      "count": 39
+     },
+     {
+      "body": "(M #2 0 #1 #0)",
+      "arity": 3,
+      "count": 3665
+     },
+     {
+      "body": "(T (T (r_s #2 #1) (M 1 0 0 #0)) (M 1 0 0 0))",
+      "arity": 3,
+      "count": 299
+     },
+     {
+      "body": "(repeat (T (T #1 (M 0.84375 0 0 0)) (M 1 0 0 0)) 2 (M 1 0 #0 0))",
+      "arity": 2,
+      "count": 83
+     },
+     {
+      "body": "(T (repeat (repeat (T (T (T (T l (M 1 0 -0.5 0)) (M 1 1.5708 0 0)) (M 3 0 0 0)) (M 1 0 0 -1.5)) #2 (M 1 0 #1 0)) 1 (M 1 0 0 0)) (M 1 0 #0 0))",
+      "arity": 3,
+      "count": 43
+     },
+     {
+      "body": "(r_s #1 #0)",
+      "arity": 2,
+      "count": 483
+     },
+     {
+      "body": "(T (r_s #2 #1) (M 1 0 0 #0))",
+      "arity": 3,
+      "count": 483
+     },
+     {
+      "body": "(T #2 (M #1 0 #0 0))",
+      "arity": 3,
+      "count": 428
+     },
+     {
+      "body": "(T (T (T #2 (M #1 0 0 0)) (M 1 0 0 0.75)) (M 1 0 #0 0))",
+      "arity": 3,
+      "count": 110
+     }
+    ]
+   }
+  },
+  {
+   "domain": "furniture",
+   "seed": 102110,
+   "gain_main": 0.7881479359167204,
+   "learned_gain_abs_main": 1353410,
+   "recovery_l1_main": -0.013570869137955239,
+   "null_gain_abs_l1_main": -18366.95,
+   "recovery_l2c_main": 0.19280820298357482,
+   "null_gain_abs_l2c_main": 260948.55,
+   "recovery_l2f_main": 0.39149703341928904,
+   "null_gain_abs_l2f_main": 529856,
+   "gain_uniform": 0.7955229162980003,
+   "learned_gain_abs_uniform": 26973,
+   "recovery_l1_uniform": -0.003103103103103103,
+   "null_gain_abs_l1_uniform": -83.7,
+   "recovery_l2c_uniform": 0.19778852927001075,
+   "null_gain_abs_l2c_uniform": 5334.95,
+   "recovery_l2f_uniform": 0.3956178400622845,
+   "null_gain_abs_l2f_uniform": 10671,
+   "l2f_info": {
+    "n_candidates": 329,
+    "relax": {
+     "stage1": 1,
+     "stage2": 2
+    },
+    "l2c_fallback_slots": 0,
+    "selected": [
+     {
+      "body": "(T (T #2 (M #1 0 0 0)) (M 1 0 0 #0))",
+      "arity": 3,
+      "count": 285
+     },
+     {
+      "body": "(repeat (repeat (T (T (T (T l (M 1 0 -0.5 0)) (M 1 1.5708 0 0)) (M #2 0 0 0)) (M 1 0 0 #1)) 2 (M 1 0 #0 0)) 1 (M 1 0 0 0))",
+      "arity": 3,
+      "count": 37
+     },
+     {
+      "body": "(M #2 0 #1 #0)",
+      "arity": 3,
+      "count": 3640
+     },
+     {
+      "body": "(T (T (r_s #2 #1) (M 1 0 0 #0)) (M 1 0 0 0))",
+      "arity": 3,
+      "count": 305
+     },
+     {
+      "body": "(repeat (T (T #1 (M 0.84375 0 0 0)) (M 1 0 0 0)) 2 (M 1 0 #0 0))",
+      "arity": 2,
+      "count": 89
+     },
+     {
+      "body": "(C (T (T (r_s #2 3) (M 1 0 0 0)) (M 1 0 0 0)) (T (repeat (repeat (T (T c (M 0.84375 0 0 0)) (M 1 0 0 0)) 2 (M 1 0 #1 0)) 1 (M 1 0 0 0)) (M 1 0 #0 0)))",
+      "arity": 3,
+      "count": 41
+     },
+     {
+      "body": "(r_s #1 #0)",
+      "arity": 2,
+      "count": 484
+     },
+     {
+      "body": "(T (r_s #2 #1) (M 1 0 0 #0))",
+      "arity": 3,
+      "count": 484
+     },
+     {
+      "body": "(T #2 (M #1 0 #0 0))",
+      "arity": 3,
+      "count": 416
+     },
+     {
+      "body": "(T (T (T #2 (M #1 0 0 0)) (M 1 0 0 0.75)) (M 1 0 #0 0))",
+      "arity": 3,
+      "count": 104
+     }
+    ]
+   }
+  },
+  {
+   "domain": "furniture",
+   "seed": 102111,
+   "gain_main": 0.7713621109437304,
+   "learned_gain_abs_main": 1299577,
+   "recovery_l1_main": -0.0171989808991695,
+   "null_gain_abs_l1_main": -22351.399999999998,
+   "recovery_l2c_main": 0.17064444815505353,
+   "null_gain_abs_l2c_main": 221765.6,
+   "recovery_l2f_main": 0.3912380720803769,
+   "null_gain_abs_l2f_main": 508444,
+   "gain_uniform": 0.7801226551226551,
+   "learned_gain_abs_uniform": 25950,
+   "recovery_l1_uniform": -0.0037360308285163775,
+   "null_gain_abs_l1_uniform": -96.94999999999999,
+   "recovery_l2c_uniform": 0.17738535645472062,
+   "null_gain_abs_l2c_uniform": 4603.15,
+   "recovery_l2f_uniform": 0.39610789980732175,
+   "null_gain_abs_l2f_uniform": 10279,
+   "l2f_info": {
+    "n_candidates": 308,
+    "relax": {
+     "stage1": 1
+    },
+    "l2c_fallback_slots": 0,
+    "selected": [
+     {
+      "body": "(T (T #2 (M #1 0 0 0)) (M 1 0 0 #0))",
+      "arity": 3,
+      "count": 307
+     },
+     {
+      "body": "(repeat (repeat (T (T (T (T l (M 1 0 -0.5 0)) (M 1 1.5708 0 0)) (M #2 0 0 0)) (M 1 0 0 #1)) 2 (M 1 0 #0 0)) 1 (M 1 0 0 0))",
+      "arity": 3,
+      "count": 37
+     },
+     {
+      "body": "(M #2 0 #1 #0)",
+      "arity": 3,
+      "count": 3687
+     },
+     {
+      "body": "(T #2 (M #1 0 #0 0))",
+      "arity": 3,
+      "count": 437
+     },
+     {
+      "body": "(T (T (T empt (M #1 0 0 0)) (M 1 0 0 0.75)) (M 1 0 #0 0))",
+      "arity": 2,
+      "count": 56
+     },
+     {
+      "body": "(repeat (T (T #2 (M 0.84375 0 0 0)) (M 1 0 0 0)) #1 (M 1 0 #0 0))",
+      "arity": 3,
+      "count": 90
+     },
+     {
+      "body": "(repeat (repeat (T (r_s 1 #2) (M 1 0 0 #1)) 2 (M 1 0 #0 0)) 1 (M 1 0 0 0))",
+      "arity": 3,
+      "count": 38
+     },
+     {
+      "body": "(C (T (T (r_s #2 3) (M 1 0 0 0)) (M 1 0 0 0)) (T (repeat (repeat (T (T c (M 0.84375 0 0 0)) (M 1 0 0 0)) 2 (M 1 0 #1 0)) 1 (M 1 0 0 0)) (M 1 0 #0 0)))",
+      "arity": 3,
+      "count": 48
+     },
+     {
+      "body": "(repeat (repeat (T (T #2 (M 0.84375 0 0 0)) (M 1 0 0 0)) #1 (M 1 0 #0 0)) 1 (M 1 0 0 0))",
+      "arity": 3,
+      "count": 90
+     },
+     {
+      "body": "(T (r_s #2 #1) (M 1 0 0 #0))",
+      "arity": 3,
+      "count": 486
+     }
+    ]
+   }
+  },
+  {
+   "domain": "wheels",
+   "seed": 102100,
+   "gain_main": 0.7300351314030933,
+   "learned_gain_abs_main": 1053137,
+   "recovery_l1_main": -0.025898957115740875,
+   "null_gain_abs_l1_main": -27275.149999999998,
+   "recovery_l2c_main": 0.3195374865758206,
+   "null_gain_abs_l2c_main": 336516.75,
+   "recovery_l2f_main": 0.4843244516145573,
+   "null_gain_abs_l2f_main": 510060,
+   "gain_uniform": 0.7412884642405508,
+   "learned_gain_abs_uniform": 21103,
+   "recovery_l1_uniform": -0.004994550537838222,
+   "null_gain_abs_l1_uniform": -105.4,
+   "recovery_l2c_uniform": 0.32739657868549493,
+   "null_gain_abs_l2c_uniform": 6909.049999999999,
+   "recovery_l2f_uniform": 0.4872766905179358,
+   "null_gain_abs_l2f_uniform": 10283,
+   "l2f_info": {
+    "n_candidates": 221,
+    "relax": {
+     "stage1": 1,
+     "stage2": 3
+    },
+    "l2c_fallback_slots": 0,
+    "selected": [
+     {
+      "body": "(C (T c (M #2 0 0 0)) (T #1 (M #0 0 0 0)))",
+      "arity": 3,
+      "count": 149
+     },
+     {
+      "body": "(C (C (T c (M #2 0 0 0)) (T c (M #1 0 0 0))) (T c (M #0 0 0 0)))",
+      "arity": 3,
+      "count": 42
+     },
+     {
+      "body": "(C (C (T c (M 2.25 0 0 0)) (T #2 (M 0.5 0 0 0))) (repeat (T (T c (M 0.25 0 0 0)) (M 1 0 0.53033 0.53033)) #1 (M 1 #0 0 0)))",
+      "arity": 3,
+      "count": 51
+     },
+     {
+      "body": "(T #1 (M #0 0 0 0))",
+      "arity": 2,
+      "count": 550
+     },
+     {
+      "body": "(T (r_s #2 #1) (M 1 0 0 #0))",
+      "arity": 3,
+      "count": 546
+     },
+     {
+      "body": "(T (T (r_s #2 #1) (M 1 0 0 #0)) (M 1 0 0 0))",
+      "arity": 3,
+      "count": 80
+     },
+     {
+      "body": "(C (T (T (r_s 1.5 3.75) (M 1 0 0 1.875)) (M 1 0 -10.125 0)) (T (T (r_s 9 5) (M 1 0 0 2.5)) (M 1 0 -4.625 0)))",
+      "arity": 0,
+      "count": 21
+     },
+     {
+      "body": "(T (repeat (repeat (T r (M 1.5 0 0 0)) #2 (M 1 0 #1 0)) 1 (M 1 0 0 0)) (M 1 0 #0 2.5))",
+      "arity": 3,
+      "count": 28
+     },
+     {
+      "body": "(T (T (r_s 1.5 #2) (M 1 0 0 #1)) (M 1 0 #0 0))",
+      "arity": 3,
+      "count": 127
+     },
+     {
+      "body": "(M #2 0 #1 #0)",
+      "arity": 3,
+      "count": 2686
+     }
+    ]
+   }
+  },
+  {
+   "domain": "wheels",
+   "seed": 102101,
+   "gain_main": 0.731710353577566,
+   "learned_gain_abs_main": 1046168,
+   "recovery_l1_main": -0.02078093575792798,
+   "null_gain_abs_l1_main": -21740.35,
+   "recovery_l2c_main": 0.30951133087611166,
+   "null_gain_abs_l2c_main": 323800.85,
+   "recovery_l2f_main": 0.48455792951036547,
+   "null_gain_abs_l2f_main": 506929,
+   "gain_uniform": 0.7430708159069965,
+   "learned_gain_abs_uniform": 20965,
+   "recovery_l1_uniform": -0.0045981397567374195,
+   "null_gain_abs_l1_uniform": -96.4,
+   "recovery_l2c_uniform": 0.3175530646315287,
+   "null_gain_abs_l2c_uniform": 6657.499999999999,
+   "recovery_l2f_uniform": 0.48752683043167183,
+   "null_gain_abs_l2f_uniform": 10221,
+   "l2f_info": {
+    "n_candidates": 215,
+    "relax": {
+     "stage1": 1,
+     "stage2": 3
+    },
+    "l2c_fallback_slots": 0,
+    "selected": [
+     {
+      "body": "(C (T c (M #2 0 0 0)) (T #1 (M #0 0 0 0)))",
+      "arity": 3,
+      "count": 149
+     },
+     {
+      "body": "(C (C (T c (M #2 0 0 0)) (T c (M #1 0 0 0))) (T c (M #0 0 0 0)))",
+      "arity": 3,
+      "count": 38
+     },
+     {
+      "body": "(C (C (T c (M 2.25 0 0 0)) (T #2 (M 0.5 0 0 0))) (repeat (T (T c (M 0.25 0 0 0)) (M 1 0 0.53033 0.53033)) #1 (M 1 #0 0 0)))",
+      "arity": 3,
+      "count": 47
+     },
+     {
+      "body": "(T #1 (M #0 0 0 0))",
+      "arity": 2,
+      "count": 549
+     },
+     {
+      "body": "(T (r_s #2 #1) (M 1 0 0 #0))",
+      "arity": 3,
+      "count": 559
+     },
+     {
+      "body": "(T (T (r_s #2 #1) (M 1 0 0 #0)) (M 1 0 0 0))",
+      "arity": 3,
+      "count": 80
+     },
+     {
+      "body": "(C (T (T (r_s 1.5 3.75) (M 1 0 0 1.875)) (M 1 0 -8.125 0)) (T (T (r_s 7 5) (M 1 0 0 2.5)) (M 1 0 -3.625 0)))",
+      "arity": 0,
+      "count": 23
+     },
+     {
+      "body": "(T (T (r_s 1.5 #2) (M 1 0 0 #1)) (M 1 0 #0 0))",
+      "arity": 3,
+      "count": 134
+     },
+     {
+      "body": "(T (repeat (repeat (T r (M 1.5 0 0 0)) #2 (M 1 0 #1 0)) 1 (M 1 0 0 0)) (M 1 0 #0 2.5))",
+      "arity": 3,
+      "count": 31
+     },
+     {
+      "body": "(M #2 0 #1 #0)",
+      "arity": 3,
+      "count": 2702
+     }
+    ]
+   }
+  },
+  {
+   "domain": "wheels",
+   "seed": 102102,
+   "gain_main": 0.7239644433271885,
+   "learned_gain_abs_main": 1036775,
+   "recovery_l1_main": -0.027350051843456874,
+   "null_gain_abs_l1_main": -28355.850000000002,
+   "recovery_l2c_main": 0.3112292445323238,
+   "null_gain_abs_l2c_main": 322674.7,
+   "recovery_l2f_main": 0.48583058040558463,
+   "null_gain_abs_l2f_main": 503697,
+   "gain_uniform": 0.7352795470629866,
+   "learned_gain_abs_uniform": 20779,
+   "recovery_l1_uniform": -0.005517589874392416,
+   "null_gain_abs_l1_uniform": -114.65,
+   "recovery_l2c_uniform": 0.31932961162712353,
+   "null_gain_abs_l2c_uniform": 6635.349999999999,
+   "recovery_l2f_uniform": 0.48731892776360747,
+   "null_gain_abs_l2f_uniform": 10126,
+   "l2f_info": {
+    "n_candidates": 238,
+    "relax": {
+     "stage1": 1,
+     "stage2": 3
+    },
+    "l2c_fallback_slots": 0,
+    "selected": [
+     {
+      "body": "(C (T c (M #2 0 0 0)) (T #1 (M #0 0 0 0)))",
+      "arity": 3,
+      "count": 149
+     },
+     {
+      "body": "(C (C (T c (M #2 0 0 0)) (T c (M #1 0 0 0))) (T c (M #0 0 0 0)))",
+      "arity": 3,
+      "count": 42
+     },
+     {
+      "body": "(T (T (r_s #2 #1) (M 1 0 0 #0)) (M 1 0 0 0))",
+      "arity": 3,
+      "count": 76
+     },
+     {
+      "body": "(M 1 0 #1 #0)",
+      "arity": 2,
+      "count": 2079
+     },
+     {
+      "body": "(T (r_s #2 #1) (M 1 0 0 #0))",
+      "arity": 3,
+      "count": 563
+     },
+     {
+      "body": "(C (T (T (r_s 1.5 3.75) (M 1 0 0 1.875)) (M 1 0 -10.125 0)) (T (T (r_s 9 5) (M 1 0 0 2.5)) (M 1 0 -4.625 0)))",
+      "arity": 0,
+      "count": 27
+     },
+     {
+      "body": "(T (T (r_s 1.5 #2) (M 1 0 0 #1)) (M 1 0 #0 0))",
+      "arity": 3,
+      "count": 141
+     },
+     {
+      "body": "(T #2 (M #1 0 #0 0))",
+      "arity": 3,
+      "count": 646
+     },
+     {
+      "body": "(T (repeat (repeat (T r (M 1.5 0 0 0)) #2 (M 1 0 #1 0)) 1 (M 1 0 0 0)) (M 1 0 #0 2.5))",
+      "arity": 3,
+      "count": 29
+     },
+     {
+      "body": "(M #1 #0 0 0)",
+      "arity": 2,
+      "count": 1212
+     }
+    ]
+   }
+  },
+  {
+   "domain": "wheels",
+   "seed": 102103,
+   "gain_main": 0.726844968280969,
+   "learned_gain_abs_main": 1045158,
+   "recovery_l1_main": -0.023811232368694493,
+   "null_gain_abs_l1_main": -24886.5,
+   "recovery_l2c_main": 0.3280070094665113,
+   "null_gain_abs_l2c_main": 342819.15,
+   "recovery_l2f_main": 0.48637909292183573,
+   "null_gain_abs_l2f_main": 508343,
+   "gain_uniform": 0.7381237665632929,
+   "learned_gain_abs_uniform": 20945,
+   "recovery_l1_uniform": -0.005146813081881117,
+   "null_gain_abs_l1_uniform": -107.80000000000001,
+   "recovery_l2c_uniform": 0.3358582000477441,
+   "null_gain_abs_l2c_uniform": 7034.55,
+   "recovery_l2f_uniform": 0.4893291955120554,
+   "null_gain_abs_l2f_uniform": 10249,
+   "l2f_info": {
+    "n_candidates": 229,
+    "relax": {
+     "stage1": 1,
+     "stage2": 3
+    },
+    "l2c_fallback_slots": 0,
+    "selected": [
+     {
+      "body": "(C (T c (M #2 0 0 0)) (T #1 (M #0 0 0 0)))",
+      "arity": 3,
+      "count": 150
+     },
+     {
+      "body": "(C (C (T c (M #2 0 0 0)) (T c (M #1 0 0 0))) (T c (M #0 0 0 0)))",
+      "arity": 3,
+      "count": 39
+     },
+     {
+      "body": "(C (C (T c (M 2.25 0 0 0)) (T #2 (M 0.5 0 0 0))) (repeat (T (T c (M 0.25 0 0 0)) (M 1 0 0.53033 0.53033)) #1 (M 1 #0 0 0)))",
+      "arity": 3,
+      "count": 52
+     },
+     {
+      "body": "(T #1 (M #0 0 0 0))",
+      "arity": 2,
+      "count": 546
+     },
+     {
+      "body": "(T (r_s #2 #1) (M 1 0 0 #0))",
+      "arity": 3,
+      "count": 553
+     },
+     {
+      "body": "(T (T (r_s #2 #1) (M 1 0 0 #0)) (M 1 0 0 0))",
+      "arity": 3,
+      "count": 83
+     },
+     {
+      "body": "(T (repeat (repeat (T r (M 1.5 0 0 0)) #2 (M 1 0 #1 0)) 1 (M 1 0 0 0)) (M 1 0 #0 2.5))",
+      "arity": 3,
+      "count": 27
+     },
+     {
+      "body": "(C (T (T (r_s 1.5 3.75) (M 1 0 0 1.875)) (M 1 0 -10.125 0)) (T (T (r_s 9 5) (M 1 0 0 2.5)) (M 1 0 -4.625 0)))",
+      "arity": 0,
+      "count": 20
+     },
+     {
+      "body": "(T (T (r_s 1.5 #2) (M 1 0 0 #1)) (M 1 0 #0 0))",
+      "arity": 3,
+      "count": 128
+     },
+     {
+      "body": "(M #2 0 #1 #0)",
+      "arity": 3,
+      "count": 2691
+     }
+    ]
+   }
+  },
+  {
+   "domain": "wheels",
+   "seed": 102104,
+   "gain_main": 0.7433692688445863,
+   "learned_gain_abs_main": 1068994,
+   "recovery_l1_main": -0.02552423119306563,
+   "null_gain_abs_l1_main": -27285.25,
+   "recovery_l2c_main": 0.23821574302568582,
+   "null_gain_abs_l2c_main": 254651.19999999998,
+   "recovery_l2f_main": 0.40561780515138535,
+   "null_gain_abs_l2f_main": 433603,
+   "gain_uniform": 0.7553738811755585,
+   "learned_gain_abs_uniform": 21436,
+   "recovery_l1_uniform": -0.0052131927598432545,
+   "null_gain_abs_l1_uniform": -111.75,
+   "recovery_l2c_uniform": 0.24757417428624745,
+   "null_gain_abs_l2c_uniform": 5307.0,
+   "recovery_l2f_uniform": 0.4115973129315171,
+   "null_gain_abs_l2f_uniform": 8823,
+   "l2f_info": {
+    "n_candidates": 246,
+    "relax": {
+     "stage1": 1,
+     "stage2": 2
+    },
+    "l2c_fallback_slots": 0,
+    "selected": [
+     {
+      "body": "(C (T c (M #2 0 0 0)) (T #1 (M #0 0 0 0)))",
+      "arity": 3,
+      "count": 150
+     },
+     {
+      "body": "(C (C (T c (M #2 0 0 0)) (T c (M #1 0 0 0))) (T r (M #0 0 0 0)))",
+      "arity": 3,
+      "count": 35
+     },
+     {
+      "body": "(M 1 0 #1 #0)",
+      "arity": 2,
+      "count": 2072
+     },
+     {
+      "body": "(repeat (repeat (C (C (C (T c (M 2.25 0 0 0)) (T c (M 2.75 0 0 0))) (T #2 (M 0.5 0 0 0))) (repeat (T (T c (M 0.25 0 0 0)) (M 1 0 0.53033 0.53033)) 4 (M 1 1.5708 0 0))) #1 (M 1 0 #0 0)) 1 (M 1 0 0 0))",
+      "arity": 3,
+      "count": 17
+     },
+     {
+      "body": "(T (r_s #2 #1) (M 1 0 0 #0))",
+      "arity": 3,
+      "count": 559
+     },
+     {
+      "body": "(T #2 (M #1 0 #0 0))",
+      "arity": 3,
+      "count": 642
+     },
+     {
+      "body": "(T (repeat (repeat (T r (M 1.5 0 0 0)) #2 (M 1 0 #1 0)) 1 (M 1 0 0 0)) (M 1 0 #0 2.5))",
+      "arity": 3,
+      "count": 27
+     },
+     {
+      "body": "(T (T (r_s 1.5 #2) (M 1 0 0 #1)) (M 1 0 #0 0))",
+      "arity": 3,
+      "count": 139
+     },
+     {
+      "body": "(C (C (T (T (r_s 1.5 3.75) (M 1 0 0 1.875)) (M 1 0 #2 0)) (T (T (r_s 7 5) (M 1 0 0 2.5)) (M 1 0 #1 0))) (T (T (r_s 7 5) (M 1 0 0 2.5)) (M 1 0 #0 0)))",
+      "arity": 3,
+      "count": 42
+     },
+     {
+      "body": "(C (T (T (r_s 1.5 3.75) (M 1 0 0 1.875)) (M 1 0 -11.75 0)) (T (T (r_s 7 5) (M 1 0 0 2.5)) (M 1 0 -7.25 0)))",
+      "arity": 0,
+      "count": 22
+     }
+    ]
+   }
+  },
+  {
+   "domain": "wheels",
+   "seed": 102105,
+   "gain_main": 0.7321430327793991,
+   "learned_gain_abs_main": 1042128,
+   "recovery_l1_main": -0.027834680576666205,
+   "null_gain_abs_l1_main": -29007.3,
+   "recovery_l2c_main": 0.2575958039703376,
+   "null_gain_abs_l2c_main": 268447.8,
+   "recovery_l2f_main": 0.4741279382187217,
+   "null_gain_abs_l2f_main": 494102,
+   "gain_uniform": 0.7450156650526916,
+   "learned_gain_abs_uniform": 20926,
+   "recovery_l1_uniform": -0.005579183790499856,
+   "null_gain_abs_l1_uniform": -116.74999999999999,
+   "recovery_l2c_uniform": 0.26772914078180254,
+   "null_gain_abs_l2c_uniform": 5602.5,
+   "recovery_l2f_uniform": 0.47744432763069866,
+   "null_gain_abs_l2f_uniform": 9991,
+   "l2f_info": {
+    "n_candidates": 237,
+    "relax": {
+     "stage1": 2,
+     "stage2": 2
+    },
+    "l2c_fallback_slots": 0,
+    "selected": [
+     {
+      "body": "(C (T c (M #2 0 0 0)) (T #1 (M #0 0 0 0)))",
+      "arity": 3,
+      "count": 149
+     },
+     {
+      "body": "(C (C (T c (M #2 0 0 0)) (T c (M #1 0 0 0))) (T c (M #0 0 0 0)))",
+      "arity": 3,
+      "count": 44
+     },
+     {
+      "body": "(T (T (r_s 1.5 #2) (M 1 0 0 #1)) (M 1 0 #0 0))",
+      "arity": 3,
+      "count": 138
+     },
+     {
+      "body": "(M 1 0 #1 #0)",
+      "arity": 2,
+      "count": 2088
+     },
+     {
+      "body": "(T (r_s #2 #1) (M 1 0 0 #0))",
+      "arity": 3,
+      "count": 567
+     },
+     {
+      "body": "(C (T (T (T l (M 3 1.5708 0 -2)) (M 1 0 0 0)) (M 1 0 0 0)) (T (T (T l (M 1 0 -0.5 0)) (M 2 0 0 0)) (M 1 0 0 1)))",
+      "arity": 0,
+      "count": 32
+     },
+     {
+      "body": "(C (T (T (r_s 1.5 3.75) (M 1 0 0 1.875)) (M 1 0 -11.75 0)) (T (T (r_s 7 5) (M 1 0 0 2.5)) (M 1 0 -7.25 0)))",
+      "arity": 0,
+      "count": 21
+     },
+     {
+      "body": "(T (repeat (repeat (T r (M 1.5 0 0 0)) #2 (M 1 0 #1 0)) 1 (M 1 0 0 0)) (M 1 0 #0 2.5))",
+      "arity": 3,
+      "count": 30
+     },
+     {
+      "body": "(T #2 (M #1 0 #0 0))",
+      "arity": 3,
+      "count": 647
+     },
+     {
+      "body": "(C (C (T c (M 2.25 0 0 0)) (T r (M 0.5 0 0 0))) (repeat (T (T c (M 0.25 0 0 0)) (M 1 0 0.53033 0.53033)) 8 (M 1 0.785398 0 0)))",
+      "arity": 0,
+      "count": 18
+     }
+    ]
+   }
+  },
+  {
+   "domain": "wheels",
+   "seed": 102106,
+   "gain_main": 0.7337991168825141,
+   "learned_gain_abs_main": 1011727,
+   "recovery_l1_main": -0.031336516669022374,
+   "null_gain_abs_l1_main": -31704.0,
+   "recovery_l2c_main": 0.2964080725334008,
+   "null_gain_abs_l2c_main": 299884.05,
+   "recovery_l2f_main": 0.48887397489639,
+   "null_gain_abs_l2f_main": 494607,
+   "gain_uniform": 0.7478679605940303,
+   "learned_gain_abs_uniform": 20345,
+   "recovery_l1_uniform": -0.005841730154829196,
+   "null_gain_abs_l1_uniform": -118.85,
+   "recovery_l2c_uniform": 0.30689112804128776,
+   "null_gain_abs_l2c_uniform": 6243.7,
+   "recovery_l2f_uniform": 0.49039075940034405,
+   "null_gain_abs_l2f_uniform": 9977,
+   "l2f_info": {
+    "n_candidates": 249,
+    "relax": {
+     "stage1": 2,
+     "stage2": 3
+    },
+    "l2c_fallback_slots": 0,
+    "selected": [
+     {
+      "body": "(C (T c (M #2 0 0 0)) (T #1 (M #0 0 0 0)))",
+      "arity": 3,
+      "count": 149
+     },
+     {
+      "body": "(C (C (T c (M #2 0 0 0)) (T c (M #1 0 0 0))) (T c (M #0 0 0 0)))",
+      "arity": 3,
+      "count": 44
+     },
+     {
+      "body": "(T (T (r_s #2 #1) (M 1 0 0 #0)) (M 1 0 0 0))",
+      "arity": 3,
+      "count": 86
+     },
+     {
+      "body": "(T #1 (M #0 0 0 0))",
+      "arity": 2,
+      "count": 547
+     },
+     {
+      "body": "(T (r_s #2 #1) (M 1 0 0 #0))",
+      "arity": 3,
+      "count": 566
+     },
+     {
+      "body": "(T (repeat (repeat (T r (M 1.5 0 0 0)) #2 (M 1 0 #1 0)) 1 (M 1 0 0 0)) (M 1 0 #0 2.5))",
+      "arity": 3,
+      "count": 25
+     },
+     {
+      "body": "(C (C (T c (M 2.25 0 0 0)) (T #2 (M 0.5 0 0 0))) (repeat (T (T c (M 0.25 0 0 0)) (M 1 0 0.53033 0.53033)) #1 (M 1 #0 0 0)))",
+      "arity": 3,
+      "count": 47
+     },
+     {
+      "body": "(T (T (r_s 1.5 #2) (M 1 0 0 #1)) (M 1 0 #0 0))",
+      "arity": 3,
+      "count": 133
+     },
+     {
+      "body": "(M #2 0 #1 #0)",
+      "arity": 3,
+      "count": 2770
+     },
+     {
+      "body": "(C (T (T (r_s 1.5 3.75) (M 1 0 0 1.875)) (M 1 0 -8.125 0)) (T (T (r_s 7 5) (M 1 0 0 2.5)) (M 1 0 -3.625 0)))",
+      "arity": 0,
+      "count": 22
+     }
+    ]
+   }
+  },
+  {
+   "domain": "wheels",
+   "seed": 102107,
+   "gain_main": 0.7419460180696622,
+   "learned_gain_abs_main": 1111010,
+   "recovery_l1_main": -0.023563514279799462,
+   "null_gain_abs_l1_main": -26179.3,
+   "recovery_l2c_main": 0.23411143914096183,
+   "null_gain_abs_l2c_main": 260100.15,
+   "recovery_l2f_main": 0.43909595773215365,
+   "null_gain_abs_l2f_main": 487840,
+   "gain_uniform": 0.7528591730391825,
+   "learned_gain_abs_uniform": 22250,
+   "recovery_l1_uniform": -0.004921348314606742,
+   "null_gain_abs_l1_uniform": -109.5,
+   "recovery_l2c_uniform": 0.2426674157303371,
+   "null_gain_abs_l2c_uniform": 5399.35,
+   "recovery_l2f_uniform": 0.4444494382022472,
+   "null_gain_abs_l2f_uniform": 9889,
+   "l2f_info": {
+    "n_candidates": 247,
+    "relax": {
+     "stage1": 1,
+     "stage2": 1
+    },
+    "l2c_fallback_slots": 0,
+    "selected": [
+     {
+      "body": "(T (T (r_s 1.5 #2) (M 1 0 0 #1)) (M 1 0 #0 0))",
+      "arity": 3,
+      "count": 126
+     },
+     {
+      "body": "(C (C (T c (M #2 0 0 0)) (T c (M #1 0 0 0))) (T r (M #0 0 0 0)))",
+      "arity": 3,
+      "count": 40
+     },
+     {
+      "body": "(M 1 0 #1 #0)",
+      "arity": 2,
+      "count": 1994
+     },
+     {
+      "body": "(repeat (repeat (C (C (C (T c (M 2.25 0 0 0)) (T c (M 2.75 0 0 0))) (T #2 (M 0.5 0 0 0))) (repeat (T (T c (M 0.25 0 0 0)) (M 1 0 0.53033 0.53033)) 4 (M 1 1.5708 0 0))) #1 (M 1 0 #0 0)) 1 (M 1 0 0 0))",
+      "arity": 3,
+      "count": 24
+     },
+     {
+      "body": "(T (r_s #2 #1) (M 1 0 0 #0))",
+      "arity": 3,
+      "count": 533
+     },
+     {
+      "body": "(T (repeat (repeat (T r (M 1.5 0 0 0)) #2 (M 1 0 #1 0)) 1 (M 1 0 0 0)) (M 1 0 #0 2.5))",
+      "arity": 3,
+      "count": 24
+     },
+     {
+      "body": "(C (T (T (r_s 1.5 3.75) (M 1 0 0 1.875)) (M 1 0 -10.125 0)) (T (T (r_s 9 5) (M 1 0 0 2.5)) (M 1 0 -4.625 0)))",
+      "arity": 0,
+      "count": 23
+     },
+     {
+      "body": "(T #2 (M #1 0 #0 0))",
+      "arity": 3,
+      "count": 643
+     },
+     {
+      "body": "(C (T (T (T l (M 3 1.5708 0 -2)) (M 1 0 0 0)) (M 1 0 0 0)) (T (T (T l (M 1 0 -0.5 0)) (M 2 0 0 0)) (M 1 0 0 1)))",
+      "arity": 0,
+      "count": 31
+     },
+     {
+      "body": "(C (T c (M #2 0 0 0)) (T #1 (M #0 0 0 0)))",
+      "arity": 3,
+      "count": 149
+     }
+    ]
+   }
+  },
+  {
+   "domain": "wheels",
+   "seed": 102108,
+   "gain_main": 0.7364511957831862,
+   "learned_gain_abs_main": 1074145,
+   "recovery_l1_main": -0.023751635021342556,
+   "null_gain_abs_l1_main": -25512.7,
+   "recovery_l2c_main": 0.24607189904528717,
+   "null_gain_abs_l2c_main": 264316.89999999997,
+   "recovery_l2f_main": 0.4801176749880137,
+   "null_gain_abs_l2f_main": 515716,
+   "gain_uniform": 0.7473249027237354,
+   "learned_gain_abs_uniform": 21511,
+   "recovery_l1_uniform": -0.0049997675607828555,
+   "null_gain_abs_l1_uniform": -107.55000000000001,
+   "recovery_l2c_uniform": 0.2543396401840919,
+   "null_gain_abs_l2c_uniform": 5471.1,
+   "recovery_l2f_uniform": 0.4851471340244526,
+   "null_gain_abs_l2f_uniform": 10436,
+   "l2f_info": {
+    "n_candidates": 241,
+    "relax": {
+     "stage1": 1,
+     "stage2": 2
+    },
+    "l2c_fallback_slots": 0,
+    "selected": [
+     {
+      "body": "(C (T c (M #2 0 0 0)) (T #1 (M #0 0 0 0)))",
+      "arity": 3,
+      "count": 148
+     },
+     {
+      "body": "(C (C (T c (M #2 0 0 0)) (T c (M #1 0 0 0))) (T c (M #0 0 0 0)))",
+      "arity": 3,
+      "count": 37
+     },
+     {
+      "body": "(T #1 (M #0 0 0 0))",
+      "arity": 2,
+      "count": 544
+     },
+     {
+      "body": "(T (repeat (repeat (T (repeat (C (C (C (T c (M 2.25 0 0 0)) (T c (M 2.75 0 0 0))) (T #2 (M 0.5 0 0 0))) (repeat (T (T c (M 0.25 0 0 0)) (M 1 0 0.53033 0.53033)) #1 (M 1 #0 0 0))) 2 (M 1 0 3.25 0)) (M 1 0 -1.625 0)) 2 (M 1 0 17 0)) 1 (M 1 0 0 0)) (M 1 0 -8.5 0))",
+      "arity": 3,
+      "count": 4
+     },
+     {
+      "body": "(T (r_s #2 #1) (M 1 0 0 #0))",
+      "arity": 3,
+      "count": 548
+     },
+     {
+      "body": "(T (T (r_s #2 #1) (M 1 0 0 #0)) (M 1 0 0 0))",
+      "arity": 3,
+      "count": 75
+     },
+     {
+      "body": "(C (T (T (r_s 1.5 3.75) (M 1 0 0 1.875)) (M 1 0 -8.125 0)) (T (T (r_s 7 5) (M 1 0 0 2.5)) (M 1 0 -3.625 0)))",
+      "arity": 0,
+      "count": 23
+     },
+     {
+      "body": "(T (T (r_s 1.5 #2) (M 1 0 0 #1)) (M 1 0 #0 0))",
+      "arity": 3,
+      "count": 137
+     },
+     {
+      "body": "(T (repeat (repeat (T r (M 1.5 0 0 0)) #2 (M 1 0 #1 0)) 1 (M 1 0 0 0)) (M 1 0 #0 2.5))",
+      "arity": 3,
+      "count": 31
+     },
+     {
+      "body": "(M #2 0 #1 #0)",
+      "arity": 3,
+      "count": 2667
+     }
+    ]
+   }
+  },
+  {
+   "domain": "wheels",
+   "seed": 102109,
+   "gain_main": 0.7517291729088508,
+   "learned_gain_abs_main": 1068792,
+   "recovery_l1_main": -0.0240265177883068,
+   "null_gain_abs_l1_main": -25679.35,
+   "recovery_l2c_main": 0.23435322307801704,
+   "null_gain_abs_l2c_main": 250474.84999999998,
+   "recovery_l2f_main": 0.4021034962836548,
+   "null_gain_abs_l2f_main": 429765,
+   "gain_uniform": 0.7635799828913601,
+   "learned_gain_abs_uniform": 21423,
+   "recovery_l1_uniform": -0.0053027120384633334,
+   "null_gain_abs_l1_uniform": -113.6,
+   "recovery_l2c_uniform": 0.24342529057554965,
+   "null_gain_abs_l2c_uniform": 5214.900000000001,
+   "recovery_l2f_uniform": 0.40792606077580174,
+   "null_gain_abs_l2f_uniform": 8739,
+   "l2f_info": {
+    "n_candidates": 232,
+    "relax": {
+     "stage1": 1,
+     "stage2": 2
+    },
+    "l2c_fallback_slots": 0,
+    "selected": [
+     {
+      "body": "(C (T c (M #2 0 0 0)) (T #1 (M #0 0 0 0)))",
+      "arity": 3,
+      "count": 149
+     },
+     {
+      "body": "(C (C (T c (M #2 0 0 0)) (T c (M #1 0 0 0))) (T c (M #0 0 0 0)))",
+      "arity": 3,
+      "count": 36
+     },
+     {
+      "body": "(M 1 0 #1 #0)",
+      "arity": 2,
+      "count": 2087
+     },
+     {
+      "body": "(repeat (repeat (C (C (C (T c (M 2.25 0 0 0)) (T c (M 2.75 0 0 0))) (T #2 (M 0.5 0 0 0))) (repeat (T (T c (M 0.25 0 0 0)) (M 1 0 0.53033 0.53033)) 4 (M 1 1.5708 0 0))) #1 (M 1 0 #0 0)) 1 (M 1 0 0 0))",
+      "arity": 3,
+      "count": 22
+     },
+     {
+      "body": "(T (r_s #2 #1) (M 1 0 0 #0))",
+      "arity": 3,
+      "count": 562
+     },
+     {
+      "body": "(T (repeat (repeat (T r (M 1.5 0 0 0)) #2 (M 1 0 #1 0)) 1 (M 1 0 0 0)) (M 1 0 #0 2.5))",
+      "arity": 3,
+      "count": 35
+     },
+     {
+      "body": "(C (T (T (T l (M 3 1.5708 0 -2)) (M 1 0 0 0)) (M 1 0 0 0)) (T (T (T l (M 1 0 -0.5 0)) (M 2 0 0 0)) (M 1 0 0 1)))",
+      "arity": 0,
+      "count": 32
+     },
+     {
+      "body": "(T (T (r_s 1.5 #2) (M 1 0 0 #1)) (M 1 0 #0 0))",
+      "arity": 3,
+      "count": 138
+     },
+     {
+      "body": "(C (T (T (r_s 1.5 3.75) (M 1 0 0 1.875)) (M 1 0 -10.125 0)) (T (T (r_s 9 5) (M 1 0 0 2.5)) (M 1 0 -4.625 0)))",
+      "arity": 0,
+      "count": 23
+     },
+     {
+      "body": "(T #2 (M #1 0 #0 0))",
+      "arity": 3,
+      "count": 649
+     }
+    ]
+   }
+  },
+  {
+   "domain": "wheels",
+   "seed": 102110,
+   "gain_main": 0.7592847807194619,
+   "learned_gain_abs_main": 1109596,
+   "recovery_l1_main": -0.025404922151846258,
+   "null_gain_abs_l1_main": -28189.2,
+   "recovery_l2c_main": 0.21371089117120104,
+   "null_gain_abs_l2c_main": 237132.75,
+   "recovery_l2f_main": 0.3990587565203912,
+   "null_gain_abs_l2f_main": 442794,
+   "gain_uniform": 0.7708391123439667,
+   "learned_gain_abs_uniform": 22231,
+   "recovery_l1_uniform": -0.005002024200440826,
+   "null_gain_abs_l1_uniform": -111.2,
+   "recovery_l2c_uniform": 0.2227340200620755,
+   "null_gain_abs_l2c_uniform": 4951.6,
+   "recovery_l2f_uniform": 0.4047051414691197,
+   "null_gain_abs_l2f_uniform": 8997,
+   "l2f_info": {
+    "n_candidates": 222,
+    "relax": {
+     "stage1": 1,
+     "stage2": 2
+    },
+    "l2c_fallback_slots": 0,
+    "selected": [
+     {
+      "body": "(C (T c (M #2 0 0 0)) (T #1 (M #0 0 0 0)))",
+      "arity": 3,
+      "count": 149
+     },
+     {
+      "body": "(C (C (T c (M #2 0 0 0)) (T c (M #1 0 0 0))) (T c (M #0 0 0 0)))",
+      "arity": 3,
+      "count": 39
+     },
+     {
+      "body": "(M 1 0 #1 #0)",
+      "arity": 2,
+      "count": 2048
+     },
+     {
+      "body": "(repeat (repeat (C (C (C (T c (M 2.25 0 0 0)) (T c (M 2.75 0 0 0))) (T #2 (M 0.5 0 0 0))) (repeat (T (T c (M 0.25 0 0 0)) (M 1 0 0.53033 0.53033)) 4 (M 1 1.5708 0 0))) #1 (M 1 0 #0 0)) 1 (M 1 0 0 0))",
+      "arity": 3,
+      "count": 21
+     },
+     {
+      "body": "(T (r_s #2 #1) (M 1 0 0 #0))",
+      "arity": 3,
+      "count": 567
+     },
+     {
+      "body": "(C (T (T (T l (M 3 1.5708 0 -2)) (M 1 0 0 0)) (M 1 0 0 0)) (T (T (T l (M 1 0 -0.5 0)) (M 2 0 0 0)) (M 1 0 0 1)))",
+      "arity": 0,
+      "count": 29
+     },
+     {
+      "body": "(T (repeat (repeat (T r (M 1.5 0 0 0)) #2 (M 1 0 #1 0)) 1 (M 1 0 0 0)) (M 1 0 #0 2.5))",
+      "arity": 3,
+      "count": 27
+     },
+     {
+      "body": "(T (T (r_s 1.5 #2) (M 1 0 0 #1)) (M 1 0 #0 0))",
+      "arity": 3,
+      "count": 137
+     },
+     {
+      "body": "(C (T (T (r_s 1.5 3.75) (M 1 0 0 1.875)) (M 1 0 -11.75 0)) (T (T (r_s 7 5) (M 1 0 0 2.5)) (M 1 0 -7.25 0)))",
+      "arity": 0,
+      "count": 22
+     },
+     {
+      "body": "(T #2 (M #1 0 #0 0))",
+      "arity": 3,
+      "count": 630
+     }
+    ]
+   }
+  },
+  {
+   "domain": "wheels",
+   "seed": 102111,
+   "gain_main": 0.7300212178842818,
+   "learned_gain_abs_main": 1048693,
+   "recovery_l1_main": -0.022613767804304977,
+   "null_gain_abs_l1_main": -23714.899999999998,
+   "recovery_l2c_main": 0.2486106515443509,
+   "null_gain_abs_l2c_main": 260716.25,
+   "recovery_l2f_main": 0.43465818881216906,
+   "null_gain_abs_l2f_main": 455823,
+   "gain_uniform": 0.7410399322703541,
+   "learned_gain_abs_uniform": 21007,
+   "recovery_l1_uniform": -0.004836483077069548,
+   "null_gain_abs_l1_uniform": -101.6,
+   "recovery_l2c_uniform": 0.2570904936449755,
+   "null_gain_abs_l2c_uniform": 5400.7,
+   "recovery_l2f_uniform": 0.43985338220593134,
+   "null_gain_abs_l2f_uniform": 9240,
+   "l2f_info": {
+    "n_candidates": 222,
+    "relax": {
+     "stage1": 1,
+     "stage2": 2
+    },
+    "l2c_fallback_slots": 0,
+    "selected": [
+     {
+      "body": "(C (T c (M #2 0 0 0)) (T #1 (M #0 0 0 0)))",
+      "arity": 3,
+      "count": 149
+     },
+     {
+      "body": "(C (C (T c (M #2 0 0 0)) (T c (M #1 0 0 0))) (T r (M #0 0 0 0)))",
+      "arity": 3,
+      "count": 41
+     },
+     {
+      "body": "(M 1 0 #1 #0)",
+      "arity": 2,
+      "count": 2069
+     },
+     {
+      "body": "(T (repeat (repeat (T (repeat (C (C (C (T c (M 2.25 0 0 0)) (T c (M 2.75 0 0 0))) (T #2 (M 0.5 0 0 0))) (repeat (T (T c (M 0.25 0 0 0)) (M 1 0 0.53033 0.53033)) #1 (M 1 #0 0 0))) 2 (M 1 0 3.25 0)) (M 1 0 -1.625 0)) 2 (M 1 0 17 0)) 1 (M 1 0 0 0)) (M 1 0 -8.5 0))",
+      "arity": 3,
+      "count": 3
+     },
+     {
+      "body": "(T (r_s #2 #1) (M 1 0 0 #0))",
+      "arity": 3,
+      "count": 562
+     },
+     {
+      "body": "(T (T (r_s 1.5 #2) (M 1 0 0 #1)) (M 1 0 #0 0))",
+      "arity": 3,
+      "count": 145
+     },
+     {
+      "body": "(C (T (T (r_s 1.5 3.75) (M 1 0 0 1.875)) (M 1 0 -11.75 0)) (T (T (r_s 7 5) (M 1 0 0 2.5)) (M 1 0 -7.25 0)))",
+      "arity": 0,
+      "count": 23
+     },
+     {
+      "body": "(T #2 (M #1 0 #0 0))",
+      "arity": 3,
+      "count": 648
+     },
+     {
+      "body": "(T (repeat (repeat (T r (M 1.5 0 0 0)) #2 (M 1 0 #1 0)) 1 (M 1 0 0 0)) (M 1 0 #0 2.5))",
+      "arity": 3,
+      "count": 30
+     },
+     {
+      "body": "(M #1 #0 0 0)",
+      "arity": 2,
+      "count": 1220
+     }
+    ]
+   }
+  },
+  {
+   "domain": "dials",
+   "seed": 102100,
+   "gain_main": 0.7065687397321676,
+   "learned_gain_abs_main": 1030917,
+   "recovery_l1_main": -0.02246485410561665,
+   "null_gain_abs_l1_main": -23159.4,
+   "recovery_l2c_main": 0.23355793919394094,
+   "null_gain_abs_l2c_main": 240778.85,
+   "recovery_l2f_main": 0.12296334234472804,
+   "null_gain_abs_l2f_main": 126765,
+   "gain_uniform": 0.7169549211641314,
+   "learned_gain_abs_uniform": 20644,
+   "recovery_l1_uniform": -0.0050934896337919006,
+   "null_gain_abs_l1_uniform": -105.14999999999999,
+   "recovery_l2c_uniform": 0.2419007944196861,
+   "null_gain_abs_l2c_uniform": 4993.799999999999,
+   "recovery_l2f_uniform": 0.13151521023057547,
+   "null_gain_abs_l2f_uniform": 2715,
+   "l2f_info": {
+    "n_candidates": 342,
+    "relax": {
+     "stage1": 1,
+     "stage2": 1
+    },
+    "l2c_fallback_slots": 0,
+    "selected": [
+     {
+      "body": "(M #2 0 #1 #0)",
+      "arity": 3,
+      "count": 1918
+     },
+     {
+      "body": "(C (T (r_s (- (+ (* 5 (+ 2 0.5)) (* 4 0.5)) (* 0 (* 4 0.5))) #1) (M 1 0 0 0)) (T (r_s 1 #0) (M 1 0 7.75 0)))",
+      "arity": 2,
+      "count": 10
+     },
+     {
+      "body": "(T (r_s 1 #1) (M 1 0 (- 0 (* 0.5 (+ (- (+ (* #0 (+ 2 0.5)) (* 4 0.5)) (* 0 (* 4 0.5))) (* 2 0.5)))) 0))",
+      "arity": 2,
+      "count": 29
+     },
+     {
+      "body": "(T (T l (M 1 0 -0.5 0)) (M #0 0 0 0))",
+      "arity": 1,
+      "count": 204
+     },
+     {
+      "body": "(repeat (C (repeat c 1 (M 1.5 0 0 0)) (T (T (T l (M 1 0 -0.5 0)) (M 1 (/ pi 2) 0 0)) (M 1 0 (* 1 (* 0.5 (cos (/ pi 2)))) 0.5))) #1 (M 1 0 #0 0))",
+      "arity": 2,
+      "count": 12
+     },
+     {
+      "body": "(T (T (T l (M 1 0 -0.5 0)) (M #2 (/ pi 4) 0 0)) (M 1 0 (* #1 (* 0.5 (cos (/ pi 4)))) (* #0 (* 0.5 (sin (/ pi 4))))))",
+      "arity": 3,
+      "count": 66
+     },
+     {
+      "body": "(T #1 (M 1 0 #0 0))",
+      "arity": 2,
+      "count": 365
+     },
+     {
+      "body": "(C (T c (M #2 0 0 0)) (T #1 (M #0 0 0 0)))",
+      "arity": 3,
+      "count": 73
+     },
+     {
+      "body": "(T (T (T l (M 1 0 -0.5 0)) (M #1 0 0 0)) (M 1 0 0 #0))",
+      "arity": 2,
+      "count": 204
+     },
+     {
+      "body": "(* #1 #0)",
+      "arity": 2,
+      "count": 379
+     }
+    ]
+   }
+  },
+  {
+   "domain": "dials",
+   "seed": 102101,
+   "gain_main": 0.7610906050946201,
+   "learned_gain_abs_main": 1052430,
+   "recovery_l1_main": -0.023972995828701195,
+   "null_gain_abs_l1_main": -25229.899999999998,
+   "recovery_l2c_main": 0.1753053409727963,
+   "null_gain_abs_l2c_main": 184496.6,
+   "recovery_l2f_main": 0.13964349172866605,
+   "null_gain_abs_l2f_main": 146965,
+   "gain_uniform": 0.7725040316669111,
+   "learned_gain_abs_uniform": 21077,
+   "recovery_l1_uniform": -0.005242681596052569,
+   "null_gain_abs_l1_uniform": -110.5,
+   "recovery_l2c_uniform": 0.18424348816245195,
+   "null_gain_abs_l2c_uniform": 3883.2999999999997,
+   "recovery_l2f_uniform": 0.14603596337239644,
+   "null_gain_abs_l2f_uniform": 3078,
+   "l2f_info": {
+    "n_candidates": 355,
+    "relax": {
+     "stage2": 3
+    },
+    "l2c_fallback_slots": 0,
+    "selected": [
+     {
+      "body": "(M #2 0 #1 #0)",
+      "arity": 3,
+      "count": 2008
+     },
+     {
+      "body": "(T (T (T l (M 1 0 -0.5 0)) (M 1 (/ pi 2) 0 0)) (M 1 0 (* 1 (* 0.5 (cos (/ pi 2)))) 0.5))",
+      "arity": 0,
+      "count": 32
+     },
+     {
+      "body": "(T (r_s 1 #1) (M 1 0 (- 0 (* 0.5 (+ (- (+ (* #0 (+ 2 0.5)) (* 4 0.5)) (* 0 (* 4 0.5))) (* 2 0.5)))) 0))",
+      "arity": 2,
+      "count": 30
+     },
+     {
+      "body": "(T (T l (M 1 0 -0.5 0)) (M #0 0 0 0))",
+      "arity": 1,
+      "count": 231
+     },
+     {
+      "body": "(repeat (C (repeat c 1 (M 1.5 0 0 0)) (T (T (T l (M 1 0 -0.5 0)) (M 1 (/ pi 2) 0 0)) (M 1 0 (* 1 (* 0.5 (cos (/ pi 2)))) 0.5))) #1 (M 1 0 #0 0))",
+      "arity": 2,
+      "count": 9
+     },
+     {
+      "body": "(T #2 (M 1 0 #1 #0))",
+      "arity": 3,
+      "count": 518
+     },
+     {
+      "body": "(T (T (T l (M 1 0 -0.5 0)) (M #1 0 0 0)) (M 1 0 0 #0))",
+      "arity": 2,
+      "count": 231
+     },
+     {
+      "body": "(C (T c (M #2 0 0 0)) (T #1 (M #0 0 0 0)))",
+      "arity": 3,
+      "count": 73
+     },
+     {
+      "body": "(/ pi #0)",
+      "arity": 1,
+      "count": 398
+     },
+     {
+      "body": "(* #1 #0)",
+      "arity": 2,
+      "count": 381
+     }
+    ]
+   }
+  },
+  {
+   "domain": "dials",
+   "seed": 102102,
+   "gain_main": 0.7239538883395935,
+   "learned_gain_abs_main": 1059500,
+   "recovery_l1_main": -0.021105710240679566,
+   "null_gain_abs_l1_main": -22361.5,
+   "recovery_l2c_main": 0.20271009910335064,
+   "null_gain_abs_l2c_main": 214771.35,
+   "recovery_l2f_main": 0.21573666823973572,
+   "null_gain_abs_l2f_main": 228573,
+   "gain_uniform": 0.7344366733605706,
+   "learned_gain_abs_uniform": 21212,
+   "recovery_l1_uniform": -0.004554026023005846,
+   "null_gain_abs_l1_uniform": -96.6,
+   "recovery_l2c_uniform": 0.21109277767301526,
+   "null_gain_abs_l2c_uniform": 4477.7,
+   "recovery_l2f_uniform": 0.22322270412973788,
+   "null_gain_abs_l2f_uniform": 4735,
+   "l2f_info": {
+    "n_candidates": 351,
+    "relax": {
+     "stage1": 1,
+     "stage2": 1
+    },
+    "l2c_fallback_slots": 0,
+    "selected": [
+     {
+      "body": "(M #2 0 #1 #0)",
+      "arity": 3,
+      "count": 1908
+     },
+     {
+      "body": "(C (T (r_s (- (+ (* 5 (+ 2 0.5)) (* 4 0.5)) (* 0 (* 4 0.5))) #1) (M 1 0 0 0)) (T (r_s 1 #0) (M 1 0 7.75 0)))",
+      "arity": 2,
+      "count": 10
+     },
+     {
+      "body": "(T (r_s 1 #1) (M 1 0 (- 0 (* 0.5 (+ (- (+ (* #0 (+ 2 0.5)) (* 4 0.5)) (* 0 (* 4 0.5))) (* 2 0.5)))) 0))",
+      "arity": 2,
+      "count": 32
+     },
+     {
+      "body": "(- (+ (* #1 (+ 2 0.5)) (* 4 0.5)) (* #0 (* 4 0.5)))",
+      "arity": 2,
+      "count": 122
+     },
+     {
+      "body": "(T (T (T l (M 1 0 -0.5 0)) (M #2 (/ pi 4) 0 0)) (M 1 0 (* #1 (* 0.5 (cos (/ pi 4)))) (* #0 (* 0.5 (sin (/ pi 4))))))",
+      "arity": 3,
+      "count": 69
+     },
+     {
+      "body": "(repeat (C (repeat c 1 (M 1.5 0 0 0)) (T (T (T l (M 1 0 -0.5 0)) (M 1 (/ pi 2) 0 0)) (M 1 0 (* 1 (* 0.5 (cos (/ pi 2)))) 0.5))) #1 (M 1 0 #0 0))",
+      "arity": 2,
+      "count": 14
+     },
+     {
+      "body": "(T #1 (M 1 0 #0 0))",
+      "arity": 2,
+      "count": 359
+     },
+     {
+      "body": "(C (T c (M #2 0 0 0)) (T #1 (M #0 0 0 0)))",
+      "arity": 3,
+      "count": 72
+     },
+     {
+      "body": "(T (T (T l (M 1 0 -0.5 0)) (M #1 0 0 0)) (M 1 0 0 #0))",
+      "arity": 2,
+      "count": 199
+     },
+     {
+      "body": "(* #2 (#1 #0 0.5))",
+      "arity": 3,
+      "count": 322
+     }
+    ]
+   }
+  },
+  {
+   "domain": "dials",
+   "seed": 102103,
+   "gain_main": 0.7446614748898766,
+   "learned_gain_abs_main": 1048289,
+   "recovery_l1_main": -0.021215809762384227,
+   "null_gain_abs_l1_main": -22240.3,
+   "recovery_l2c_main": 0.20394342590640557,
+   "null_gain_abs_l2c_main": 213791.65,
+   "recovery_l2f_main": 0.2048442748135295,
+   "null_gain_abs_l2f_main": 214736,
+   "gain_uniform": 0.7551299589603283,
+   "learned_gain_abs_uniform": 20976,
+   "recovery_l1_uniform": -0.004521834477498093,
+   "null_gain_abs_l1_uniform": -94.85,
+   "recovery_l2c_uniform": 0.21205425247902365,
+   "null_gain_abs_l2c_uniform": 4448.05,
+   "recovery_l2f_uniform": 0.21290999237223493,
+   "null_gain_abs_l2f_uniform": 4466,
+   "l2f_info": {
+    "n_candidates": 359,
+    "relax": {
+     "stage1": 2
+    },
+    "l2c_fallback_slots": 0,
+    "selected": [
+     {
+      "body": "(M #2 0 #1 #0)",
+      "arity": 3,
+      "count": 2017
+     },
+     {
+      "body": "(T (T (T l (M 1 0 -0.5 0)) (M 1 (/ pi 2) 0 0)) (M 1 0 (* 1 (* 0.5 (cos (/ pi 2)))) 0.5))",
+      "arity": 0,
+      "count": 37
+     },
+     {
+      "body": "(T (r_s 1 #1) (M 1 0 (- 0 (* 0.5 (+ (- (+ (* #0 (+ 2 0.5)) (* 4 0.5)) (* 0 (* 4 0.5))) (* 2 0.5)))) 0))",
+      "arity": 2,
+      "count": 29
+     },
+     {
+      "body": "(- (+ (* 5 (+ 2 0.5)) (* 4 0.5)) (* #0 (* 4 0.5)))",
+      "arity": 1,
+      "count": 115
+     },
+     {
+      "body": "(T (T (T l (M 1 0 -0.5 0)) (M #2 (/ pi 4) 0 0)) (M 1 0 (* #1 (* 0.5 (cos (/ pi 4)))) (* #0 (* 0.5 (sin (/ pi 4))))))",
+      "arity": 3,
+      "count": 67
+     },
+     {
+      "body": "(T (T (T l (M 1 0 -0.5 0)) (M #1 0 0 0)) (M 1 0 0 #0))",
+      "arity": 2,
+      "count": 230
+     },
+     {
+      "body": "(C (T c (M #2 0 0 0)) (T #1 (M #0 0 0 0)))",
+      "arity": 3,
+      "count": 74
+     },
+     {
+      "body": "(repeat (C (repeat c 1 (M 1.5 0 0 0)) (T (T (T l (M 1 0 -0.5 0)) (M 1 (/ pi 2) 0 0)) (M 1 0 (* 1 (* 0.5 (cos (/ pi 2)))) 0.5))) #1 (M 1 0 #0 0))",
+      "arity": 2,
+      "count": 11
+     },
+     {
+      "body": "(T (r_s #2 #1) (M 1 0 #0 0))",
+      "arity": 3,
+      "count": 111
+     },
+     {
+      "body": "(T (T l (M 1 0 -0.5 0)) (M #0 0 0 0))",
+      "arity": 1,
+      "count": 230
+     }
+    ]
+   }
+  },
+  {
+   "domain": "dials",
+   "seed": 102104,
+   "gain_main": 0.6992327739621081,
+   "learned_gain_abs_main": 994860,
+   "recovery_l1_main": -0.02562928452244537,
+   "null_gain_abs_l1_main": -25497.550000000003,
+   "recovery_l2c_main": 0.2665302153066763,
+   "null_gain_abs_l2c_main": 265160.25,
+   "recovery_l2f_main": 0.18549042076272038,
+   "null_gain_abs_l2f_main": 184537,
+   "gain_uniform": 0.7107850121099871,
+   "learned_gain_abs_uniform": 19956,
+   "recovery_l1_uniform": -0.0053066746843054725,
+   "null_gain_abs_l1_uniform": -105.9,
+   "recovery_l2c_uniform": 0.2755963118861495,
+   "null_gain_abs_l2c_uniform": 5499.8,
+   "recovery_l2f_uniform": 0.19377630787733013,
+   "null_gain_abs_l2f_uniform": 3867,
+   "l2f_info": {
+    "n_candidates": 351,
+    "relax": {
+     "stage2": 1
+    },
+    "l2c_fallback_slots": 0,
+    "selected": [
+     {
+      "body": "(M #2 0 #1 #0)",
+      "arity": 3,
+      "count": 1997
+     },
+     {
+      "body": "(C (T (r_s (- (+ (* 5 (+ 2 0.5)) (* 4 0.5)) (* 0 (* 4 0.5))) #1) (M 1 0 0 0)) (T (r_s 1 #0) (M 1 0 7.75 0)))",
+      "arity": 2,
+      "count": 7
+     },
+     {
+      "body": "(T (r_s 1 #1) (M 1 0 (- 0 (* 0.5 (+ (- (+ (* #0 (+ 2 0.5)) (* 4 0.5)) (* 0 (* 4 0.5))) (* 2 0.5)))) 0))",
+      "arity": 2,
+      "count": 27
+     },
+     {
+      "body": "(T (T l (M 1 0 -0.5 0)) (M #0 0 0 0))",
+      "arity": 1,
+      "count": 224
+     },
+     {
+      "body": "(T #2 (M 1 0 #1 #0))",
+      "arity": 3,
+      "count": 529
+     },
+     {
+      "body": "(repeat (C (repeat c 1 (M 1.5 0 0 0)) (T (T (T l (M 1 0 -0.5 0)) (M 1 (/ pi 2) 0 0)) (M 1 0 (* 1 (* 0.5 (cos (/ pi 2)))) 0.5))) #1 (M 1 0 #0 0))",
+      "arity": 2,
+      "count": 7
+     },
+     {
+      "body": "(T (T (T l (M 1 0 -0.5 0)) (M #2 (/ pi 4) 0 0)) (M 1 0 (* #1 (* 0.5 (cos (/ pi 4)))) (* #0 (* 0.5 (sin (/ pi 4))))))",
+      "arity": 3,
+      "count": 69
+     },
+     {
+      "body": "(C (T c (M #2 0 0 0)) (T #1 (M #0 0 0 0)))",
+      "arity": 3,
+      "count": 79
+     },
+     {
+      "body": "(+ (* 5 (+ 2 0.5)) (* 4 0.5))",
+      "arity": 0,
+      "count": 108
+     },
+     {
+      "body": "(T (T (T l (M 3 (/ pi 2) 0 -2)) (M 1 0 0 0)) (M 1 0 0 0))",
+      "arity": 0,
+      "count": 108
+     }
+    ]
+   }
+  },
+  {
+   "domain": "dials",
+   "seed": 102105,
+   "gain_main": 0.7359996891777745,
+   "learned_gain_abs_main": 1022938,
+   "recovery_l1_main": -0.022546283352461245,
+   "null_gain_abs_l1_main": -23063.45,
+   "recovery_l2c_main": 0.2017554338581615,
+   "null_gain_abs_l2c_main": 206383.30000000002,
+   "recovery_l2f_main": 0.1890877061952924,
+   "null_gain_abs_l2f_main": 193425,
+   "gain_uniform": 0.74700991831972,
+   "learned_gain_abs_uniform": 20486,
+   "recovery_l1_uniform": -0.005240164014448892,
+   "null_gain_abs_l1_uniform": -107.35000000000001,
+   "recovery_l2c_uniform": 0.21039978521917407,
+   "null_gain_abs_l2c_uniform": 4310.25,
+   "recovery_l2f_uniform": 0.1968661524943864,
+   "null_gain_abs_l2f_uniform": 4033,
+   "l2f_info": {
+    "n_candidates": 350,
+    "relax": {
+     "stage2": 1
+    },
+    "l2c_fallback_slots": 0,
+    "selected": [
+     {
+      "body": "(M #2 0 #1 #0)",
+      "arity": 3,
+      "count": 1997
+     },
+     {
+      "body": "(C (T (r_s (- (+ (* 5 (+ 2 0.5)) (* 4 0.5)) (* 0 (* 4 0.5))) #1) (M 1 0 0 0)) (T (r_s 1 #0) (M 1 0 7.75 0)))",
+      "arity": 2,
+      "count": 10
+     },
+     {
+      "body": "(T (r_s 1 #1) (M 1 0 (- 0 (* 0.5 (+ (- (+ (* #0 (+ 2 0.5)) (* 4 0.5)) (* 0 (* 4 0.5))) (* 2 0.5)))) 0))",
+      "arity": 2,
+      "count": 29
+     },
+     {
+      "body": "(T (T l (M 1 0 -0.5 0)) (M #0 0 0 0))",
+      "arity": 1,
+      "count": 225
+     },
+     {
+      "body": "(C (T c (M #2 0 0 0)) (T #1 (M #0 0 0 0)))",
+      "arity": 3,
+      "count": 73
+     },
+     {
+      "body": "(repeat (C (repeat c 1 (M 1.5 0 0 0)) (T (T (T l (M 1 0 -0.5 0)) (M 1 (/ pi 2) 0 0)) (M 1 0 (* 1 (* 0.5 (cos (/ pi 2)))) 0.5))) #1 (M 1 0 #0 0))",
+      "arity": 2,
+      "count": 12
+     },
+     {
+      "body": "(+ (* #1 (+ #0 0.5)) (* 4 0.5))",
+      "arity": 2,
+      "count": 192
+     },
+     {
+      "body": "(T (T (T l (M 1 0 -0.5 0)) (M #1 0 0 0)) (M 1 0 0 #0))",
+      "arity": 2,
+      "count": 225
+     },
+     {
+      "body": "(M 1 0 (- 0 (* 0.5 (+ (- (+ (* #0 (+ 2 0.5)) (* 4 0.5)) (* 0 (* 4 0.5))) (* 2 0.5)))) 0)",
+      "arity": 1,
+      "count": 29
+     },
+     {
+      "body": "(T #1 (M 1 0 #0 0))",
+      "arity": 2,
+      "count": 384
+     }
+    ]
+   }
+  },
+  {
+   "domain": "dials",
+   "seed": 102106,
+   "gain_main": 0.7265728671034704,
+   "learned_gain_abs_main": 981730,
+   "recovery_l1_main": -0.023132582278223138,
+   "null_gain_abs_l1_main": -22709.95,
+   "recovery_l2c_main": 0.1966028337730333,
+   "null_gain_abs_l2c_main": 193010.9,
+   "recovery_l2f_main": 0.18334165198170577,
+   "null_gain_abs_l2f_main": 179992,
+   "gain_uniform": 0.7378648060619701,
+   "learned_gain_abs_uniform": 19670,
+   "recovery_l1_uniform": -0.005078800203355363,
+   "null_gain_abs_l1_uniform": -99.9,
+   "recovery_l2c_uniform": 0.20567107269954246,
+   "null_gain_abs_l2c_uniform": 4045.55,
+   "recovery_l2f_uniform": 0.1913065582104728,
+   "null_gain_abs_l2f_uniform": 3763,
+   "l2f_info": {
+    "n_candidates": 362,
+    "relax": {
+     "stage2": 1
+    },
+    "l2c_fallback_slots": 0,
+    "selected": [
+     {
+      "body": "(M #2 0 #1 #0)",
+      "arity": 3,
+      "count": 1974
+     },
+     {
+      "body": "(C (T (r_s (- (+ (* 5 (+ 2 0.5)) (* 4 0.5)) (* 0 (* 4 0.5))) #1) (M 1 0 0 0)) (T (r_s 1 #0) (M 1 0 7.75 0)))",
+      "arity": 2,
+      "count": 6
+     },
+     {
+      "body": "(T (r_s 1 #1) (M 1 0 (- 0 (* 0.5 (+ (- (+ (* #0 (+ 2 0.5)) (* 4 0.5)) (* 0 (* 4 0.5))) (* 2 0.5)))) 0))",
+      "arity": 2,
+      "count": 27
+     },
+     {
+      "body": "(T (T l (M 1 0 -0.5 0)) (M #0 0 0 0))",
+      "arity": 1,
+      "count": 220
+     },
+     {
+      "body": "(repeat (C (repeat c 1 (M 1.5 0 0 0)) (T (T (T l (M 1 0 -0.5 0)) (M 1 (/ pi 2) 0 0)) (M 1 0 (* 1 (* 0.5 (cos (/ pi 2)))) 0.5))) #1 (M 1 0 #0 0))",
+      "arity": 2,
+      "count": 11
+     },
+     {
+      "body": "(C (T c (M #2 0 0 0)) (T #1 (M #0 0 0 0)))",
+      "arity": 3,
+      "count": 72
+     },
+     {
+      "body": "(+ (* #1 (+ #0 0.5)) (* 4 0.5))",
+      "arity": 2,
+      "count": 217
+     },
+     {
+      "body": "(T (T (T l (M 1 0 -0.5 0)) (M #1 0 0 0)) (M 1 0 0 #0))",
+      "arity": 2,
+      "count": 220
+     },
+     {
+      "body": "(M 1 0 (- 0 (* 0.5 (+ (- (+ (* #0 (+ 2 0.5)) (* 4 0.5)) (* 0 (* 4 0.5))) (* 2 0.5)))) 0)",
+      "arity": 1,
+      "count": 27
+     },
+     {
+      "body": "(* #1 #0)",
+      "arity": 2,
+      "count": 416
+     }
+    ]
+   }
+  },
+  {
+   "domain": "dials",
+   "seed": 102107,
+   "gain_main": 0.7414664989118955,
+   "learned_gain_abs_main": 1159793,
+   "recovery_l1_main": -0.0181354345128829,
+   "null_gain_abs_l1_main": -21033.35,
+   "recovery_l2c_main": 0.18559005788101843,
+   "null_gain_abs_l2c_main": 215246.05000000002,
+   "recovery_l2f_main": 0.20909852016696082,
+   "null_gain_abs_l2f_main": 242511,
+   "gain_uniform": 0.750971628449281,
+   "learned_gain_abs_uniform": 23187,
+   "recovery_l1_uniform": -0.0039849915901151505,
+   "null_gain_abs_l1_uniform": -92.39999999999999,
+   "recovery_l2c_uniform": 0.1932268081252426,
+   "null_gain_abs_l2c_uniform": 4480.35,
+   "recovery_l2f_uniform": 0.21624185966274206,
+   "null_gain_abs_l2f_uniform": 5014,
+   "l2f_info": {
+    "n_candidates": 341,
+    "relax": {
+     "stage1": 1,
+     "stage2": 1
+    },
+    "l2c_fallback_slots": 0,
+    "selected": [
+     {
+      "body": "(M #2 0 #1 #0)",
+      "arity": 3,
+      "count": 1879
+     },
+     {
+      "body": "(T (T (T l (M 1 0 -0.5 0)) (M 1 (/ pi 2) 0 0)) (M 1 0 (* 1 (* 0.5 (cos (/ pi 2)))) 0.5))",
+      "arity": 0,
+      "count": 35
+     },
+     {
+      "body": "(T (r_s 1 #1) (M 1 0 (- 0 (* 0.5 (+ (- (+ (* #0 (+ 2 0.5)) (* 4 0.5)) (* 0 (* 4 0.5))) (* 2 0.5)))) 0))",
+      "arity": 2,
+      "count": 26
+     },
+     {
+      "body": "(- (+ (* 5 (+ 2 0.5)) (* 4 0.5)) (* #0 (* 4 0.5)))",
+      "arity": 1,
+      "count": 106
+     },
+     {
+      "body": "(T (T (T l (M 1 0 -0.5 0)) (M #2 (/ pi 4) 0 0)) (M 1 0 (* #1 (* 0.5 (cos (/ pi 4)))) (* #0 (* 0.5 (sin (/ pi 4))))))",
+      "arity": 3,
+      "count": 61
+     },
+     {
+      "body": "(repeat (C (repeat c 1 (M 1.5 0 0 0)) (T (T (T l (M 1 0 -0.5 0)) (M 1 (/ pi 2) 0 0)) (M 1 0 (* 1 (* 0.5 (cos (/ pi 2)))) 0.5))) #1 (M 1 0 #0 0))",
+      "arity": 2,
+      "count": 10
+     },
+     {
+      "body": "(T (T (T l (M 1 0 -0.5 0)) (M #1 0 0 0)) (M 1 0 0 #0))",
+      "arity": 2,
+      "count": 218
+     },
+     {
+      "body": "(C (T c (M #2 0 0 0)) (T #1 (M #0 0 0 0)))",
+      "arity": 3,
+      "count": 69
+     },
+     {
+      "body": "(T #2 (M 1 0 #1 #0))",
+      "arity": 3,
+      "count": 489
+     },
+     {
+      "body": "(T (T l (M 1 0 -0.5 0)) (M #0 0 0 0))",
+      "arity": 1,
+      "count": 218
+     }
+    ]
+   }
+  },
+  {
+   "domain": "dials",
+   "seed": 102108,
+   "gain_main": 0.7221779520769883,
+   "learned_gain_abs_main": 1038593,
+   "recovery_l1_main": -0.021180481670875887,
+   "null_gain_abs_l1_main": -21997.9,
+   "recovery_l2c_main": 0.24288874467669241,
+   "null_gain_abs_l2c_main": 252262.55000000002,
+   "recovery_l2f_main": 0.19178061088414808,
+   "null_gain_abs_l2f_main": 199182,
+   "gain_uniform": 0.7325933756166314,
+   "learned_gain_abs_uniform": 20791,
+   "recovery_l1_uniform": -0.004783319705641865,
+   "null_gain_abs_l1_uniform": -99.45,
+   "recovery_l2c_uniform": 0.25083449569525273,
+   "null_gain_abs_l2c_uniform": 5215.099999999999,
+   "recovery_l2f_uniform": 0.19994228271848397,
+   "null_gain_abs_l2f_uniform": 4157,
+   "l2f_info": {
+    "n_candidates": 351,
+    "relax": {},
+    "l2c_fallback_slots": 0,
+    "selected": [
+     {
+      "body": "(M #2 0 #1 #0)",
+      "arity": 3,
+      "count": 1956
+     },
+     {
+      "body": "(C (T (r_s (- (+ (* 5 (+ 2 0.5)) (* 4 0.5)) (* 0 (* 4 0.5))) #1) (M 1 0 0 0)) (T (r_s 1 #0) (M 1 0 7.75 0)))",
+      "arity": 2,
+      "count": 4
+     },
+     {
+      "body": "(T (r_s 1 #1) (M 1 0 (- 0 (* 0.5 (+ (- (+ (* #0 (+ 2 0.5)) (* 4 0.5)) (* 0 (* 4 0.5))) (* 2 0.5)))) 0))",
+      "arity": 2,
+      "count": 21
+     },
+     {
+      "body": "(T (T l (M 1 0 -0.5 0)) (M #0 0 0 0))",
+      "arity": 1,
+      "count": 214
+     },
+     {
+      "body": "(repeat (C (repeat c 1 (M 1.5 0 0 0)) (T (T (T l (M 1 0 -0.5 0)) (M 1 (/ pi 2) 0 0)) (M 1 0 (* 1 (* 0.5 (cos (/ pi 2)))) 0.5))) #1 (M 1 0 #0 0))",
+      "arity": 2,
+      "count": 12
+     },
+     {
+      "body": "(C (T c (M #2 0 0 0)) (T #1 (M #0 0 0 0)))",
+      "arity": 3,
+      "count": 74
+     },
+     {
+      "body": "(+ (* #1 (+ #0 0.5)) (* 4 0.5))",
+      "arity": 2,
+      "count": 189
+     },
+     {
+      "body": "(T (T (T l (M 1 0 -0.5 0)) (M #1 0 0 0)) (M 1 0 0 #0))",
+      "arity": 2,
+      "count": 214
+     },
+     {
+      "body": "(M 1 0 (- 0 (* 0.5 (+ (- (+ (* #0 (+ 2 0.5)) (* 4 0.5)) (* 0 (* 4 0.5))) (* 2 0.5)))) 0)",
+      "arity": 1,
+      "count": 21
+     },
+     {
+      "body": "(r_s (- (+ (* 5 (+ 2 0.5)) (* 4 0.5)) (* 0 (* 4 0.5))) #0)",
+      "arity": 1,
+      "count": 35
+     }
+    ]
+   }
+  },
+  {
+   "domain": "dials",
+   "seed": 102109,
+   "gain_main": 0.7332775156470193,
+   "learned_gain_abs_main": 1028190,
+   "recovery_l1_main": -0.02617862457327926,
+   "null_gain_abs_l1_main": -26916.600000000002,
+   "recovery_l2c_main": 0.21764022213793172,
+   "null_gain_abs_l2c_main": 223775.5,
+   "recovery_l2f_main": 0.13635417578463124,
+   "null_gain_abs_l2f_main": 140198,
+   "gain_uniform": 0.7449400028914269,
+   "learned_gain_abs_uniform": 20611,
+   "recovery_l1_uniform": -0.005162291980010674,
+   "null_gain_abs_l1_uniform": -106.39999999999999,
+   "recovery_l2c_uniform": 0.22690796176798797,
+   "null_gain_abs_l2c_uniform": 4676.8,
+   "recovery_l2f_uniform": 0.1443889185386444,
+   "null_gain_abs_l2f_uniform": 2976,
+   "l2f_info": {
+    "n_candidates": 361,
+    "relax": {
+     "stage2": 2
+    },
+    "l2c_fallback_slots": 0,
+    "selected": [
+     {
+      "body": "(M #2 0 #1 #0)",
+      "arity": 3,
+      "count": 1995
+     },
+     {
+      "body": "(T (T (T l (M 1 0 -0.5 0)) (M 1 (/ pi 2) 0 0)) (M 1 0 (* 1 (* 0.5 (cos (/ pi 2)))) 0.5))",
+      "arity": 0,
+      "count": 36
+     },
+     {
+      "body": "(C (T (r_s (- (+ (* 5 (+ 2 0.5)) (* 4 0.5)) (* 0 (* 4 0.5))) #1) (M 1 0 0 0)) (T (r_s 1 #0) (M 1 0 7.75 0)))",
+      "arity": 2,
+      "count": 9
+     },
+     {
+      "body": "(T (T l (M 1 0 -0.5 0)) (M #0 0 0 0))",
+      "arity": 1,
+      "count": 228
+     },
+     {
+      "body": "(* #2 (#1 #0 0.5))",
+      "arity": 3,
+      "count": 331
+     },
+     {
+      "body": "(T (T (T l (M 1 0 -0.5 0)) (M #1 0 0 0)) (M 1 0 0 #0))",
+      "arity": 2,
+      "count": 228
+     },
+     {
+      "body": "(repeat (C (repeat c 1 (M 1.5 0 0 0)) (T (T (T l (M 1 0 -0.5 0)) (M 1 (/ pi 2) 0 0)) (M 1 0 (* 1 (* 0.5 (cos (/ pi 2)))) 0.5))) #1 (M 1 0 #0 0))",
+      "arity": 2,
+      "count": 6
+     },
+     {
+      "body": "(C (T c (M #2 0 0 0)) (T #1 (M #0 0 0 0)))",
+      "arity": 3,
+      "count": 73
+     },
+     {
+      "body": "(T #2 (M 1 0 #1 #0))",
+      "arity": 3,
+      "count": 523
+     },
+     {
+      "body": "(T (r_s 1 #1) (M 1 0 (- 0 (* 0.5 (+ (- (+ (* #0 (+ 2 0.5)) (* 4 0.5)) (* 0 (* 4 0.5))) (* 2 0.5)))) 0))",
+      "arity": 2,
+      "count": 28
+     }
+    ]
+   }
+  },
+  {
+   "domain": "dials",
+   "seed": 102110,
+   "gain_main": 0.7202071610812073,
+   "learned_gain_abs_main": 1085659,
+   "recovery_l1_main": -0.019741281562626938,
+   "null_gain_abs_l1_main": -21432.3,
+   "recovery_l2c_main": 0.258002927254322,
+   "null_gain_abs_l2c_main": 280103.19999999995,
+   "recovery_l2f_main": 0.22235342773375433,
+   "null_gain_abs_l2f_main": 241400,
+   "gain_uniform": 0.7296652325894057,
+   "learned_gain_abs_uniform": 21709,
+   "recovery_l1_uniform": -0.004279331152978028,
+   "null_gain_abs_l1_uniform": -92.9,
+   "recovery_l2c_uniform": 0.2648970473075683,
+   "null_gain_abs_l2c_uniform": 5750.650000000001,
+   "recovery_l2f_uniform": 0.22935188170804735,
+   "null_gain_abs_l2f_uniform": 4979,
+   "l2f_info": {
+    "n_candidates": 343,
+    "relax": {},
+    "l2c_fallback_slots": 0,
+    "selected": [
+     {
+      "body": "(M #2 0 #1 #0)",
+      "arity": 3,
+      "count": 1934
+     },
+     {
+      "body": "(C (T (r_s (- (+ (* 5 (+ 2 0.5)) (* 4 0.5)) (* 0 (* 4 0.5))) #1) (M 1 0 0 0)) (T (r_s 1 #0) (M 1 0 7.75 0)))",
+      "arity": 2,
+      "count": 6
+     },
+     {
+      "body": "(T (r_s 1 #1) (M 1 0 (- 0 (* 0.5 (+ (- (+ (* #0 (+ 2 0.5)) (* 4 0.5)) (* 0 (* 4 0.5))) (* 2 0.5)))) 0))",
+      "arity": 2,
+      "count": 20
+     },
+     {
+      "body": "(T (T l (M 1 0 -0.5 0)) (M #0 0 0 0))",
+      "arity": 1,
+      "count": 219
+     },
+     {
+      "body": "(repeat (C (repeat c 1 (M 1.5 0 0 0)) (T (T (T l (M 1 0 -0.5 0)) (M 1 (/ pi 2) 0 0)) (M 1 0 (* 1 (* 0.5 (cos (/ pi 2)))) 0.5))) #1 (M 1 0 #0 0))",
+      "arity": 2,
+      "count": 7
+     },
+     {
+      "body": "(C (T c (M #2 0 0 0)) (T #1 (M #0 0 0 0)))",
+      "arity": 3,
+      "count": 69
+     },
+     {
+      "body": "(+ (* #1 (+ #0 0.5)) (* 4 0.5))",
+      "arity": 2,
+      "count": 172
+     },
+     {
+      "body": "(T (T (T l (M 1 0 -0.5 0)) (M #1 0 0 0)) (M 1 0 0 #0))",
+      "arity": 2,
+      "count": 219
+     },
+     {
+      "body": "(M 1 0 (- 0 (* 0.5 (+ (- (+ (* #0 (+ 2 0.5)) (* 4 0.5)) (* 0 (* 4 0.5))) (* 2 0.5)))) 0)",
+      "arity": 1,
+      "count": 20
+     },
+     {
+      "body": "(/ pi #0)",
+      "arity": 1,
+      "count": 385
+     }
+    ]
+   }
+  },
+  {
+   "domain": "dials",
+   "seed": 102111,
+   "gain_main": 0.7203146613959741,
+   "learned_gain_abs_main": 1094042,
+   "recovery_l1_main": -0.022350330243263057,
+   "null_gain_abs_l1_main": -24452.2,
+   "recovery_l2c_main": 0.2182216953279673,
+   "null_gain_abs_l2c_main": 238743.7,
+   "recovery_l2f_main": 0.1934157920811084,
+   "null_gain_abs_l2f_main": 211605,
+   "gain_uniform": 0.7303355794249116,
+   "learned_gain_abs_uniform": 21894,
+   "recovery_l1_uniform": -0.0048689138576779025,
+   "null_gain_abs_l1_uniform": -106.6,
+   "recovery_l2c_uniform": 0.2261395816205353,
+   "null_gain_abs_l2c_uniform": 4951.099999999999,
+   "recovery_l2f_uniform": 0.20064857951950307,
+   "null_gain_abs_l2f_uniform": 4393,
+   "l2f_info": {
+    "n_candidates": 335,
+    "relax": {
+     "stage2": 1
+    },
+    "l2c_fallback_slots": 0,
+    "selected": [
+     {
+      "body": "(M #2 0 #1 #0)",
+      "arity": 3,
+      "count": 1903
+     },
+     {
+      "body": "(C (T (r_s (- (+ (* 5 (+ 2 0.5)) (* 4 0.5)) (* 0 (* 4 0.5))) #1) (M 1 0 0 0)) (T (r_s 1 #0) (M 1 0 7.75 0)))",
+      "arity": 2,
+      "count": 8
+     },
+     {
+      "body": "(T (r_s 1 #1) (M 1 0 (- 0 (* 0.5 (+ (- (+ (* #0 (+ 2 0.5)) (* 4 0.5)) (* 0 (* 4 0.5))) (* 2 0.5)))) 0))",
+      "arity": 2,
+      "count": 26
+     },
+     {
+      "body": "(T (T l (M 1 0 -0.5 0)) (M #0 0 0 0))",
+      "arity": 1,
+      "count": 219
+     },
+     {
+      "body": "(repeat (C (repeat c 1 (M 1.5 0 0 0)) (T (T (T l (M 1 0 -0.5 0)) (M 1 (/ pi 2) 0 0)) (M 1 0 (* 1 (* 0.5 (cos (/ pi 2)))) 0.5))) #1 (M 1 0 #0 0))",
+      "arity": 2,
+      "count": 6
+     },
+     {
+      "body": "(C (T c (M #2 0 0 0)) (T #1 (M #0 0 0 0)))",
+      "arity": 3,
+      "count": 68
+     },
+     {
+      "body": "(+ (* #1 (+ #0 0.5)) (* 4 0.5))",
+      "arity": 2,
+      "count": 181
+     },
+     {
+      "body": "(M 1 0 (- 0 (* 0.5 (+ (- (+ (* #0 (+ 2 0.5)) (* 4 0.5)) (* 0 (* 4 0.5))) (* 2 0.5)))) 0)",
+      "arity": 1,
+      "count": 26
+     },
+     {
+      "body": "(T (T (T l (M 1 0 -0.5 0)) (M #1 0 0 0)) (M 1 0 0 #0))",
+      "arity": 2,
+      "count": 219
+     },
+     {
+      "body": "(T #1 (M 1 0 #0 0))",
+      "arity": 2,
+      "count": 363
+     }
+    ]
+   }
+  }
+ ],
+ "domains": {
+  "main": {
+   "nuts-bolts": {
+    "l1": -0.01622455884950925,
+    "l2c": 0.3709358839083245,
+    "l2f": 0.6491616716753341,
+    "ordering": true,
+    "gain_mean": 0.8995921104583229
+   },
+   "furniture": {
+    "l1": -0.0143763311414858,
+    "l2c": 0.18990830338893636,
+    "l2f": 0.3920348739648981,
+    "ordering": true,
+    "gain_mean": 0.7812994379619679
+   },
+   "wheels": {
+    "l1": -0.025127534901401922,
+    "l2c": 0.2690664117292397,
+    "l2f": 0.45479176645638836,
+    "ordering": true,
+    "gain_mean": 0.7367748917050633
+   },
+   "dials": {
+    "l1": -0.022235112476910072,
+    "l2c": 0.21660210205001357,
+    "l2f": 0.1833690417379902,
+    "ordering": false,
+    "gain_mean": 0.727960318951058
+   }
+  },
+  "uniform": {
+   "nuts-bolts": {
+    "l1": 0.06001794475191532,
+    "l2c": 0.37612018754380455,
+    "l2f": 0.6557568214225294,
+    "ordering": true,
+    "gain_mean": 0.9132128332434776
+   },
+   "furniture": {
+    "l1": -0.0033547456128101287,
+    "l2c": 0.19563220530962466,
+    "l2f": 0.3963940480069512,
+    "ordering": true,
+    "gain_mean": 0.7892555723493565
+   },
+   "wheels": {
+    "l1": -0.005158656995696706,
+    "l2c": 0.27784019362861434,
+    "l2f": 0.4588519580575943,
+    "ordering": true,
+    "gain_mean": 0.7484719336553922
+   },
+   "dials": {
+    "l1": -0.004829251466022766,
+    "l2c": 0.22493864313100434,
+    "l2f": 0.19101315158219442,
+    "ordering": false,
+    "gain_mean": 0.7385992617179395
+   }
+  }
+ },
+ "hier_main": {
+  "l1": -0.01949088434232676,
+  "l2c": 0.2616281752691285,
+  "l2f": 0.4198393384586527,
+  "n_ordering": 3
+ },
+ "hier_uniform": {
+  "l1": 0.01166882266934643,
+  "l2c": 0.26863280740326195,
+  "l2f": 0.4255039947673174,
+  "n_ordering": 3
+ },
+ "verdict": "ROBUST to cost model"
+}

@@ -1,0 +1,136 @@
+{
+ "iteration": 759,
+ "kind": "post-hoc diagnostic, stored data only, no rewrite",
+ "sources": [
+  "results/round31_749.json",
+  "results/round33_756b.json",
+  "data/corpora/cogsci_*.json (shape only)"
+ ],
+ "domains": {
+  "nuts-bolts": {
+   "seeds": 40,
+   "slots": 400,
+   "n_candidates_mean": 120.125,
+   "matched_rate": 1.0,
+   "fallback_rate": 0.0,
+   "relax_counts": {
+    "stage1": 6,
+    "stage2": 117
+   },
+   "relax_rate_of_slots": 0.3075,
+   "recovery_l2f_mean": 0.6401801317471116,
+   "gain_mean": 0.8985887943680829,
+   "abs_leaves_mean": 11.77,
+   "abs_depth_mean": 3.065,
+   "abs_arity_mean": 1.9175,
+   "abs_fnrefs_mean": 0.78,
+   "sel_leaves_mean": 16.9775,
+   "sel_depth_mean": 3.9225,
+   "sel_count_mean": 195.7175
+  },
+  "furniture": {
+   "seeds": 40,
+   "slots": 400,
+   "n_candidates_mean": 313.925,
+   "matched_rate": 1.0,
+   "fallback_rate": 0.0,
+   "relax_counts": {
+    "stage1": 42,
+    "stage2": 56
+   },
+   "relax_rate_of_slots": 0.245,
+   "recovery_l2f_mean": 0.3919894305880986,
+   "gain_mean": 0.7835360620827168,
+   "abs_leaves_mean": 18.7825,
+   "abs_depth_mean": 5.4425,
+   "abs_arity_mean": 2.78,
+   "abs_fnrefs_mean": 2.3075,
+   "sel_leaves_mean": 18.835,
+   "sel_depth_mean": 3.6275,
+   "sel_count_mean": 572.0725
+  },
+  "wheels": {
+   "seeds": 40,
+   "slots": 400,
+   "n_candidates_mean": 236.575,
+   "matched_rate": 1.0,
+   "fallback_rate": 0.0,
+   "relax_counts": {
+    "stage1": 61,
+    "stage2": 92
+   },
+   "relax_rate_of_slots": 0.3825,
+   "recovery_l2f_mean": 0.43895314912329636,
+   "gain_mean": 0.7365304711004297,
+   "abs_leaves_mean": 26.41,
+   "abs_depth_mean": 5.35,
+   "abs_arity_mean": 2.5,
+   "abs_fnrefs_mean": 1.735,
+   "sel_leaves_mean": 20.5375,
+   "sel_depth_mean": 3.4125,
+   "sel_count_mean": 410.74
+  },
+  "dials": {
+   "seeds": 40,
+   "slots": 400,
+   "n_candidates_mean": 351.925,
+   "matched_rate": 1.0,
+   "fallback_rate": 0.0,
+   "relax_counts": {
+    "stage1": 11,
+    "stage2": 52
+   },
+   "relax_rate_of_slots": 0.1575,
+   "recovery_l2f_mean": 0.1842058845720355,
+   "gain_mean": 0.7243189534854385,
+   "abs_leaves_mean": 23.0775,
+   "abs_depth_mean": 5.2825,
+   "abs_arity_mean": 2.03,
+   "abs_fnrefs_mean": 2.0175,
+   "sel_leaves_mean": 19.265,
+   "sel_depth_mean": 4.3675,
+   "sel_count_mean": 328.805
+  },
+  "bridge": {
+   "seeds": 6,
+   "slots": 60,
+   "n_candidates_mean": 4,
+   "matched_rate": 0.2,
+   "fallback_rate": 0.8,
+   "relax_counts": {
+    "stage1": 3,
+    "stage2": 3
+   },
+   "relax_rate_of_slots": 0.1,
+   "recovery_l2f_mean": -0.002566722252440689,
+   "gain_mean": 0.7601150861997994,
+   "abs_leaves_mean": 10.133333333333333,
+   "abs_depth_mean": 3.2666666666666666,
+   "abs_arity_mean": 1.7,
+   "abs_fnrefs_mean": 1.7666666666666666,
+   "sel_leaves_mean": 2,
+   "sel_depth_mean": 1,
+   "sel_count_mean": 3410.5
+  }
+ },
+ "corpus_top_level_heads": {
+  "nuts-bolts": {
+   "C": 250
+  },
+  "furniture": {
+   "C": 232,
+   "T": 18
+  },
+  "wheels": {
+   "C": 234,
+   "T": 16
+  },
+  "dials": {
+   "C": 203,
+   "T": 47
+  },
+  "bridge": {
+   "list-head(sequence)": 250
+  }
+ }
+}

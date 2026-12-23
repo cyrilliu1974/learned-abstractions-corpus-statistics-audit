@@ -1,0 +1,251 @@
+seed=4000 cond=C1_learned_learnphi rate=0.00
+seed=4000 cond=C2_learned_frozenphi rate=0.00
+seed=4000 cond=C3_learned_nophi rate=0.00
+seed=4000 cond=C4_randdict_learnphi rate=0.00
+seed=4000 cond=C5_human_humanphi rate=1.00
+seed=4001 cond=C1_learned_learnphi rate=0.00
+seed=4001 cond=C2_learned_frozenphi rate=0.00
+seed=4001 cond=C3_learned_nophi rate=0.00
+seed=4001 cond=C4_randdict_learnphi rate=0.00
+seed=4001 cond=C5_human_humanphi rate=1.00
+seed=4002 cond=C1_learned_learnphi rate=0.00
+seed=4002 cond=C2_learned_frozenphi rate=0.00
+seed=4002 cond=C3_learned_nophi rate=0.00
+seed=4002 cond=C4_randdict_learnphi rate=0.00
+seed=4002 cond=C5_human_humanphi rate=1.00
+seed=4003 cond=C1_learned_learnphi rate=0.00
+seed=4003 cond=C2_learned_frozenphi rate=0.00
+seed=4003 cond=C3_learned_nophi rate=0.00
+seed=4003 cond=C4_randdict_learnphi rate=0.00
+seed=4003 cond=C5_human_humanphi rate=1.00
+seed=4004 cond=C1_learned_learnphi rate=0.00
+seed=4004 cond=C2_learned_frozenphi rate=0.00
+seed=4004 cond=C3_learned_nophi rate=0.00
+seed=4004 cond=C4_randdict_learnphi rate=0.00
+seed=4004 cond=C5_human_humanphi rate=1.00
+seed=4005 cond=C1_learned_learnphi rate=0.00
+seed=4005 cond=C2_learned_frozenphi rate=0.00
+seed=4005 cond=C3_learned_nophi rate=0.00
+seed=4005 cond=C4_randdict_learnphi rate=0.00
+seed=4005 cond=C5_human_humanphi rate=1.00
+seed=4006 cond=C1_learned_learnphi rate=0.00
+seed=4006 cond=C2_learned_frozenphi rate=0.00
+seed=4006 cond=C3_learned_nophi rate=0.00
+seed=4006 cond=C4_randdict_learnphi rate=0.00
+seed=4006 cond=C5_human_humanphi rate=1.00
+seed=4007 cond=C1_learned_learnphi rate=0.00
+seed=4007 cond=C2_learned_frozenphi rate=0.00
+seed=4007 cond=C3_learned_nophi rate=0.00
+seed=4007 cond=C4_randdict_learnphi rate=0.00
+seed=4007 cond=C5_human_humanphi rate=1.00
+seed=4008 cond=C1_learned_learnphi rate=0.00
+seed=4008 cond=C2_learned_frozenphi rate=0.00
+seed=4008 cond=C3_learned_nophi rate=0.00
+seed=4008 cond=C4_randdict_learnphi rate=0.00
+seed=4008 cond=C5_human_humanphi rate=1.00
+seed=4009 cond=C1_learned_learnphi rate=0.00
+seed=4009 cond=C2_learned_frozenphi rate=0.00
+seed=4009 cond=C3_learned_nophi rate=0.00
+seed=4009 cond=C4_randdict_learnphi rate=0.00
+seed=4009 cond=C5_human_humanphi rate=0.80
+seed=4010 cond=C1_learned_learnphi rate=0.00
+seed=4010 cond=C2_learned_frozenphi rate=0.00
+seed=4010 cond=C3_learned_nophi rate=0.00
+seed=4010 cond=C4_randdict_learnphi rate=0.00
+seed=4010 cond=C5_human_humanphi rate=1.00
+seed=4011 cond=C1_learned_learnphi rate=0.00
+seed=4011 cond=C2_learned_frozenphi rate=0.00
+seed=4011 cond=C3_learned_nophi rate=0.00
+seed=4011 cond=C4_randdict_learnphi rate=0.00
+seed=4011 cond=C5_human_humanphi rate=1.00
+seed=4012 cond=C1_learned_learnphi rate=0.00
+seed=4012 cond=C2_learned_frozenphi rate=0.00
+seed=4012 cond=C3_learned_nophi rate=0.00
+seed=4012 cond=C4_randdict_learnphi rate=0.00
+seed=4012 cond=C5_human_humanphi rate=0.60
+seed=4013 cond=C1_learned_learnphi rate=0.20
+seed=4013 cond=C2_learned_frozenphi rate=0.00
+seed=4013 cond=C3_learned_nophi rate=0.00
+seed=4013 cond=C4_randdict_learnphi rate=0.00
+seed=4013 cond=C5_human_humanphi rate=1.00
+seed=4014 cond=C1_learned_learnphi rate=0.00
+seed=4014 cond=C2_learned_frozenphi rate=0.00
+seed=4014 cond=C3_learned_nophi rate=0.00
+seed=4014 cond=C4_randdict_learnphi rate=0.00
+seed=4014 cond=C5_human_humanphi rate=0.80
+seed=4015 cond=C1_learned_learnphi rate=0.00
+seed=4015 cond=C2_learned_frozenphi rate=0.00
+seed=4015 cond=C3_learned_nophi rate=0.00
+seed=4015 cond=C4_randdict_learnphi rate=0.00
+seed=4015 cond=C5_human_humanphi rate=1.00
+seed=4016 cond=C1_learned_learnphi rate=0.00
+seed=4016 cond=C2_learned_frozenphi rate=0.00
+seed=4016 cond=C3_learned_nophi rate=0.00
+seed=4016 cond=C4_randdict_learnphi rate=0.00
+seed=4016 cond=C5_human_humanphi rate=1.00
+seed=4017 cond=C1_learned_learnphi rate=0.00
+seed=4017 cond=C2_learned_frozenphi rate=0.00
+seed=4017 cond=C3_learned_nophi rate=0.00
+seed=4017 cond=C4_randdict_learnphi rate=0.00
+seed=4017 cond=C5_human_humanphi rate=1.00
+seed=4018 cond=C1_learned_learnphi rate=0.00
+seed=4018 cond=C2_learned_frozenphi rate=0.00
+seed=4018 cond=C3_learned_nophi rate=0.00
+seed=4018 cond=C4_randdict_learnphi rate=0.00
+seed=4018 cond=C5_human_humanphi rate=1.00
+seed=4019 cond=C1_learned_learnphi rate=0.00
+seed=4019 cond=C2_learned_frozenphi rate=0.00
+seed=4019 cond=C3_learned_nophi rate=0.00
+seed=4019 cond=C4_randdict_learnphi rate=0.00
+seed=4019 cond=C5_human_humanphi rate=1.00
+{
+ "E": 10000,
+ "seeds": [
+  4000,
+  4019
+ ],
+ "means": {
+  "C1_learned_learnphi": 0.01,
+  "C2_learned_frozenphi": 0.0,
+  "C3_learned_nophi": 0.0,
+  "C4_randdict_learnphi": 0.0,
+  "C5_human_humanphi": 0.96
+ },
+ "per_seed": {
+  "C1_learned_learnphi": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.2,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "C2_learned_frozenphi": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "C3_learned_nophi": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "C4_randdict_learnphi": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "C5_human_humanphi": [
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   0.8,
+   1.0,
+   1.0,
+   0.6,
+   1.0,
+   0.8,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ "invalid": {
+  "C1_learned_learnphi": 0.0,
+  "C2_learned_frozenphi": 0.0,
+  "C3_learned_nophi": 0.0,
+  "C4_randdict_learnphi": 0.0,
+  "C5_human_humanphi": 0.0
+ },
+ "C1_success_phi_hamming_to_std": [
+  16
+ ],
+ "diff_C1_C2_learned_frozenphi": {
+  "mean": 0.01,
+  "ci95": [
+   0.0,
+   0.030000000000000006
+  ]
+ },
+ "diff_C1_C3_learned_nophi": {
+  "mean": 0.01,
+  "ci95": [
+   0.0,
+   0.030000000000000006
+  ]
+ },
+ "verdict": "FAIL phi not learned"
+}

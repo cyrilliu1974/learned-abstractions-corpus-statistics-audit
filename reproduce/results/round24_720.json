@@ -1,0 +1,322 @@
+{
+ "cells": [
+  {
+   "task": "h3full",
+   "k": 5,
+   "budget": 2000,
+   "grammar_greedy_resid": 0.6153846153846153,
+   "chosen": "bias",
+   "formal": {
+    "grammar": 0,
+    "bias": 0.25,
+    "free": 0
+   },
+   "best": "bias",
+   "discriminative": true,
+   "hit": true
+  },
+  {
+   "task": "h3full",
+   "k": 5,
+   "budget": 4000,
+   "grammar_greedy_resid": 0.6153846153846153,
+   "chosen": "bias",
+   "formal": {
+    "grammar": 0,
+    "bias": 0.375,
+    "free": 0.125
+   },
+   "best": "bias",
+   "discriminative": true,
+   "hit": true
+  },
+  {
+   "task": "h3full",
+   "k": 5,
+   "budget": 8000,
+   "grammar_greedy_resid": 0.6153846153846153,
+   "chosen": "bias",
+   "formal": {
+    "grammar": 0,
+    "bias": 0.425,
+    "free": 0.25
+   },
+   "best": "bias",
+   "discriminative": true,
+   "hit": true
+  },
+  {
+   "task": "h4truncated",
+   "k": 7,
+   "budget": 2000,
+   "grammar_greedy_resid": 0.58,
+   "chosen": "bias",
+   "formal": {
+    "grammar": 0,
+    "bias": 0,
+    "free": 0
+   },
+   "best": "grammar",
+   "discriminative": false,
+   "hit": false
+  },
+  {
+   "task": "h4truncated",
+   "k": 7,
+   "budget": 4000,
+   "grammar_greedy_resid": 0.58,
+   "chosen": "bias",
+   "formal": {
+    "grammar": 0,
+    "bias": 0,
+    "free": 0
+   },
+   "best": "grammar",
+   "discriminative": false,
+   "hit": false
+  },
+  {
+   "task": "h4truncated",
+   "k": 7,
+   "budget": 8000,
+   "grammar_greedy_resid": 0.58,
+   "chosen": "bias",
+   "formal": {
+    "grammar": 0,
+    "bias": 0,
+    "free": 0
+   },
+   "best": "grammar",
+   "discriminative": false,
+   "hit": false
+  },
+  {
+   "task": "h4full_nozero",
+   "k": 9,
+   "budget": 2000,
+   "grammar_greedy_resid": 3.0,
+   "chosen": "bias",
+   "formal": {
+    "grammar": 0,
+    "bias": 0.325,
+    "free": 0.025
+   },
+   "best": "bias",
+   "discriminative": true,
+   "hit": true
+  },
+  {
+   "task": "h4full_nozero",
+   "k": 9,
+   "budget": 4000,
+   "grammar_greedy_resid": 3.0,
+   "chosen": "bias",
+   "formal": {
+    "grammar": 0,
+    "bias": 0.45,
+    "free": 0.025
+   },
+   "best": "bias",
+   "discriminative": true,
+   "hit": true
+  },
+  {
+   "task": "h4full_nozero",
+   "k": 9,
+   "budget": 8000,
+   "grammar_greedy_resid": 3.0,
+   "chosen": "bias",
+   "formal": {
+    "grammar": 0,
+    "bias": 0.6,
+    "free": 0.1
+   },
+   "best": "bias",
+   "discriminative": true,
+   "hit": true
+  },
+  {
+   "task": "h4negacyclic",
+   "k": 9,
+   "budget": 2000,
+   "grammar_greedy_resid": 1.7353269316658026e-29,
+   "chosen": "grammar",
+   "formal": {
+    "grammar": 0.975,
+    "bias": 0.275,
+    "free": 0
+   },
+   "best": "grammar",
+   "discriminative": true,
+   "hit": true
+  },
+  {
+   "task": "h4negacyclic",
+   "k": 9,
+   "budget": 4000,
+   "grammar_greedy_resid": 1.7353269316658026e-29,
+   "chosen": "grammar",
+   "formal": {
+    "grammar": 1,
+    "bias": 0.425,
+    "free": 0
+   },
+   "best": "grammar",
+   "discriminative": true,
+   "hit": true
+  },
+  {
+   "task": "h4negacyclic",
+   "k": 9,
+   "budget": 8000,
+   "grammar_greedy_resid": 1.7353269316658026e-29,
+   "chosen": "grammar",
+   "formal": {
+    "grammar": 1,
+    "bias": 0.675,
+    "free": 0
+   },
+   "best": "grammar",
+   "discriminative": true,
+   "hit": true
+  },
+  {
+   "task": "h3full_k6",
+   "k": 6,
+   "budget": 2000,
+   "grammar_greedy_resid": 3.883273946089588e-30,
+   "chosen": "grammar",
+   "formal": {
+    "grammar": 1,
+    "bias": 1,
+    "free": 1
+   },
+   "best": "grammar",
+   "discriminative": false,
+   "hit": true
+  },
+  {
+   "task": "h3full_k6",
+   "k": 6,
+   "budget": 4000,
+   "grammar_greedy_resid": 3.883273946089588e-30,
+   "chosen": "grammar",
+   "formal": {
+    "grammar": 1,
+    "bias": 1,
+    "free": 1
+   },
+   "best": "grammar",
+   "discriminative": false,
+   "hit": true
+  },
+  {
+   "task": "h3full_k6",
+   "k": 6,
+   "budget": 8000,
+   "grammar_greedy_resid": 3.883273946089588e-30,
+   "chosen": "grammar",
+   "formal": {
+    "grammar": 1,
+    "bias": 1,
+    "free": 1
+   },
+   "best": "grammar",
+   "discriminative": false,
+   "hit": true
+  },
+  {
+   "task": "h4cyclic",
+   "k": 5,
+   "budget": 2000,
+   "grammar_greedy_resid": 6.759243732821443e-30,
+   "chosen": "grammar",
+   "formal": {
+    "grammar": 1,
+    "bias": 0.45,
+    "free": 0
+   },
+   "best": "grammar",
+   "discriminative": true,
+   "hit": true
+  },
+  {
+   "task": "h4cyclic",
+   "k": 5,
+   "budget": 4000,
+   "grammar_greedy_resid": 6.759243732821443e-30,
+   "chosen": "grammar",
+   "formal": {
+    "grammar": 1,
+    "bias": 0.9,
+    "free": 0
+   },
+   "best": "grammar",
+   "discriminative": false,
+   "hit": true
+  },
+  {
+   "task": "h4cyclic",
+   "k": 5,
+   "budget": 8000,
+   "grammar_greedy_resid": 6.759243732821443e-30,
+   "chosen": "grammar",
+   "formal": {
+    "grammar": 1,
+    "bias": 1,
+    "free": 0.15
+   },
+   "best": "grammar",
+   "discriminative": false,
+   "hit": true
+  },
+  {
+   "task": "h4full",
+   "k": 9,
+   "budget": 2000,
+   "grammar_greedy_resid": 1.9115859683068406e-29,
+   "chosen": "grammar",
+   "formal": {
+    "grammar": 0.625,
+    "bias": 0.325,
+    "free": 0.025
+   },
+   "best": "grammar",
+   "discriminative": true,
+   "hit": true
+  },
+  {
+   "task": "h4full",
+   "k": 9,
+   "budget": 4000,
+   "grammar_greedy_resid": 1.9115859683068406e-29,
+   "chosen": "grammar",
+   "formal": {
+    "grammar": 0.85,
+    "bias": 0.45,
+    "free": 0.025
+   },
+   "best": "grammar",
+   "discriminative": true,
+   "hit": true
+  },
+  {
+   "task": "h4full",
+   "k": 9,
+   "budget": 8000,
+   "grammar_greedy_resid": 1.9115859683068406e-29,
+   "chosen": "grammar",
+   "formal": {
+    "grammar": 0.9,
+    "bias": 0.6,
+    "free": 0.1
+   },
+   "best": "grammar",
+   "discriminative": true,
+   "hit": true
+  }
+ ],
+ "n_discriminative": 13,
+ "n_hit_discriminative": 13,
+ "verdict": "PASS feature usage selector"
+}

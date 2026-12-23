@@ -1,0 +1,2 @@
+numpy
+stitch-core==0.1.29

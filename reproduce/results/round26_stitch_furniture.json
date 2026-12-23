@@ -1,0 +1,3687 @@
+{
+ "furniture": {
+  "corpus": "furniture",
+  "sha256": "aa13ceb23c21fbb0c1ab3a33819b54f5594e27fbc16c632a40519d82d022eeb7",
+  "n_programs": 250,
+  "learned_gain": {
+   "mean": 0.7827895840581546,
+   "ci95": [
+    0.7799686542788317,
+    0.7854736159207767
+   ],
+   "min": 0.7503223062189867,
+   "max": 0.7988373655037866
+  },
+  "spec1": {
+   "mean": 0.7937970485456414,
+   "ci95": [
+    0.7912366557366991,
+    0.7962787182479946
+   ],
+   "min": 0.765907947671091,
+   "max": 0.8090451187447012
+  },
+  "spec2": {
+   "mean": 0.784989363318736,
+   "ci95": [
+    0.778200918004133,
+    0.791150676244462
+   ],
+   "min": 0.7319981813812858,
+   "max": 0.8101094560976813
+  },
+  "spec3": {
+   "mean": 0.7939378231343138,
+   "ci95": [
+    0.791381219733375,
+    0.7965506430767902
+   ],
+   "min": 0.7650390650670241,
+   "max": 0.8101094560976813
+  },
+  "ladder_monotone_mean": false,
+  "collapse_fraction_L1_to_L2": 0.011095638668652617,
+  "per_seed": [
+   {
+    "seed": 91000,
+    "orig": 1697003,
+    "learned_total": 373893,
+    "learned_rewrite": 356430,
+    "learned_lib": 17463,
+    "n_abstractions": 10,
+    "abstractions": [
+     {
+      "name": "fn_0",
+      "arity": 3,
+      "body": "(T (#2 (M 1 0 0 #1)) (M 1 0 #0 0))"
+     },
+     {
+      "name": "fn_1",
+      "arity": 3,
+      "body": "(C (T (fn_0 0 0 (repeat (repeat (T (C (fn_0 0 0 (T (r_s #2 3))) #1) (M 1 0 0 -3)) 1 (M 1 0 0 0)) 1)) (M 1 0 0 0.75)) (fn_0 0 -2.25 (T (r_s #0 4.5))))"
+     },
+     {
+      "name": "fn_2",
+      "arity": 3,
+      "body": "(T #2 (M #1 0 0 #0))"
+     },
+     {
+      "name": "fn_3",
+      "arity": 3,
+      "body": "(fn_0 #2 0 (repeat (#1 (M 1 0 #0 0)) 1))"
+     },
+     {
+      "name": "fn_4",
+      "arity": 2,
+      "body": "(repeat (fn_2 #1 1 (fn_2 0 #0 (T (T l (M 1 0 -0.5 0)) (M 1 1.5708 0 0)))))"
+     },
+     {
+      "name": "fn_5",
+      "arity": 3,
+      "body": "(C (C (fn_0 0 -0.5 (T (r_s 20 1))) (T (C (fn_2 1 1 (fn_3 0 (repeat (fn_2 2 1 (C (fn_0 0 0 (T (r_s 8 4))) #2)) 1) 0)) (fn_0 0 3 (T (r_s 10 6)))) (M 1 0 #1 0))) (fn_2 -1 1 #0))"
+     },
+     {
+      "name": "fn_6",
+      "arity": 2,
+      "body": "(fn_3 #1 (repeat (fn_2 0 1 (fn_2 0 0.84375 #0)) 2))"
+     },
+     {
+      "name": "fn_7",
+      "arity": 3,
+      "body": "(C (C #2 (#1 (T (fn_2 0 #0 empt)))))"
+     },
+     {
+      "name": "fn_8",
+      "arity": 3,
+      "body": "(fn_0 #2 #1 (T (fn_2 0 #0 c)))"
+     },
+     {
+      "name": "fn_9",
+      "arity": 3,
+      "body": "(fn_0 #2 #1 (T (r_s #1 #0)))"
+     }
+    ],
+    "null1_panics": 0,
+    "null1_totals": [
+     1709012,
+     1708608,
+     1710022,
+     1716082,
+     1714062
+    ],
+    "null1_mean": 1711557.2,
+    "spec1": 0.7882509341468459,
+    "null2_panics": 0,
+    "null2_totals": [
+     1714466,
+     1714466,
+     1714466,
+     1714466,
+     1714466
+    ],
+    "null2_mean": 1714466,
+    "spec2": 0.7899650147937275,
+    "null3_panics": 0,
+    "null3_totals": [
+     1714466,
+     1714466,
+     1714466,
+     1714466,
+     1714466
+    ],
+    "null3_mean": 1714466,
+    "spec3": 0.7899650147937275,
+    "learned_gain": 0.7796745203161102
+   },
+   {
+    "seed": 91001,
+    "orig": 1733868,
+    "learned_total": 369348,
+    "learned_rewrite": 351885,
+    "learned_lib": 17463,
+    "n_abstractions": 10,
+    "abstractions": [
+     {
+      "name": "fn_0",
+      "arity": 3,
+      "body": "(T (#2 (M 1 0 0 #1)) (M 1 0 #0 0))"
+     },
+     {
+      "name": "fn_1",
+      "arity": 3,
+      "body": "(C (T (fn_0 0 0 (repeat (repeat (T (C (fn_0 0 0 (T (r_s #2 3))) #1) (M 1 0 0 -3)) 1 (M 1 0 0 0)) 1)) (M 1 0 0 0.75)) (fn_0 0 -2.25 (T (r_s #0 4.5))))"
+     },
+     {
+      "name": "fn_2",
+      "arity": 3,
+      "body": "(T #2 (M #1 0 0 #0))"
+     },
+     {
+      "name": "fn_3",
+      "arity": 3,
+      "body": "(fn_0 #2 0 (repeat (#1 (M 1 0 #0 0)) 1))"
+     },
+     {
+      "name": "fn_4",
+      "arity": 2,
+      "body": "(repeat (fn_2 #1 1 (fn_2 0 #0 (T (T l (M 1 0 -0.5 0)) (M 1 1.5708 0 0)))))"
+     },
+     {
+      "name": "fn_5",
+      "arity": 3,
+      "body": "(C (C (fn_0 0 -0.5 (T (r_s 20 1))) (T (C (fn_2 1 1 (fn_3 0 (repeat (fn_2 2 1 (C (fn_0 0 0 (T (r_s 8 4))) #2)) 1) 0)) (fn_0 0 3 (T (r_s 10 6)))) (M 1 0 #1 0))) (fn_2 -1 1 #0))"
+     },
+     {
+      "name": "fn_6",
+      "arity": 2,
+      "body": "(fn_3 #1 (repeat (fn_2 0 1 (fn_2 0 0.84375 #0)) 2))"
+     },
+     {
+      "name": "fn_7",
+      "arity": 3,
+      "body": "(C (C #2 (#1 (T (fn_2 0 #0 empt)))))"
+     },
+     {
+      "name": "fn_8",
+      "arity": 3,
+      "body": "(fn_0 #2 #1 (T (r_s #1 #0)))"
+     },
+     {
+      "name": "fn_9",
+      "arity": 3,
+      "body": "(fn_0 #2 #1 (T (fn_2 0 #0 c)))"
+     }
+    ],
+    "null1_panics": 0,
+    "null1_totals": [
+     1758603,
+     1751432,
+     1753957,
+     1754866,
+     1744665
+    ],
+    "null1_mean": 1752704.6,
+    "spec1": 0.7978442418915397,
+    "null2_panics": 0,
+    "null2_totals": [
+     1751331,
+     1751331,
+     1751331,
+     1751331,
+     1751331
+    ],
+    "null2_mean": 1751331,
+    "spec2": 0.7970520247216051,
+    "null3_panics": 0,
+    "null3_totals": [
+     1751331,
+     1751331,
+     1751331,
+     1751331,
+     1751331
+    ],
+    "null3_mean": 1751331,
+    "spec3": 0.7970520247216051,
+    "learned_gain": 0.7869803237616705
+   },
+   {
+    "seed": 91002,
+    "orig": 1747503,
+    "learned_total": 389851,
+    "learned_rewrite": 368752,
+    "learned_lib": 21099,
+    "n_abstractions": 10,
+    "abstractions": [
+     {
+      "name": "fn_0",
+      "arity": 3,
+      "body": "(T (#2 (M 1 0 0 #1)) (M 1 0 #0 0))"
+     },
+     {
+      "name": "fn_1",
+      "arity": 3,
+      "body": "(C (T (fn_0 0 0 (repeat (repeat (T (C (fn_0 0 0 (T (r_s #2 3))) #1) (M 1 0 0 -3)) 1 (M 1 0 0 0)) 1)) (M 1 0 0 0.75)) (fn_0 0 -2.25 (T (r_s #0 4.5))))"
+     },
+     {
+      "name": "fn_2",
+      "arity": 3,
+      "body": "(T #2 (M #1 0 0 #0))"
+     },
+     {
+      "name": "fn_3",
+      "arity": 3,
+      "body": "(fn_0 #2 0 (repeat (#1 (M 1 0 #0 0)) 1))"
+     },
+     {
+      "name": "fn_4",
+      "arity": 2,
+      "body": "(repeat (fn_2 #1 1 (fn_2 0 #0 (T (T l (M 1 0 -0.5 0)) (M 1 1.5708 0 0)))))"
+     },
+     {
+      "name": "fn_5",
+      "arity": 2,
+      "body": "(fn_3 #1 (repeat (fn_2 0 1 (fn_2 0 0.84375 #0)) 2))"
+     },
+     {
+      "name": "fn_6",
+      "arity": 3,
+      "body": "(C (C (fn_0 0 -0.5 (T (r_s 20 1))) (T (C (fn_2 1 1 (fn_3 0 (repeat (fn_2 2 1 (C (fn_0 0 0 (T (r_s 8 4))) #2)) 1) 0)) (fn_0 0 3 (T (r_s 10 6)))) (M 1 0 #1 0))) (fn_2 -1 1 #0))"
+     },
+     {
+      "name": "fn_7",
+      "arity": 2,
+      "body": "(C (C (C (C (C (fn_0 -7.125 0.75 (T (r_s 0.75 1.5))) (fn_0 -6 0.75 (T (fn_2 0 1.5 c)))) (fn_0 0.75 0.75 (T (fn_2 0 12 empt)))) (fn_0 7.125 0.75 (T (r_s 0.75 1.5)))) (fn_1 15 #1 13.5)) (fn_2 -4.5 1 #0))"
+     },
+     {
+      "name": "fn_8",
+      "arity": 3,
+      "body": "(C (C #2 (#1 (T (fn_2 0 #0 empt)))))"
+     },
+     {
+      "name": "fn_9",
+      "arity": 3,
+      "body": "(fn_0 #2 #1 (T (fn_2 0 #0 c)))"
+     }
+    ],
+    "null1_panics": 0,
+    "null1_totals": [
+     1762845,
+     1765471,
+     1767289,
+     1771127,
+     1763754
+    ],
+    "null1_mean": 1766097.2,
+    "spec1": 0.7875501215162435,
+    "null2_panics": 0,
+    "null2_totals": [
+     1768602,
+     1768602,
+     1768602,
+     1768602,
+     1768602
+    ],
+    "null2_mean": 1768602,
+    "spec2": 0.7889834810011771,
+    "null3_panics": 0,
+    "null3_totals": [
+     1768602,
+     1768602,
+     1768602,
+     1768602,
+     1768602
+    ],
+    "null3_mean": 1768602,
+    "spec3": 0.7889834810011771,
+    "learned_gain": 0.7769096819862398
+   },
+   {
+    "seed": 91003,
+    "orig": 1746493,
+    "learned_total": 373085,
+    "learned_rewrite": 353198,
+    "learned_lib": 19887,
+    "n_abstractions": 10,
+    "abstractions": [
+     {
+      "name": "fn_0",
+      "arity": 3,
+      "body": "(T (#2 (M 1 0 0 #1)) (M 1 0 #0 0))"
+     },
+     {
+      "name": "fn_1",
+      "arity": 3,
+      "body": "(C (T (fn_0 0 0 (repeat (repeat (T (C (fn_0 0 0 (T (r_s #2 3))) #1) (M 1 0 0 -3)) 1 (M 1 0 0 0)) 1)) (M 1 0 0 0.75)) (fn_0 0 -2.25 (T (r_s #0 4.5))))"
+     },
+     {
+      "name": "fn_2",
+      "arity": 3,
+      "body": "(T #2 (M #1 0 0 #0))"
+     },
+     {
+      "name": "fn_3",
+      "arity": 3,
+      "body": "(fn_0 #2 0 (repeat (#1 (M 1 0 #0 0)) 1))"
+     },
+     {
+      "name": "fn_4",
+      "arity": 2,
+      "body": "(repeat (fn_2 #1 1 (fn_2 0 #0 (T (T l (M 1 0 -0.5 0)) (M 1 1.5708 0 0)))))"
+     },
+     {
+      "name": "fn_5",
+      "arity": 3,
+      "body": "(C (C #2 (fn_1 15 (fn_3 5.625 (repeat (fn_2 0 1 (fn_2 0 0.84375 #1)) 2) -2.8125) 13.5)) (fn_2 -4.5 1 #0))"
+     },
+     {
+      "name": "fn_6",
+      "arity": 3,
+      "body": "(C (C (fn_0 0 -0.5 (T (r_s 20 1))) (T (C (fn_2 1 1 (fn_3 0 (repeat (fn_2 2 1 (C (fn_0 0 0 (T (r_s 8 4))) #2)) 1) 0)) (fn_0 0 3 (T (r_s 10 6)))) (M 1 0 #1 0))) (fn_2 -1 1 #0))"
+     },
+     {
+      "name": "fn_7",
+      "arity": 3,
+      "body": "(C (C #2 (fn_1 16.5 (fn_3 6.375 (repeat (fn_2 0 1 (fn_2 0 0.84375 #1)) 2) -3.1875) 15)) (fn_2 -4.5 1 #0))"
+     },
+     {
+      "name": "fn_8",
+      "arity": 3,
+      "body": "(fn_0 #2 #1 (T (r_s #1 #0)))"
+     },
+     {
+      "name": "fn_9",
+      "arity": 3,
+      "body": "(C #2 (#1 (T (fn_2 0 #0 empt))))"
+     }
+    ],
+    "null1_panics": 0,
+    "null1_totals": [
+     1769612,
+     1763047,
+     1772844,
+     1760825,
+     1763855
+    ],
+    "null1_mean": 1766036.6,
+    "spec1": 0.7975706744888185,
+    "null2_panics": 0,
+    "null2_totals": [
+     1766380,
+     1766380,
+     1766380,
+     1766380,
+     1766380
+    ],
+    "null2_mean": 1766380,
+    "spec2": 0.7977672970919437,
+    "null3_panics": 0,
+    "null3_totals": [
+     1766380,
+     1766380,
+     1766380,
+     1766380,
+     1766380
+    ],
+    "null3_mean": 1766380,
+    "spec3": 0.7977672970919437,
+    "learned_gain": 0.7863804779062956
+   },
+   {
+    "seed": 91004,
+    "orig": 1752856,
+    "learned_total": 369045,
+    "learned_rewrite": 351582,
+    "learned_lib": 17463,
+    "n_abstractions": 10,
+    "abstractions": [
+     {
+      "name": "fn_0",
+      "arity": 3,
+      "body": "(T (#2 (M 1 0 0 #1)) (M 1 0 #0 0))"
+     },
+     {
+      "name": "fn_1",
+      "arity": 3,
+      "body": "(C (T (fn_0 0 0 (repeat (repeat (T (C (fn_0 0 0 (T (r_s #2 3))) #1) (M 1 0 0 -3)) 1 (M 1 0 0 0)) 1)) (M 1 0 0 0.75)) (fn_0 0 -2.25 (T (r_s #0 4.5))))"
+     },
+     {
+      "name": "fn_2",
+      "arity": 3,
+      "body": "(T #2 (M #1 0 0 #0))"
+     },
+     {
+      "name": "fn_3",
+      "arity": 3,
+      "body": "(fn_0 #2 0 (repeat (#1 (M 1 0 #0 0)) 1))"
+     },
+     {
+      "name": "fn_4",
+      "arity": 2,
+      "body": "(repeat (fn_2 #1 1 (fn_2 0 #0 (T (T l (M 1 0 -0.5 0)) (M 1 1.5708 0 0)))))"
+     },
+     {
+      "name": "fn_5",
+      "arity": 2,
+      "body": "(fn_3 #1 (repeat (fn_2 0 1 (fn_2 0 0.84375 #0)) 2))"
+     },
+     {
+      "name": "fn_6",
+      "arity": 3,
+      "body": "(C (C (fn_0 0 -0.5 (T (r_s 20 1))) (T (C (fn_2 1 1 (fn_3 0 (repeat (fn_2 2 1 (C (fn_0 0 0 (T (r_s 8 4))) #2)) 1) 0)) (fn_0 0 3 (T (r_s 10 6)))) (M 1 0 #1 0))) (fn_2 -1 1 #0))"
+     },
+     {
+      "name": "fn_7",
+      "arity": 3,
+      "body": "(C (C #2 (#1 (T (fn_2 0 #0 empt)))))"
+     },
+     {
+      "name": "fn_8",
+      "arity": 3,
+      "body": "(fn_0 #2 #1 (T (fn_2 0 #0 c)))"
+     },
+     {
+      "name": "fn_9",
+      "arity": 3,
+      "body": "(fn_0 #2 #1 (T (r_s #1 #0)))"
+     }
+    ],
+    "null1_panics": 0,
+    "null1_totals": [
+     1773551,
+     1771026,
+     1766279,
+     1769612,
+     1770622
+    ],
+    "null1_mean": 1770218,
+    "spec1": 0.7993657208578457,
+    "null2_panics": 0,
+    "null2_totals": [
+     1770319,
+     1770319,
+     1770319,
+     1770319,
+     1770319
+    ],
+    "null2_mean": 1770319,
+    "spec2": 0.7994233411073128,
+    "null3_panics": 0,
+    "null3_totals": [
+     1770319,
+     1770319,
+     1770319,
+     1770319,
+     1770319
+    ],
+    "null3_mean": 1770319,
+    "spec3": 0.7994233411073128,
+    "learned_gain": 0.7894607429246898
+   },
+   {
+    "seed": 91005,
+    "orig": 1771541,
+    "learned_total": 382680,
+    "learned_rewrite": 361682,
+    "learned_lib": 20998,
+    "n_abstractions": 10,
+    "abstractions": [
+     {
+      "name": "fn_0",
+      "arity": 3,
+      "body": "(T (#2 (M 1 0 0 #1)) (M 1 0 #0 0))"
+     },
+     {
+      "name": "fn_1",
+      "arity": 3,
+      "body": "(C (T (fn_0 0 0 (repeat (repeat (T (C (fn_0 0 0 (T (r_s #2 3))) #1) (M 1 0 0 -3)) 1 (M 1 0 0 0)) 1)) (M 1 0 0 0.75)) (fn_0 0 -2.25 (T (r_s #0 4.5))))"
+     },
+     {
+      "name": "fn_2",
+      "arity": 3,
+      "body": "(T #2 (M #1 0 0 #0))"
+     },
+     {
+      "name": "fn_3",
+      "arity": 3,
+      "body": "(fn_0 #2 0 (repeat (#1 (M 1 0 #0 0)) 1))"
+     },
+     {
+      "name": "fn_4",
+      "arity": 2,
+      "body": "(repeat (fn_2 #1 1 (fn_2 0 #0 (T (T l (M 1 0 -0.5 0)) (M 1 1.5708 0 0)))))"
+     },
+     {
+      "name": "fn_5",
+      "arity": 3,
+      "body": "(C (C (fn_0 0 -0.5 (T (r_s 20 1))) (T (C (fn_2 1 1 (fn_3 0 (repeat (fn_2 2 1 (C (fn_0 0 0 (T (r_s 8 4))) #2)) 1) 0)) (fn_0 0 3 (T (r_s 10 6)))) (M 1 0 #1 0))) (fn_2 -1 1 #0))"
+     },
+     {
+      "name": "fn_6",
+      "arity": 2,
+      "body": "(fn_3 #1 (repeat (fn_2 0 1 (fn_2 0 0.84375 #0)) 2))"
+     },
+     {
+      "name": "fn_7",
+      "arity": 2,
+      "body": "(C (C (C (C (C (fn_0 -7.125 0.75 (T (r_s 0.75 1.5))) (fn_0 -6 0.75 (T (fn_2 0 1.5 c)))) (fn_0 0.75 0.75 (T (fn_2 0 12 empt)))) (fn_0 7.125 0.75 (T (r_s 0.75 1.5)))) (fn_1 15 #1 13.5)) (fn_2 -4.5 1 #0))"
+     },
+     {
+      "name": "fn_8",
+      "arity": 3,
+      "body": "(C (C #2 (#1 (T (fn_2 0 #0 empt)))))"
+     },
+     {
+      "name": "fn_9",
+      "arity": 3,
+      "body": "(fn_0 #2 #1 (T (r_s #1 #0)))"
+     }
+    ],
+    "null1_panics": 0,
+    "null1_totals": [
+     1798599,
+     1788499,
+     1799003,
+     1794155,
+     1791933
+    ],
+    "null1_mean": 1794437.8,
+    "spec1": 0.7969094703424872,
+    "null2_panics": 0,
+    "null2_totals": [
+     1792539,
+     1792539,
+     1792539,
+     1792539,
+     1792539
+    ],
+    "null2_mean": 1792539,
+    "spec2": 0.7958376351436405,
+    "null3_panics": 0,
+    "null3_totals": [
+     1792539,
+     1792539,
+     1792539,
+     1792539,
+     1792539
+    ],
+    "null3_mean": 1792539,
+    "spec3": 0.7958376351436405,
+    "learned_gain": 0.7839846777466624
+   },
+   {
+    "seed": 91006,
+    "orig": 1754573,
+    "learned_total": 374903,
+    "learned_rewrite": 355016,
+    "learned_lib": 19887,
+    "n_abstractions": 10,
+    "abstractions": [
+     {
+      "name": "fn_0",
+      "arity": 3,
+      "body": "(T (#2 (M 1 0 0 #1)) (M 1 0 #0 0))"
+     },
+     {
+      "name": "fn_1",
+      "arity": 3,
+      "body": "(C (T (fn_0 0 0 (repeat (repeat (T (C (fn_0 0 0 (T (r_s #2 3))) #1) (M 1 0 0 -3)) 1 (M 1 0 0 0)) 1)) (M 1 0 0 0.75)) (fn_0 0 -2.25 (T (r_s #0 4.5))))"
+     },
+     {
+      "name": "fn_2",
+      "arity": 3,
+      "body": "(T #2 (M #1 0 0 #0))"
+     },
+     {
+      "name": "fn_3",
+      "arity": 3,
+      "body": "(fn_0 #2 0 (repeat (#1 (M 1 0 #0 0)) 1))"
+     },
+     {
+      "name": "fn_4",
+      "arity": 2,
+      "body": "(repeat (fn_2 #1 1 (fn_2 0 #0 (T (T l (M 1 0 -0.5 0)) (M 1 1.5708 0 0)))))"
+     },
+     {
+      "name": "fn_5",
+      "arity": 3,
+      "body": "(C (C (fn_0 0 -0.5 (T (r_s 20 1))) (T (C (fn_2 1 1 (fn_3 0 (repeat (fn_2 2 1 (C (fn_0 0 0 (T (r_s 8 4))) #2)) 1) 0)) (fn_0 0 3 (T (r_s 10 6)))) (M 1 0 #1 0))) (fn_2 -1 1 #0))"
+     },
+     {
+      "name": "fn_6",
+      "arity": 3,
+      "body": "(C (C #2 (fn_1 16.5 (fn_3 6.375 (repeat (fn_2 0 1 (fn_2 0 0.84375 #1)) 2) -3.1875) 15)) (fn_2 -4.5 1 #0))"
+     },
+     {
+      "name": "fn_7",
+      "arity": 3,
+      "body": "(C (C #2 (fn_1 15 (fn_3 5.625 (repeat (fn_2 0 1 (fn_2 0 0.84375 #1)) 2) -2.8125) 13.5)) (fn_2 -4.5 1 #0))"
+     },
+     {
+      "name": "fn_8",
+      "arity": 3,
+      "body": "(fn_0 #2 #1 (T (r_s #1 #0)))"
+     },
+     {
+      "name": "fn_9",
+      "arity": 3,
+      "body": "(fn_0 #2 0.75 (T (fn_2 0 #1 #0)))"
+     }
+    ],
+    "null1_panics": 0,
+    "null1_totals": [
+     1781025,
+     1773854,
+     1775975,
+     1776076,
+     1762845
+    ],
+    "null1_mean": 1773955,
+    "spec1": 0.7973746318904942,
+    "null2_panics": 0,
+    "null2_totals": [
+     1774460,
+     1324202,
+     1774460,
+     1774460,
+     1774460
+    ],
+    "null2_mean": 1684408.4,
+    "spec2": 0.746338510851358,
+    "null3_panics": 0,
+    "null3_totals": [
+     1774460,
+     1774460,
+     1774460,
+     1774460,
+     1774460
+    ],
+    "null3_mean": 1774460,
+    "spec3": 0.7976624512060769,
+    "learned_gain": 0.7863280695645037
+   },
+   {
+    "seed": 91007,
+    "orig": 1768915,
+    "learned_total": 412879,
+    "learned_rewrite": 389356,
+    "learned_lib": 23523,
+    "n_abstractions": 10,
+    "abstractions": [
+     {
+      "name": "fn_0",
+      "arity": 3,
+      "body": "(T (#2 (M 1 0 0 #1)) (M 1 0 #0 0))"
+     },
+     {
+      "name": "fn_1",
+      "arity": 3,
+      "body": "(C (T (fn_0 0 0 (repeat (repeat (T (C (fn_0 0 0 (T (r_s #2 3))) #1) (M 1 0 0 -3)) 1 (M 1 0 0 0)) 1)) (M 1 0 0 0.75)) (fn_0 0 -2.25 (T (r_s #0 4.5))))"
+     },
+     {
+      "name": "fn_2",
+      "arity": 3,
+      "body": "(T #2 (M #1 0 0 #0))"
+     },
+     {
+      "name": "fn_3",
+      "arity": 3,
+      "body": "(fn_0 #2 0 (repeat (#1 (M 1 0 #0 0)) 1))"
+     },
+     {
+      "name": "fn_4",
+      "arity": 2,
+      "body": "(repeat (fn_2 #1 1 (fn_2 0 #0 (T (T l (M 1 0 -0.5 0)) (M 1 1.5708 0 0)))))"
+     },
+     {
+      "name": "fn_5",
+      "arity": 3,
+      "body": "(C (C (fn_0 0 -0.5 (T (r_s 20 1))) (T (C (fn_2 1 1 (fn_3 0 (repeat (fn_2 2 1 (C (fn_0 0 0 (T (r_s 8 4))) #2)) 1) 0)) (fn_0 0 3 (T (r_s 10 6)))) (M 1 0 #1 0))) (fn_2 -1 1 #0))"
+     },
+     {
+      "name": "fn_6",
+      "arity": 2,
+      "body": "(fn_3 #1 (repeat (fn_2 0 1 (fn_2 0 0.84375 #0)) 2))"
+     },
+     {
+      "name": "fn_7",
+      "arity": 2,
+      "body": "(C (C (C (C (C (fn_0 -7.125 0.75 (T (r_s 0.75 1.5))) (fn_0 -6 0.75 (T (fn_2 0 1.5 c)))) (fn_0 0.75 0.75 (T (fn_2 0 12 empt)))) (fn_0 7.125 0.75 (T (r_s 0.75 1.5)))) (fn_1 15 #1 13.5)) (fn_2 -4.5 1 #0))"
+     },
+     {
+      "name": "fn_8",
+      "arity": 3,
+      "body": "(fn_3 #2 (repeat (fn_2 0 1 (C (fn_2 0 1.125 (fn_2 0 0.75 (repeat (T l (M 1 0 -0.5 1.20711)) 8 (M 1 0.785398 0 0)))) (fn_2 0 0.84375 #1))) #0))"
+     },
+     {
+      "name": "fn_9",
+      "arity": 3,
+      "body": "(C (C #2 (#1 (T (fn_2 0 #0 empt)))))"
+     }
+    ],
+    "null1_panics": 0,
+    "null1_totals": [
+     1794963,
+     1782944,
+     1794862,
+     1791428,
+     1794357
+    ],
+    "null1_mean": 1791710.8,
+    "spec1": 0.7794788330699892,
+    "null2_panics": 0,
+    "null2_totals": [
+     1792438,
+     1792438,
+     1792438,
+     1792438,
+     1792438
+    ],
+    "null2_mean": 1792438,
+    "spec2": 0.7798899325292623,
+    "null3_panics": 0,
+    "null3_totals": [
+     1792438,
+     1792438,
+     1792438,
+     1792438,
+     1792438
+    ],
+    "null3_mean": 1792438,
+    "spec3": 0.7798899325292623,
+    "learned_gain": 0.7665919504328925
+   },
+   {
+    "seed": 91008,
+    "orig": 1735989,
+    "learned_total": 375711,
+    "learned_rewrite": 358248,
+    "learned_lib": 17463,
+    "n_abstractions": 10,
+    "abstractions": [
+     {
+      "name": "fn_0",
+      "arity": 3,
+      "body": "(T (#2 (M 1 0 0 #1)) (M 1 0 #0 0))"
+     },
+     {
+      "name": "fn_1",
+      "arity": 3,
+      "body": "(C (T (fn_0 0 0 (repeat (repeat (T (C (fn_0 0 0 (T (r_s #2 3))) #1) (M 1 0 0 -3)) 1 (M 1 0 0 0)) 1)) (M 1 0 0 0.75)) (fn_0 0 -2.25 (T (r_s #0 4.5))))"
+     },
+     {
+      "name": "fn_2",
+      "arity": 3,
+      "body": "(T #2 (M #1 0 0 #0))"
+     },
+     {
+      "name": "fn_3",
+      "arity": 3,
+      "body": "(fn_0 #2 0 (repeat (#1 (M 1 0 #0 0)) 1))"
+     },
+     {
+      "name": "fn_4",
+      "arity": 2,
+      "body": "(repeat (fn_2 #1 1 (fn_2 0 #0 (T (T l (M 1 0 -0.5 0)) (M 1 1.5708 0 0)))))"
+     },
+     {
+      "name": "fn_5",
+      "arity": 2,
+      "body": "(fn_3 #1 (repeat (fn_2 0 1 (fn_2 0 0.84375 #0)) 2))"
+     },
+     {
+      "name": "fn_6",
+      "arity": 3,
+      "body": "(C (C (fn_0 0 -0.5 (T (r_s 20 1))) (T (C (fn_2 1 1 (fn_3 0 (repeat (fn_2 2 1 (C (fn_0 0 0 (T (r_s 8 4))) #2)) 1) 0)) (fn_0 0 3 (T (r_s 10 6)))) (M 1 0 #1 0))) (fn_2 -1 1 #0))"
+     },
+     {
+      "name": "fn_7",
+      "arity": 3,
+      "body": "(C (C #2 (#1 (T (fn_2 0 #0 empt)))))"
+     },
+     {
+      "name": "fn_8",
+      "arity": 3,
+      "body": "(fn_0 #2 #1 (T (r_s #1 #0)))"
+     },
+     {
+      "name": "fn_9",
+      "arity": 3,
+      "body": "(fn_0 #2 #1 (T (fn_2 0 #0 c)))"
+     }
+    ],
+    "null1_panics": 0,
+    "null1_totals": [
+     1756280,
+     1757088,
+     1761835,
+     1749917,
+     1757492
+    ],
+    "null1_mean": 1756522.4,
+    "spec1": 0.7954033118873448,
+    "null2_panics": 0,
+    "null2_totals": [
+     1753452,
+     1753452,
+     1753452,
+     1753452,
+     1753452
+    ],
+    "null2_mean": 1753452,
+    "spec2": 0.793634637085834,
+    "null3_panics": 0,
+    "null3_totals": [
+     1753452,
+     1753452,
+     1753452,
+     1753452,
+     1753452
+    ],
+    "null3_mean": 1753452,
+    "spec3": 0.793634637085834,
+    "learned_gain": 0.7835752415481896
+   },
+   {
+    "seed": 91009,
+    "orig": 1675086,
+    "learned_total": 368338,
+    "learned_rewrite": 350875,
+    "learned_lib": 17463,
+    "n_abstractions": 10,
+    "abstractions": [
+     {
+      "name": "fn_0",
+      "arity": 3,
+      "body": "(T (#2 (M 1 0 0 #1)) (M 1 0 #0 0))"
+     },
+     {
+      "name": "fn_1",
+      "arity": 3,
+      "body": "(C (T (fn_0 0 0 (repeat (repeat (T (C (fn_0 0 0 (T (r_s #2 3))) #1) (M 1 0 0 -3)) 1 (M 1 0 0 0)) 1)) (M 1 0 0 0.75)) (fn_0 0 -2.25 (T (r_s #0 4.5))))"
+     },
+     {
+      "name": "fn_2",
+      "arity": 3,
+      "body": "(T #2 (M #1 0 0 #0))"
+     },
+     {
+      "name": "fn_3",
+      "arity": 3,
+      "body": "(fn_0 #2 0 (repeat (#1 (M 1 0 #0 0)) 1))"
+     },
+     {
+      "name": "fn_4",
+      "arity": 2,
+      "body": "(repeat (fn_2 #1 1 (fn_2 0 #0 (T (T l (M 1 0 -0.5 0)) (M 1 1.5708 0 0)))))"
+     },
+     {
+      "name": "fn_5",
+      "arity": 2,
+      "body": "(fn_3 #1 (repeat (fn_2 0 1 (fn_2 0 0.84375 #0)) 2))"
+     },
+     {
+      "name": "fn_6",
+      "arity": 3,
+      "body": "(C (C (fn_0 0 -0.5 (T (r_s 20 1))) (T (C (fn_2 1 1 (fn_3 0 (repeat (fn_2 2 1 (C (fn_0 0 0 (T (r_s 8 4))) #2)) 1) 0)) (fn_0 0 3 (T (r_s 10 6)))) (M 1 0 #1 0))) (fn_2 -1 1 #0))"
+     },
+     {
+      "name": "fn_7",
+      "arity": 3,
+      "body": "(C (C #2 (#1 (T (fn_2 0 #0 empt)))))"
+     },
+     {
+      "name": "fn_8",
+      "arity": 3,
+      "body": "(fn_0 #2 #1 (T (r_s #1 #0)))"
+     },
+     {
+      "name": "fn_9",
+      "arity": 3,
+      "body": "(fn_0 #2 #1 (T (fn_2 0 #0 c)))"
+     }
+    ],
+    "null1_panics": 0,
+    "null1_totals": [
+     1689115,
+     1691640,
+     1689216,
+     1687499,
+     1695074
+    ],
+    "null1_mean": 1690508.8,
+    "spec1": 0.789315175459648,
+    "null2_panics": 0,
+    "null2_totals": [
+     1692549,
+     1692549,
+     1692549,
+     1692549,
+     1692549
+    ],
+    "null2_mean": 1692549,
+    "spec2": 0.790533142775953,
+    "null3_panics": 0,
+    "null3_totals": [
+     1692549,
+     1692549,
+     1692549,
+     1692549,
+     1692549
+    ],
+    "null3_mean": 1692549,
+    "spec3": 0.790533142775953,
+    "learned_gain": 0.7801080063948955
+   },
+   {
+    "seed": 91010,
+    "orig": 1712052,
+    "learned_total": 385407,
+    "learned_rewrite": 361480,
+    "learned_lib": 23927,
+    "n_abstractions": 10,
+    "abstractions": [
+     {
+      "name": "fn_0",
+      "arity": 3,
+      "body": "(T (#2 (M 1 0 0 #1)) (M 1 0 #0 0))"
+     },
+     {
+      "name": "fn_1",
+      "arity": 3,
+      "body": "(C (T (fn_0 0 0 (repeat (repeat (T (C (fn_0 0 0 (T (r_s #2 3))) #1) (M 1 0 0 -3)) 1 (M 1 0 0 0)) 1)) (M 1 0 0 0.75)) (fn_0 0 -2.25 (T (r_s #0 4.5))))"
+     },
+     {
+      "name": "fn_2",
+      "arity": 3,
+      "body": "(T #2 (M #1 0 0 #0))"
+     },
+     {
+      "name": "fn_3",
+      "arity": 3,
+      "body": "(fn_0 #2 0 (repeat (#1 (M 1 0 #0 0)) 1))"
+     },
+     {
+      "name": "fn_4",
+      "arity": 2,
+      "body": "(repeat (fn_2 #1 1 (fn_2 0 #0 (T (T l (M 1 0 -0.5 0)) (M 1 1.5708 0 0)))))"
+     },
+     {
+      "name": "fn_5",
+      "arity": 3,
+      "body": "(C (C #2 (fn_1 16.5 (fn_3 6.375 (repeat (fn_2 0 1 (fn_2 0 0.84375 #1)) 2) -3.1875) 15)) (fn_2 -4.5 1 #0))"
+     },
+     {
+      "name": "fn_6",
+      "arity": 2,
+      "body": "(C (C (C (C (C (fn_0 -7.125 0.75 (T (r_s 0.75 1.5))) (fn_0 -6 0.75 (T (fn_2 0 1.5 c)))) (fn_0 0.75 0.75 (T (fn_2 0 12 empt)))) (fn_0 7.125 0.75 (T (r_s 0.75 1.5)))) (fn_1 15 #1 13.5)) (fn_2 -4.5 1 #0))"
+     },
+     {
+      "name": "fn_7",
+      "arity": 3,
+      "body": "(C (C (fn_0 0 -0.5 (T (r_s 20 1))) (T (C (fn_2 1 1 (fn_3 0 (repeat (fn_2 2 1 (C (fn_0 0 0 (T (r_s 8 4))) #2)) 1) 0)) (fn_0 0 3 (T (r_s 10 6)))) (M 1 0 #1 0))) (fn_2 -1 1 #0))"
+     },
+     {
+      "name": "fn_8",
+      "arity": 3,
+      "body": "(C (C (C (fn_0 #2 1.5 (T (r_s 1.5 3))) (fn_0 #1 1.5 (T (fn_2 0 3 c)))) (fn_0 1.5 1.5 (T (fn_2 0 #0 empt)))))"
+     },
+     {
+      "name": "fn_9",
+      "arity": 3,
+      "body": "(fn_3 #2 (repeat (fn_2 #1 1 #0) 2))"
+     }
+    ],
+    "null1_panics": 0,
+    "null1_totals": [
+     1738504,
+     1739110,
+     1730525,
+     1740524,
+     1742544
+    ],
+    "null1_mean": 1738241.4,
+    "spec1": 0.7901830084600233,
+    "null2_panics": 0,
+    "null2_totals": [
+     1735979,
+     1735979,
+     1735979,
+     1735979,
+     1299962
+    ],
+    "null2_mean": 1648775.6,
+    "spec2": 0.7379265349416958,
+    "null3_panics": 0,
+    "null3_totals": [
+     1735979,
+     1735979,
+     1735979,
+     1735979,
+     1735979
+    ],
+    "null3_mean": 1735979,
+    "spec3": 0.7888615532705783,
+    "learned_gain": 0.7748859263620498
+   },
+   {
+    "seed": 91011,
+    "orig": 1651957,
+    "learned_total": 367934,
+    "learned_rewrite": 346128,
+    "learned_lib": 21806,
+    "n_abstractions": 10,
+    "abstractions": [
+     {
+      "name": "fn_0",
+      "arity": 3,
+      "body": "(T (#2 (M 1 0 0 #1)) (M 1 0 #0 0))"
+     },
+     {
+      "name": "fn_1",
+      "arity": 3,
+      "body": "(C (T (fn_0 0 0 (repeat (repeat (T (C (fn_0 0 0 (T (r_s #2 3))) #1) (M 1 0 0 -3)) 1 (M 1 0 0 0)) 1)) (M 1 0 0 0.75)) (fn_0 0 -2.25 (T (r_s #0 4.5))))"
+     },
+     {
+      "name": "fn_2",
+      "arity": 3,
+      "body": "(T #2 (M #1 0 0 #0))"
+     },
+     {
+      "name": "fn_3",
+      "arity": 3,
+      "body": "(fn_0 #2 0 (repeat (#1 (M 1 0 #0 0)) 1))"
+     },
+     {
+      "name": "fn_4",
+      "arity": 2,
+      "body": "(repeat (fn_2 #1 1 (fn_2 0 #0 (T (T l (M 1 0 -0.5 0)) (M 1 1.5708 0 0)))))"
+     },
+     {
+      "name": "fn_5",
+      "arity": 3,
+      "body": "(C (C (fn_0 0 -0.5 (T (r_s 20 1))) (T (C (fn_2 1 1 (fn_3 0 (repeat (fn_2 2 1 (C (fn_0 0 0 (T (r_s 8 4))) #2)) 1) 0)) (fn_0 0 3 (T (r_s 10 6)))) (M 1 0 #1 0))) (fn_2 -1 1 #0))"
+     },
+     {
+      "name": "fn_6",
+      "arity": 3,
+      "body": "(C (C #2 (fn_1 16.5 (fn_3 6.375 (repeat (fn_2 0 1 (fn_2 0 0.84375 #1)) 2) -3.1875) 15)) (fn_2 -4.5 1 #0))"
+     },
+     {
+      "name": "fn_7",
+      "arity": 3,
+      "body": "(C (C #2 (fn_1 15 (fn_3 5.625 (repeat (fn_2 0 1 (fn_2 0 0.84375 #1)) 2) -2.8125) 13.5)) (fn_2 -4.5 1 #0))"
+     },
+     {
+      "name": "fn_8",
+      "arity": 3,
+      "body": "(C (C (C (fn_0 #2 0.75 (T (r_s 0.75 1.5))) (fn_0 #1 0.75 (T (fn_2 0 1.5 c)))) (fn_0 0.75 0.75 (T (fn_2 0 #0 empt)))))"
+     },
+     {
+      "name": "fn_9",
+      "arity": 3,
+      "body": "(fn_0 #2 1.5 (T (fn_2 0 #1 #0)))"
+     }
+    ],
+    "null1_panics": 0,
+    "null1_totals": [
+     1670329,
+     1680934,
+     1673763,
+     1671440,
+     1673561
+    ],
+    "null1_mean": 1674005.4,
+    "spec1": 0.7906207001756098,
+    "null2_panics": 0,
+    "null2_totals": [
+     1673763,
+     1673763,
+     1673763,
+     1673763,
+     1673763
+    ],
+    "null2_mean": 1673763,
+    "spec2": 0.7904739651213681,
+    "null3_panics": 0,
+    "null3_totals": [
+     1673763,
+     1673763,
+     1673763,
+     1673763,
+     1673763
+    ],
+    "null3_mean": 1673763,
+    "spec3": 0.7904739651213681,
+    "learned_gain": 0.7772738636659429
+   },
+   {
+    "seed": 91012,
+    "orig": 1805578,
+    "learned_total": 405405,
+    "learned_rewrite": 380266,
+    "learned_lib": 25139,
+    "n_abstractions": 10,
+    "abstractions": [
+     {
+      "name": "fn_0",
+      "arity": 3,
+      "body": "(T (#2 (M 1 0 0 #1)) (M 1 0 #0 0))"
+     },
+     {
+      "name": "fn_1",
+      "arity": 3,
+      "body": "(C (T (fn_0 0 0 (repeat (repeat (T (C (fn_0 0 0 (T (r_s #2 3))) #1) (M 1 0 0 -3)) 1 (M 1 0 0 0)) 1)) (M 1 0 0 0.75)) (fn_0 0 -2.25 (T (r_s #0 4.5))))"
+     },
+     {
+      "name": "fn_2",
+      "arity": 3,
+      "body": "(T #2 (M #1 0 0 #0))"
+     },
+     {
+      "name": "fn_3",
+      "arity": 3,
+      "body": "(fn_0 #2 0 (repeat (#1 (M 1 0 #0 0)) 1))"
+     },
+     {
+      "name": "fn_4",
+      "arity": 2,
+      "body": "(repeat (fn_2 #1 1 (fn_2 0 #0 (T (T l (M 1 0 -0.5 0)) (M 1 1.5708 0 0)))))"
+     },
+     {
+      "name": "fn_5",
+      "arity": 3,
+      "body": "(C (C (fn_0 0 -0.5 (T (r_s 20 1))) (T (C (fn_2 1 1 (fn_3 0 (repeat (fn_2 2 1 (C (fn_0 0 0 (T (r_s 8 4))) #2)) 1) 0)) (fn_0 0 3 (T (r_s 10 6)))) (M 1 0 #1 0))) (fn_2 -1 1 #0))"
+     },
+     {
+      "name": "fn_6",
+      "arity": 2,
+      "body": "(fn_3 #1 (repeat (fn_2 0 1 (fn_2 0 0.84375 #0)) 2))"
+     },
+     {
+      "name": "fn_7",
+      "arity": 3,
+      "body": "(C (C (C (fn_0 #2 0.75 (T (r_s 0.75 1.5))) (fn_0 0 0.75 (T (fn_2 0 #1 empt)))) (fn_0 #0 0.75 (T (r_s 0.75 1.5)))))"
+     },
+     {
+      "name": "fn_8",
+      "arity": 2,
+      "body": "(C (C (C (C (C (fn_0 -7.125 0.75 (T (r_s 0.75 1.5))) (fn_0 -6 0.75 (T (fn_2 0 1.5 c)))) (fn_0 0.75 0.75 (T (fn_2 0 12 empt)))) (fn_0 7.125 0.75 (T (r_s 0.75 1.5)))) (fn_1 15 #1 13.5)) (fn_2 -4.5 1 #0))"
+     },
+     {
+      "name": "fn_9",
+      "arity": 3,
+      "body": "(fn_3 #2 (repeat (fn_2 0 1 (C (fn_2 0 1.125 (fn_2 0 0.75 (repeat (T l (M 1 0 -0.5 1.20711)) 8 (M 1 0.785398 0 0)))) (fn_2 0 0.84375 #1))) #0))"
+     }
+    ],
+    "null1_panics": 0,
+    "null1_totals": [
+     1836070,
+     1826879,
+     1833444,
+     1827586,
+     1840413
+    ],
+    "null1_mean": 1832878.4,
+    "spec1": 0.790590824655595,
+    "null2_panics": 0,
+    "null2_totals": [
+     1830717,
+     1830717,
+     1830717,
+     1830717,
+     1830717
+    ],
+    "null2_mean": 1830717,
+    "spec2": 0.7893937564591504,
+    "null3_panics": 0,
+    "null3_totals": [
+     1830717,
+     1830717,
+     1830717,
+     1830717,
+     1830717
+    ],
+    "null3_mean": 1830717,
+    "spec3": 0.7893937564591504,
+    "learned_gain": 0.7754707910707818
+   },
+   {
+    "seed": 91013,
+    "orig": 1862441,
+    "learned_total": 376822,
+    "learned_rewrite": 359359,
+    "learned_lib": 17463,
+    "n_abstractions": 10,
+    "abstractions": [
+     {
+      "name": "fn_0",
+      "arity": 3,
+      "body": "(T (#2 (M 1 0 0 #1)) (M 1 0 #0 0))"
+     },
+     {
+      "name": "fn_1",
+      "arity": 3,
+      "body": "(C (T (fn_0 0 0 (repeat (repeat (T (C (fn_0 0 0 (T (r_s #2 3))) #1) (M 1 0 0 -3)) 1 (M 1 0 0 0)) 1)) (M 1 0 0 0.75)) (fn_0 0 -2.25 (T (r_s #0 4.5))))"
+     },
+     {
+      "name": "fn_2",
+      "arity": 3,
+      "body": "(T #2 (M #1 0 0 #0))"
+     },
+     {
+      "name": "fn_3",
+      "arity": 3,
+      "body": "(fn_0 #2 0 (repeat (#1 (M 1 0 #0 0)) 1))"
+     },
+     {
+      "name": "fn_4",
+      "arity": 2,
+      "body": "(repeat (fn_2 #1 1 (fn_2 0 #0 (T (T l (M 1 0 -0.5 0)) (M 1 1.5708 0 0)))))"
+     },
+     {
+      "name": "fn_5",
+      "arity": 3,
+      "body": "(C (C (fn_0 0 -0.5 (T (r_s 20 1))) (T (C (fn_2 1 1 (fn_3 0 (repeat (fn_2 2 1 (C (fn_0 0 0 (T (r_s 8 4))) #2)) 1) 0)) (fn_0 0 3 (T (r_s 10 6)))) (M 1 0 #1 0))) (fn_2 -1 1 #0))"
+     },
+     {
+      "name": "fn_6",
+      "arity": 2,
+      "body": "(fn_3 #1 (repeat (fn_2 0 1 (fn_2 0 0.84375 #0)) 2))"
+     },
+     {
+      "name": "fn_7",
+      "arity": 3,
+      "body": "(C (C #2 (#1 (T (fn_2 0 #0 empt)))))"
+     },
+     {
+      "name": "fn_8",
+      "arity": 3,
+      "body": "(fn_0 #2 #1 (T (r_s #1 #0)))"
+     },
+     {
+      "name": "fn_9",
+      "arity": 3,
+      "body": "(fn_0 #2 #1 (T (fn_2 0 #0 c)))"
+     }
+    ],
+    "null1_panics": 0,
+    "null1_totals": [
+     1883237,
+     1879601,
+     1885156,
+     1883742,
+     1886368
+    ],
+    "null1_mean": 1883620.8,
+    "spec1": 0.8090451187447012,
+    "null2_panics": 0,
+    "null2_totals": [
+     1879904,
+     1879904,
+     1879904,
+     1879904,
+     1879904
+    ],
+    "null2_mean": 1879904,
+    "spec2": 0.8070494582110253,
+    "null3_panics": 0,
+    "null3_totals": [
+     1879904,
+     1879904,
+     1879904,
+     1879904,
+     1879904
+    ],
+    "null3_mean": 1879904,
+    "spec3": 0.8070494582110253,
+    "learned_gain": 0.7976730538041205
+   },
+   {
+    "seed": 91014,
+    "orig": 1713466,
+    "learned_total": 373691,
+    "learned_rewrite": 352592,
+    "learned_lib": 21099,
+    "n_abstractions": 10,
+    "abstractions": [
+     {
+      "name": "fn_0",
+      "arity": 3,
+      "body": "(T (#2 (M 1 0 0 #1)) (M 1 0 #0 0))"
+     },
+     {
+      "name": "fn_1",
+      "arity": 3,
+      "body": "(C (T (fn_0 0 0 (repeat (repeat (T (C (fn_0 0 0 (T (r_s #2 3))) #1) (M 1 0 0 -3)) 1 (M 1 0 0 0)) 1)) (M 1 0 0 0.75)) (fn_0 0 -2.25 (T (r_s #0 4.5))))"
+     },
+     {
+      "name": "fn_2",
+      "arity": 3,
+      "body": "(T #2 (M #1 0 0 #0))"
+     },
+     {
+      "name": "fn_3",
+      "arity": 3,
+      "body": "(fn_0 #2 0 (repeat (#1 (M 1 0 #0 0)) 1))"
+     },
+     {
+      "name": "fn_4",
+      "arity": 2,
+      "body": "(repeat (fn_2 #1 1 (fn_2 0 #0 (T (T l (M 1 0 -0.5 0)) (M 1 1.5708 0 0)))))"
+     },
+     {
+      "name": "fn_5",
+      "arity": 3,
+      "body": "(C (C (fn_0 0 -0.5 (T (r_s 20 1))) (T (C (fn_2 1 1 (fn_3 0 (repeat (fn_2 2 1 (C (fn_0 0 0 (T (r_s 8 4))) #2)) 1) 0)) (fn_0 0 3 (T (r_s 10 6)))) (M 1 0 #1 0))) (fn_2 -1 1 #0))"
+     },
+     {
+      "name": "fn_6",
+      "arity": 2,
+      "body": "(fn_3 #1 (repeat (fn_2 0 1 (fn_2 0 0.84375 #0)) 2))"
+     },
+     {
+      "name": "fn_7",
+      "arity": 2,
+      "body": "(C (C (C (C (C (fn_0 -7.125 0.75 (T (r_s 0.75 1.5))) (fn_0 -6 0.75 (T (fn_2 0 1.5 c)))) (fn_0 0.75 0.75 (T (fn_2 0 12 empt)))) (fn_0 7.125 0.75 (T (r_s 0.75 1.5)))) (fn_1 15 #1 13.5)) (fn_2 -4.5 1 #0))"
+     },
+     {
+      "name": "fn_8",
+      "arity": 3,
+      "body": "(C (C #2 (#1 (T (fn_2 0 #0 empt)))))"
+     },
+     {
+      "name": "fn_9",
+      "arity": 3,
+      "body": "(fn_0 #2 #1 (T (fn_2 0 #0 c)))"
+     }
+    ],
+    "null1_panics": 0,
+    "null1_totals": [
+     1740726,
+     1746887,
+     1736686,
+     1728808,
+     1737696
+    ],
+    "null1_mean": 1738160.6,
+    "spec1": 0.7963213743371623,
+    "null2_panics": 0,
+    "null2_totals": [
+     1734565,
+     1734565,
+     1734565,
+     1734565,
+     1734565
+    ],
+    "null2_mean": 1734565,
+    "spec2": 0.7942229376013297,
+    "null3_panics": 0,
+    "null3_totals": [
+     1734565,
+     1734565,
+     1734565,
+     1734565,
+     1734565
+    ],
+    "null3_mean": 1734565,
+    "spec3": 0.7942229376013297,
+    "learned_gain": 0.7819092996301065
+   },
+   {
+    "seed": 91015,
+    "orig": 1729020,
+    "learned_total": 370964,
+    "learned_rewrite": 353501,
+    "learned_lib": 17463,
+    "n_abstractions": 10,
+    "abstractions": [
+     {
+      "name": "fn_0",
+      "arity": 3,
+      "body": "(T (#2 (M 1 0 0 #1)) (M 1 0 #0 0))"
+     },
+     {
+      "name": "fn_1",
+      "arity": 3,
+      "body": "(C (T (fn_0 0 0 (repeat (repeat (T (C (fn_0 0 0 (T (r_s #2 3))) #1) (M 1 0 0 -3)) 1 (M 1 0 0 0)) 1)) (M 1 0 0 0.75)) (fn_0 0 -2.25 (T (r_s #0 4.5))))"
+     },
+     {
+      "name": "fn_2",
+      "arity": 3,
+      "body": "(T #2 (M #1 0 0 #0))"
+     },
+     {
+      "name": "fn_3",
+      "arity": 3,
+      "body": "(fn_0 #2 0 (repeat (#1 (M 1 0 #0 0)) 1))"
+     },
+     {
+      "name": "fn_4",
+      "arity": 2,
+      "body": "(repeat (fn_2 #1 1 (fn_2 0 #0 (T (T l (M 1 0 -0.5 0)) (M 1 1.5708 0 0)))))"
+     },
+     {
+      "name": "fn_5",
+      "arity": 2,
+      "body": "(fn_3 #1 (repeat (fn_2 0 1 (fn_2 0 0.84375 #0)) 2))"
+     },
+     {
+      "name": "fn_6",
+      "arity": 3,
+      "body": "(C (C (fn_0 0 -0.5 (T (r_s 20 1))) (T (C (fn_2 1 1 (fn_3 0 (repeat (fn_2 2 1 (C (fn_0 0 0 (T (r_s 8 4))) #2)) 1) 0)) (fn_0 0 3 (T (r_s 10 6)))) (M 1 0 #1 0))) (fn_2 -1 1 #0))"
+     },
+     {
+      "name": "fn_7",
+      "arity": 3,
+      "body": "(C (C #2 (#1 (T (fn_2 0 #0 empt)))))"
+     },
+     {
+      "name": "fn_8",
+      "arity": 3,
+      "body": "(fn_0 #2 #1 (T (fn_2 0 #0 c)))"
+     },
+     {
+      "name": "fn_9",
+      "arity": 3,
+      "body": "(fn_0 #2 #1 (T (r_s #1 #0)))"
+     }
+    ],
+    "null1_panics": 0,
+    "null1_totals": [
+     1757896,
+     1743150,
+     1753856,
+     1739716,
+     1746786
+    ],
+    "null1_mean": 1748280.8,
+    "spec1": 0.7965881250650658,
+    "null2_panics": 0,
+    "null2_totals": [
+     1746483,
+     1746483,
+     1746483,
+     1746483,
+     1746483
+    ],
+    "null2_mean": 1746483,
+    "spec2": 0.7955483453054332,
+    "null3_panics": 0,
+    "null3_totals": [
+     1746483,
+     1746483,
+     1746483,
+     1746483,
+     1746483
+    ],
+    "null3_mean": 1746483,
+    "spec3": 0.7955483453054332,
+    "learned_gain": 0.7854484042983887
+   },
+   {
+    "seed": 91016,
+    "orig": 1727101,
+    "learned_total": 394295,
+    "learned_rewrite": 373196,
+    "learned_lib": 21099,
+    "n_abstractions": 10,
+    "abstractions": [
+     {
+      "name": "fn_0",
+      "arity": 3,
+      "body": "(T (#2 (M 1 0 0 #1)) (M 1 0 #0 0))"
+     },
+     {
+      "name": "fn_1",
+      "arity": 3,
+      "body": "(C (T (fn_0 0 0 (repeat (repeat (T (C (fn_0 0 0 (T (r_s #2 3))) #1) (M 1 0 0 -3)) 1 (M 1 0 0 0)) 1)) (M 1 0 0 0.75)) (fn_0 0 -2.25 (T (r_s #0 4.5))))"
+     },
+     {
+      "name": "fn_2",
+      "arity": 3,
+      "body": "(T #2 (M #1 0 0 #0))"
+     },
+     {
+      "name": "fn_3",
+      "arity": 3,
+      "body": "(fn_0 #2 0 (repeat (#1 (M 1 0 #0 0)) 1))"
+     },
+     {
+      "name": "fn_4",
+      "arity": 2,
+      "body": "(repeat (fn_2 #1 1 (fn_2 0 #0 (T (T l (M 1 0 -0.5 0)) (M 1 1.5708 0 0)))))"
+     },
+     {
+      "name": "fn_5",
+      "arity": 2,
+      "body": "(fn_3 #1 (repeat (fn_2 0 1 (fn_2 0 0.84375 #0)) 2))"
+     },
+     {
+      "name": "fn_6",
+      "arity": 3,
+      "body": "(C (C (fn_0 0 -0.5 (T (r_s 20 1))) (T (C (fn_2 1 1 (fn_3 0 (repeat (fn_2 2 1 (C (fn_0 0 0 (T (r_s 8 4))) #2)) 1) 0)) (fn_0 0 3 (T (r_s 10 6)))) (M 1 0 #1 0))) (fn_2 -1 1 #0))"
+     },
+     {
+      "name": "fn_7",
+      "arity": 2,
+      "body": "(C (C (C (C (C (fn_0 -7.125 0.75 (T (r_s 0.75 1.5))) (fn_0 -6 0.75 (T (fn_2 0 1.5 c)))) (fn_0 0.75 0.75 (T (fn_2 0 12 empt)))) (fn_0 7.125 0.75 (T (r_s 0.75 1.5)))) (fn_1 15 #1 13.5)) (fn_2 -4.5 1 #0))"
+     },
+     {
+      "name": "fn_8",
+      "arity": 3,
+      "body": "(C (C #2 (#1 (T (fn_2 0 #0 empt)))))"
+     },
+     {
+      "name": "fn_9",
+      "arity": 3,
+      "body": "(fn_0 #2 #1 (T (fn_2 0 #0 c)))"
+     }
+    ],
+    "null1_panics": 0,
+    "null1_totals": [
+     1750725,
+     1753755,
+     1750220,
+     1743857,
+     1739009
+    ],
+    "null1_mean": 1747513.2,
+    "spec1": 0.7835200141740407,
+    "null2_panics": 0,
+    "null2_totals": [
+     1748200,
+     1748200,
+     1748200,
+     1748200,
+     1748200
+    ],
+    "null2_mean": 1748200,
+    "spec2": 0.7839176747625066,
+    "null3_panics": 0,
+    "null3_totals": [
+     1748200,
+     1748200,
+     1748200,
+     1748200,
+     1748200
+    ],
+    "null3_mean": 1748200,
+    "spec3": 0.7839176747625066,
+    "learned_gain": 0.7717012496663485
+   },
+   {
+    "seed": 91017,
+    "orig": 1668824,
+    "learned_total": 376923,
+    "learned_rewrite": 359460,
+    "learned_lib": 17463,
+    "n_abstractions": 10,
+    "abstractions": [
+     {
+      "name": "fn_0",
+      "arity": 3,
+      "body": "(T (#2 (M 1 0 0 #1)) (M 1 0 #0 0))"
+     },
+     {
+      "name": "fn_1",
+      "arity": 3,
+      "body": "(C (T (fn_0 0 0 (repeat (repeat (T (C (fn_0 0 0 (T (r_s #2 3))) #1) (M 1 0 0 -3)) 1 (M 1 0 0 0)) 1)) (M 1 0 0 0.75)) (fn_0 0 -2.25 (T (r_s #0 4.5))))"
+     },
+     {
+      "name": "fn_2",
+      "arity": 3,
+      "body": "(T #2 (M #1 0 0 #0))"
+     },
+     {
+      "name": "fn_3",
+      "arity": 3,
+      "body": "(fn_0 #2 0 (repeat (#1 (M 1 0 #0 0)) 1))"
+     },
+     {
+      "name": "fn_4",
+      "arity": 2,
+      "body": "(repeat (fn_2 #1 1 (fn_2 0 #0 (T (T l (M 1 0 -0.5 0)) (M 1 1.5708 0 0)))))"
+     },
+     {
+      "name": "fn_5",
+      "arity": 3,
+      "body": "(C (C (fn_0 0 -0.5 (T (r_s 20 1))) (T (C (fn_2 1 1 (fn_3 0 (repeat (fn_2 2 1 (C (fn_0 0 0 (T (r_s 8 4))) #2)) 1) 0)) (fn_0 0 3 (T (r_s 10 6)))) (M 1 0 #1 0))) (fn_2 -1 1 #0))"
+     },
+     {
+      "name": "fn_6",
+      "arity": 2,
+      "body": "(fn_3 #1 (repeat (fn_2 0 1 (fn_2 0 0.84375 #0)) 2))"
+     },
+     {
+      "name": "fn_7",
+      "arity": 3,
+      "body": "(C (C #2 (#1 (T (fn_2 0 #0 empt)))))"
+     },
+     {
+      "name": "fn_8",
+      "arity": 3,
+      "body": "(fn_0 #2 #1 (T (r_s #1 #0)))"
+     },
+     {
+      "name": "fn_9",
+      "arity": 3,
+      "body": "(fn_0 #2 #1 (T (fn_2 0 #0 c)))"
+     }
+    ],
+    "null1_panics": 0,
+    "null1_totals": [
+     1685984,
+     1679621,
+     1685782,
+     1683156,
+     1678106
+    ],
+    "null1_mean": 1682529.8,
+    "spec1": 0.7823514043422195,
+    "null2_panics": 0,
+    "null2_totals": [
+     1686287,
+     1686287,
+     1686287,
+     1686287,
+     1686287
+    ],
+    "null2_mean": 1686287,
+    "spec2": 0.7846028101225774,
+    "null3_panics": 0,
+    "null3_totals": [
+     1686287,
+     1686287,
+     1686287,
+     1686287,
+     1686287
+    ],
+    "null3_mean": 1686287,
+    "spec3": 0.7846028101225774,
+    "learned_gain": 0.7741385550543377
+   },
+   {
+    "seed": 91018,
+    "orig": 1688923,
+    "learned_total": 370156,
+    "learned_rewrite": 352693,
+    "learned_lib": 17463,
+    "n_abstractions": 10,
+    "abstractions": [
+     {
+      "name": "fn_0",
+      "arity": 3,
+      "body": "(T (#2 (M 1 0 0 #1)) (M 1 0 #0 0))"
+     },
+     {
+      "name": "fn_1",
+      "arity": 3,
+      "body": "(C (T (fn_0 0 0 (repeat (repeat (T (C (fn_0 0 0 (T (r_s #2 3))) #1) (M 1 0 0 -3)) 1 (M 1 0 0 0)) 1)) (M 1 0 0 0.75)) (fn_0 0 -2.25 (T (r_s #0 4.5))))"
+     },
+     {
+      "name": "fn_2",
+      "arity": 3,
+      "body": "(T #2 (M #1 0 0 #0))"
+     },
+     {
+      "name": "fn_3",
+      "arity": 3,
+      "body": "(fn_0 #2 0 (repeat (#1 (M 1 0 #0 0)) 1))"
+     },
+     {
+      "name": "fn_4",
+      "arity": 2,
+      "body": "(repeat (fn_2 #1 1 (fn_2 0 #0 (T (T l (M 1 0 -0.5 0)) (M 1 1.5708 0 0)))))"
+     },
+     {
+      "name": "fn_5",
+      "arity": 3,
+      "body": "(C (C (fn_0 0 -0.5 (T (r_s 20 1))) (T (C (fn_2 1 1 (fn_3 0 (repeat (fn_2 2 1 (C (fn_0 0 0 (T (r_s 8 4))) #2)) 1) 0)) (fn_0 0 3 (T (r_s 10 6)))) (M 1 0 #1 0))) (fn_2 -1 1 #0))"
+     },
+     {
+      "name": "fn_6",
+      "arity": 2,
+      "body": "(fn_3 #1 (repeat (fn_2 0 1 (fn_2 0 0.84375 #0)) 2))"
+     },
+     {
+      "name": "fn_7",
+      "arity": 3,
+      "body": "(C (C #2 (#1 (T (fn_2 0 #0 empt)))))"
+     },
+     {
+      "name": "fn_8",
+      "arity": 3,
+      "body": "(fn_0 #2 #1 (T (r_s #1 #0)))"
+     },
+     {
+      "name": "fn_9",
+      "arity": 3,
+      "body": "(fn_0 #2 #1 (T (fn_2 0 #0 c)))"
+     }
+    ],
+    "null1_panics": 0,
+    "null1_totals": [
+     1704871,
+     1703356,
+     1709719,
+     1712143,
+     1704669
+    ],
+    "null1_mean": 1706951.6,
+    "spec1": 0.791507724153203,
+    "null2_panics": 0,
+    "null2_totals": [
+     1706386,
+     1706386,
+     1706386,
+     1706386,
+     1706386
+    ],
+    "null2_mean": 1706386,
+    "spec2": 0.7911728361802166,
+    "null3_panics": 0,
+    "null3_totals": [
+     1706386,
+     1706386,
+     1706386,
+     1706386,
+     1706386
+    ],
+    "null3_mean": 1706386,
+    "spec3": 0.7911728361802166,
+    "learned_gain": 0.7808331108049331
+   },
+   {
+    "seed": 91019,
+    "orig": 1757805,
+    "learned_total": 353996,
+    "learned_rewrite": 336533,
+    "learned_lib": 17463,
+    "n_abstractions": 10,
+    "abstractions": [
+     {
+      "name": "fn_0",
+      "arity": 3,
+      "body": "(T (#2 (M 1 0 0 #1)) (M 1 0 #0 0))"
+     },
+     {
+      "name": "fn_1",
+      "arity": 3,
+      "body": "(C (T (fn_0 0 0 (repeat (repeat (T (C (fn_0 0 0 (T (r_s #2 3))) #1) (M 1 0 0 -3)) 1 (M 1 0 0 0)) 1)) (M 1 0 0 0.75)) (fn_0 0 -2.25 (T (r_s #0 4.5))))"
+     },
+     {
+      "name": "fn_2",
+      "arity": 3,
+      "body": "(T #2 (M #1 0 0 #0))"
+     },
+     {
+      "name": "fn_3",
+      "arity": 3,
+      "body": "(fn_0 #2 0 (repeat (#1 (M 1 0 #0 0)) 1))"
+     },
+     {
+      "name": "fn_4",
+      "arity": 2,
+      "body": "(repeat (fn_2 #1 1 (fn_2 0 #0 (T (T l (M 1 0 -0.5 0)) (M 1 1.5708 0 0)))))"
+     },
+     {
+      "name": "fn_5",
+      "arity": 2,
+      "body": "(fn_3 #1 (repeat (fn_2 0 1 (fn_2 0 0.84375 #0)) 2))"
+     },
+     {
+      "name": "fn_6",
+      "arity": 3,
+      "body": "(C (C (fn_0 0 -0.5 (T (r_s 20 1))) (T (C (fn_2 1 1 (fn_3 0 (repeat (fn_2 2 1 (C (fn_0 0 0 (T (r_s 8 4))) #2)) 1) 0)) (fn_0 0 3 (T (r_s 10 6)))) (M 1 0 #1 0))) (fn_2 -1 1 #0))"
+     },
+     {
+      "name": "fn_7",
+      "arity": 3,
+      "body": "(C (C #2 (#1 (T (fn_2 0 #0 empt)))))"
+     },
+     {
+      "name": "fn_8",
+      "arity": 3,
+      "body": "(fn_0 #2 #1 (T (r_s #1 #0)))"
+     },
+     {
+      "name": "fn_9",
+      "arity": 3,
+      "body": "(fn_0 #2 #1 (T (fn_2 0 #0 c)))"
+     }
+    ],
+    "null1_panics": 0,
+    "null1_totals": [
+     1775470,
+     1777288,
+     1774359,
+     1768804,
+     1774965
+    ],
+    "null1_mean": 1774177.2,
+    "spec1": 0.8079287520515643,
+    "null2_panics": 0,
+    "null2_totals": [
+     1775268,
+     1775268,
+     1775268,
+     1775268,
+     1775268
+    ],
+    "null2_mean": 1775268,
+    "spec2": 0.80854929869923,
+    "null3_panics": 0,
+    "null3_totals": [
+     1775268,
+     1775268,
+     1775268,
+     1775268,
+     1775268
+    ],
+    "null3_mean": 1775268,
+    "spec3": 0.80854929869923,
+    "learned_gain": 0.798614749645154
+   },
+   {
+    "seed": 91020,
+    "orig": 1768410,
+    "learned_total": 383084,
+    "learned_rewrite": 362187,
+    "learned_lib": 20897,
+    "n_abstractions": 10,
+    "abstractions": [
+     {
+      "name": "fn_0",
+      "arity": 3,
+      "body": "(T (#2 (M 1 0 0 #1)) (M 1 0 #0 0))"
+     },
+     {
+      "name": "fn_1",
+      "arity": 3,
+      "body": "(C (T (fn_0 0 0 (repeat (repeat (T (C (fn_0 0 0 (T (r_s #2 3))) #1) (M 1 0 0 -3)) 1 (M 1 0 0 0)) 1)) (M 1 0 0 0.75)) (fn_0 0 -2.25 (T (r_s #0 4.5))))"
+     },
+     {
+      "name": "fn_2",
+      "arity": 3,
+      "body": "(T #2 (M #1 0 0 #0))"
+     },
+     {
+      "name": "fn_3",
+      "arity": 3,
+      "body": "(fn_0 #2 0 (repeat (#1 (M 1 0 #0 0)) 1))"
+     },
+     {
+      "name": "fn_4",
+      "arity": 2,
+      "body": "(repeat (fn_2 #1 1 (fn_2 0 #0 (T (T l (M 1 0 -0.5 0)) (M 1 1.5708 0 0)))))"
+     },
+     {
+      "name": "fn_5",
+      "arity": 2,
+      "body": "(fn_3 #1 (repeat (fn_2 0 1 (fn_2 0 0.84375 #0)) 2))"
+     },
+     {
+      "name": "fn_6",
+      "arity": 3,
+      "body": "(C (C (fn_0 0 -0.5 (T (r_s 20 1))) (T (C (fn_2 1 1 (fn_3 0 (repeat (fn_2 2 1 (C (fn_0 0 0 (T (r_s 8 4))) #2)) 1) 0)) (fn_0 0 3 (T (r_s 10 6)))) (M 1 0 #1 0))) (fn_2 -1 1 #0))"
+     },
+     {
+      "name": "fn_7",
+      "arity": 3,
+      "body": "(C (C (C (fn_0 #2 0.75 (T (r_s 0.75 1.5))) (fn_0 #1 0.75 (T (fn_2 0 1.5 c)))) (fn_0 0.75 0.75 (T (fn_2 0 #0 empt)))))"
+     },
+     {
+      "name": "fn_8",
+      "arity": 3,
+      "body": "(C (C #2 #1) (fn_2 -4.5 1 #0))"
+     },
+     {
+      "name": "fn_9",
+      "arity": 3,
+      "body": "(C (C (fn_0 #2 0.75 (T (r_s 0.75 1.5))) (fn_0 0 0.75 (T (fn_2 0 #1 empt)))) (fn_0 #0 0.75 (T (r_s 0.75 1.5))))"
+     }
+    ],
+    "null1_panics": 0,
+    "null1_totals": [
+     1778601,
+     1789509,
+     1795367,
+     1796377,
+     1785772
+    ],
+    "null1_mean": 1789125.2,
+    "spec1": 0.7950877907272634,
+    "null2_panics": 0,
+    "null2_totals": [
+     1789307,
+     1789307,
+     1789307,
+     1789307,
+     1789307
+    ],
+    "null2_mean": 1789307,
+    "spec2": 0.7951905949412184,
+    "null3_panics": 0,
+    "null3_totals": [
+     1789307,
+     1789307,
+     1789307,
+     1789307,
+     1789307
+    ],
+    "null3_mean": 1789307,
+    "spec3": 0.7951905949412184,
+    "learned_gain": 0.7833737651336511
+   },
+   {
+    "seed": 91021,
+    "orig": 1752048,
+    "learned_total": 363591,
+    "learned_rewrite": 346128,
+    "learned_lib": 17463,
+    "n_abstractions": 10,
+    "abstractions": [
+     {
+      "name": "fn_0",
+      "arity": 3,
+      "body": "(T (#2 (M 1 0 0 #1)) (M 1 0 #0 0))"
+     },
+     {
+      "name": "fn_1",
+      "arity": 3,
+      "body": "(C (T (fn_0 0 0 (repeat (repeat (T (C (fn_0 0 0 (T (r_s #2 3))) #1) (M 1 0 0 -3)) 1 (M 1 0 0 0)) 1)) (M 1 0 0 0.75)) (fn_0 0 -2.25 (T (r_s #0 4.5))))"
+     },
+     {
+      "name": "fn_2",
+      "arity": 3,
+      "body": "(T #2 (M #1 0 0 #0))"
+     },
+     {
+      "name": "fn_3",
+      "arity": 3,
+      "body": "(fn_0 #2 0 (repeat (#1 (M 1 0 #0 0)) 1))"
+     },
+     {
+      "name": "fn_4",
+      "arity": 2,
+      "body": "(repeat (fn_2 #1 1 (fn_2 0 #0 (T (T l (M 1 0 -0.5 0)) (M 1 1.5708 0 0)))))"
+     },
+     {
+      "name": "fn_5",
+      "arity": 2,
+      "body": "(fn_3 #1 (repeat (fn_2 0 1 (fn_2 0 0.84375 #0)) 2))"
+     },
+     {
+      "name": "fn_6",
+      "arity": 3,
+      "body": "(C (C #2 (#1 (T (fn_2 0 #0 empt)))))"
+     },
+     {
+      "name": "fn_7",
+      "arity": 3,
+      "body": "(fn_0 #2 #1 (T (r_s #1 #0)))"
+     },
+     {
+      "name": "fn_8",
+      "arity": 3,
+      "body": "(fn_0 #2 #1 (T (fn_2 0 #0 c)))"
+     },
+     {
+      "name": "fn_9",
+      "arity": 3,
+      "body": "(C (C (fn_0 0 -0.5 (T (r_s 20 1))) (T (C (fn_2 1 1 (fn_3 0 (repeat (fn_2 2 1 (C (fn_0 0 0 (T (r_s 8 4))) #2)) 1) 0)) (fn_0 0 3 (T (r_s 10 6)))) (M 1 0 #1 0))) (fn_2 -1 1 #0))"
+     }
+    ],
+    "null1_panics": 0,
+    "null1_totals": [
+     1762441,
+     1774258,
+     1761330,
+     1772036,
+     1774965
+    ],
+    "null1_mean": 1769006,
+    "spec1": 0.8021555345515649,
+    "null2_panics": 0,
+    "null2_totals": [
+     1769511,
+     1769511,
+     1769511,
+     1769511,
+     1323495
+    ],
+    "null2_mean": 1680307.8,
+    "spec2": 0.7515300950658886,
+    "null3_panics": 0,
+    "null3_totals": [
+     1769511,
+     1769511,
+     1769511,
+     1769511,
+     1769511
+    ],
+    "null3_mean": 1769511,
+    "spec3": 0.8024437686638722,
+    "learned_gain": 0.7924765759842196
+   },
+   {
+    "seed": 91022,
+    "orig": 1770127,
+    "learned_total": 387427,
+    "learned_rewrite": 367540,
+    "learned_lib": 19887,
+    "n_abstractions": 10,
+    "abstractions": [
+     {
+      "name": "fn_0",
+      "arity": 3,
+      "body": "(T (#2 (M 1 0 0 #1)) (M 1 0 #0 0))"
+     },
+     {
+      "name": "fn_1",
+      "arity": 3,
+      "body": "(C (T (fn_0 0 0 (repeat (repeat (T (C (fn_0 0 0 (T (r_s #2 3))) #1) (M 1 0 0 -3)) 1 (M 1 0 0 0)) 1)) (M 1 0 0 0.75)) (fn_0 0 -2.25 (T (r_s #0 4.5))))"
+     },
+     {
+      "name": "fn_2",
+      "arity": 3,
+      "body": "(T #2 (M #1 0 0 #0))"
+     },
+     {
+      "name": "fn_3",
+      "arity": 3,
+      "body": "(fn_0 #2 0 (repeat (#1 (M 1 0 #0 0)) 1))"
+     },
+     {
+      "name": "fn_4",
+      "arity": 2,
+      "body": "(repeat (fn_2 #1 1 (fn_2 0 #0 (T (T l (M 1 0 -0.5 0)) (M 1 1.5708 0 0)))))"
+     },
+     {
+      "name": "fn_5",
+      "arity": 3,
+      "body": "(C (C (fn_0 0 -0.5 (T (r_s 20 1))) (T (C (fn_2 1 1 (fn_3 0 (repeat (fn_2 2 1 (C (fn_0 0 0 (T (r_s 8 4))) #2)) 1) 0)) (fn_0 0 3 (T (r_s 10 6)))) (M 1 0 #1 0))) (fn_2 -1 1 #0))"
+     },
+     {
+      "name": "fn_6",
+      "arity": 2,
+      "body": "(fn_3 #1 (repeat (fn_2 0 1 (fn_2 0 0.84375 #0)) 2))"
+     },
+     {
+      "name": "fn_7",
+      "arity": 3,
+      "body": "(C (C #2 (#1 (T (fn_2 0 #0 empt)))))"
+     },
+     {
+      "name": "fn_8",
+      "arity": 3,
+      "body": "(fn_0 #2 #1 (T (r_s #1 #0)))"
+     },
+     {
+      "name": "fn_9",
+      "arity": 3,
+      "body": "(fn_3 #2 (repeat (fn_2 0 1 (C (fn_2 0 1.125 (fn_2 0 0.75 (repeat (T l (M 1 0 -0.5 1.20711)) 8 (M 1 0.785398 0 0)))) (fn_2 0 0.84375 #1))) #0))"
+     }
+    ],
+    "null1_panics": 0,
+    "null1_totals": [
+     1788499,
+     1784661,
+     1786984,
+     1787994,
+     1787590
+    ],
+    "null1_mean": 1787145.6,
+    "spec1": 0.7907447318751706,
+    "null2_panics": 0,
+    "null2_totals": [
+     1790014,
+     1790014,
+     1790014,
+     1790014,
+     1338847
+    ],
+    "null2_mean": 1699780.6,
+    "spec2": 0.7413895161194649,
+    "null3_panics": 0,
+    "null3_totals": [
+     1790014,
+     1790014,
+     1790014,
+     1790014,
+     1790014
+    ],
+    "null3_mean": 1790014,
+    "spec3": 0.7923651805774388,
+    "learned_gain": 0.7811303934689432
+   },
+   {
+    "seed": 91023,
+    "orig": 1764269,
+    "learned_total": 354905,
+    "learned_rewrite": 335018,
+    "learned_lib": 19887,
+    "n_abstractions": 10,
+    "abstractions": [
+     {
+      "name": "fn_0",
+      "arity": 3,
+      "body": "(T (#2 (M 1 0 0 #1)) (M 1 0 #0 0))"
+     },
+     {
+      "name": "fn_1",
+      "arity": 3,
+      "body": "(C (T (fn_0 0 0 (repeat (repeat (T (C (fn_0 0 0 (T (r_s #2 3))) #1) (M 1 0 0 -3)) 1 (M 1 0 0 0)) 1)) (M 1 0 0 0.75)) (fn_0 0 -2.25 (T (r_s #0 4.5))))"
+     },
+     {
+      "name": "fn_2",
+      "arity": 3,
+      "body": "(T #2 (M #1 0 0 #0))"
+     },
+     {
+      "name": "fn_3",
+      "arity": 3,
+      "body": "(fn_0 #2 0 (repeat (#1 (M 1 0 #0 0)) 1))"
+     },
+     {
+      "name": "fn_4",
+      "arity": 2,
+      "body": "(repeat (fn_2 #1 1 (fn_2 0 #0 (T (T l (M 1 0 -0.5 0)) (M 1 1.5708 0 0)))))"
+     },
+     {
+      "name": "fn_5",
+      "arity": 3,
+      "body": "(C (C #2 (fn_1 15 (fn_3 5.625 (repeat (fn_2 0 1 (fn_2 0 0.84375 #1)) 2) -2.8125) 13.5)) (fn_2 -4.5 1 #0))"
+     },
+     {
+      "name": "fn_6",
+      "arity": 3,
+      "body": "(C (C #2 (fn_1 16.5 (fn_3 6.375 (repeat (fn_2 0 1 (fn_2 0 0.84375 #1)) 2) -3.1875) 15)) (fn_2 -4.5 1 #0))"
+     },
+     {
+      "name": "fn_7",
+      "arity": 3,
+      "body": "(C (C (fn_0 0 -0.5 (T (r_s 20 1))) (T (C (fn_2 1 1 (fn_3 0 (repeat (fn_2 2 1 (C (fn_0 0 0 (T (r_s 8 4))) #2)) 1) 0)) (fn_0 0 3 (T (r_s 10 6)))) (M 1 0 #1 0))) (fn_2 -1 1 #0))"
+     },
+     {
+      "name": "fn_8",
+      "arity": 3,
+      "body": "(fn_0 #2 0.75 (T (fn_2 0 #1 #0)))"
+     },
+     {
+      "name": "fn_9",
+      "arity": 3,
+      "body": "(fn_0 #2 #1 (T (r_s #1 #0)))"
+     }
+    ],
+    "null1_panics": 0,
+    "null1_totals": [
+     1778500,
+     1775773,
+     1785368,
+     1780924,
+     1790620
+    ],
+    "null1_mean": 1782237,
+    "spec1": 0.8090217534854379,
+    "null2_panics": 0,
+    "null2_totals": [
+     1784156,
+     1784156,
+     1784156,
+     1784156,
+     1784156
+    ],
+    "null2_mean": 1784156,
+    "spec2": 0.8101094560976813,
+    "null3_panics": 0,
+    "null3_totals": [
+     1784156,
+     1784156,
+     1784156,
+     1784156,
+     1784156
+    ],
+    "null3_mean": 1784156,
+    "spec3": 0.8101094560976813,
+    "learned_gain": 0.7988373655037866
+   },
+   {
+    "seed": 91024,
+    "orig": 1673874,
+    "learned_total": 417929,
+    "learned_rewrite": 393295,
+    "learned_lib": 24634,
+    "n_abstractions": 10,
+    "abstractions": [
+     {
+      "name": "fn_0",
+      "arity": 3,
+      "body": "(T (#2 (M 1 0 0 #1)) (M 1 0 #0 0))"
+     },
+     {
+      "name": "fn_1",
+      "arity": 3,
+      "body": "(C (T (fn_0 0 0 (repeat (repeat (T (C (fn_0 0 0 (T (r_s #2 3))) #1) (M 1 0 0 -3)) 1 (M 1 0 0 0)) 1)) (M 1 0 0 0.75)) (fn_0 0 -2.25 (T (r_s #0 4.5))))"
+     },
+     {
+      "name": "fn_2",
+      "arity": 3,
+      "body": "(T #2 (M #1 0 0 #0))"
+     },
+     {
+      "name": "fn_3",
+      "arity": 3,
+      "body": "(fn_0 #2 0 (repeat (#1 (M 1 0 #0 0)) 1))"
+     },
+     {
+      "name": "fn_4",
+      "arity": 2,
+      "body": "(repeat (fn_2 #1 1 (fn_2 0 #0 (T (T l (M 1 0 -0.5 0)) (M 1 1.5708 0 0)))))"
+     },
+     {
+      "name": "fn_5",
+      "arity": 3,
+      "body": "(C (C (fn_0 0 -0.5 (T (r_s 20 1))) (T (C (fn_2 1 1 (fn_3 0 (repeat (fn_2 2 1 (C (fn_0 0 0 (T (r_s 8 4))) #2)) 1) 0)) (fn_0 0 3 (T (r_s 10 6)))) (M 1 0 #1 0))) (fn_2 -1 1 #0))"
+     },
+     {
+      "name": "fn_6",
+      "arity": 2,
+      "body": "(fn_3 #1 (repeat (fn_2 0 1 (fn_2 0 0.84375 #0)) 2))"
+     },
+     {
+      "name": "fn_7",
+      "arity": 2,
+      "body": "(C (C (C (C (C (fn_0 -7.125 0.75 (T (r_s 0.75 1.5))) (fn_0 -6 0.75 (T (fn_2 0 1.5 c)))) (fn_0 0.75 0.75 (T (fn_2 0 12 empt)))) (fn_0 7.125 0.75 (T (r_s 0.75 1.5)))) (fn_1 15 #1 13.5)) (fn_2 -4.5 1 #0))"
+     },
+     {
+      "name": "fn_8",
+      "arity": 2,
+      "body": "(C (C (C (C (C (fn_0 -6.75 1.5 (T (r_s 1.5 3))) (fn_0 -4.5 1.5 (T (fn_2 0 3 c)))) (fn_0 1.5 1.5 (T (fn_2 0 9 empt)))) (fn_0 6.75 1.5 (T (r_s 1.5 3)))) (fn_1 15 #1 13.5)) (fn_2 -4.5 1 #0))"
+     },
+     {
+      "name": "fn_9",
+      "arity": 3,
+      "body": "(C (C #2 (#1 (T (fn_2 0 #0 empt)))))"
+     }
+    ],
+    "null1_panics": 0,
+    "null1_totals": [
+     1695781,
+     1699821,
+     1708911,
+     1696791,
+     1698508
+    ],
+    "null1_mean": 1699962.4,
+    "spec1": 0.765907947671091,
+    "null2_panics": 0,
+    "null2_totals": [
+     1698508,
+     1698508,
+     1698508,
+     1698508,
+     1698508
+    ],
+    "null2_mean": 1698508,
+    "spec2": 0.7650390650670241,
+    "null3_panics": 0,
+    "null3_totals": [
+     1698508,
+     1698508,
+     1698508,
+     1698508,
+     1698508
+    ],
+    "null3_mean": 1698508,
+    "spec3": 0.7650390650670241,
+    "learned_gain": 0.7503223062189867
+   },
+   {
+    "seed": 91025,
+    "orig": 1723768,
+    "learned_total": 377327,
+    "learned_rewrite": 357339,
+    "learned_lib": 19988,
+    "n_abstractions": 10,
+    "abstractions": [
+     {
+      "name": "fn_0",
+      "arity": 3,
+      "body": "(T (#2 (M 1 0 0 #1)) (M 1 0 #0 0))"
+     },
+     {
+      "name": "fn_1",
+      "arity": 3,
+      "body": "(C (T (fn_0 0 0 (repeat (repeat (T (C (fn_0 0 0 (T (r_s #2 3))) #1) (M 1 0 0 -3)) 1 (M 1 0 0 0)) 1)) (M 1 0 0 0.75)) (fn_0 0 -2.25 (T (r_s #0 4.5))))"
+     },
+     {
+      "name": "fn_2",
+      "arity": 3,
+      "body": "(T #2 (M #1 0 0 #0))"
+     },
+     {
+      "name": "fn_3",
+      "arity": 3,
+      "body": "(fn_0 #2 0 (repeat (#1 (M 1 0 #0 0)) 1))"
+     },
+     {
+      "name": "fn_4",
+      "arity": 2,
+      "body": "(repeat (fn_2 #1 1 (fn_2 0 #0 (T (T l (M 1 0 -0.5 0)) (M 1 1.5708 0 0)))))"
+     },
+     {
+      "name": "fn_5",
+      "arity": 3,
+      "body": "(C (C #2 (fn_1 15 (fn_3 5.625 (repeat (fn_2 0 1 (fn_2 0 0.84375 #1)) 2) -2.8125) 13.5)) (fn_2 -4.5 1 #0))"
+     },
+     {
+      "name": "fn_6",
+      "arity": 3,
+      "body": "(C (C (fn_0 0 -0.5 (T (r_s 20 1))) (T (C (fn_2 1 1 (fn_3 0 (repeat (fn_2 2 1 (C (fn_0 0 0 (T (r_s 8 4))) #2)) 1) 0)) (fn_0 0 3 (T (r_s 10 6)))) (M 1 0 #1 0))) (fn_2 -1 1 #0))"
+     },
+     {
+      "name": "fn_7",
+      "arity": 3,
+      "body": "(C (C #2 (fn_1 16.5 (fn_3 6.375 (repeat (fn_2 0 1 (fn_2 0 0.84375 #1)) 2) -3.1875) 15)) (fn_2 -4.5 1 #0))"
+     },
+     {
+      "name": "fn_8",
+      "arity": 3,
+      "body": "(fn_0 #2 #1 (T (r_s #1 #0)))"
+     },
+     {
+      "name": "fn_9",
+      "arity": 3,
+      "body": "(C (C #2 (#1 (T (fn_2 0 #0 empt)))))"
+     }
+    ],
+    "null1_panics": 0,
+    "null1_totals": [
+     1737393,
+     1741231,
+     1739918,
+     1744867,
+     1745877
+    ],
+    "null1_mean": 1741857.2,
+    "spec1": 0.791597361129804,
+    "null2_panics": 0,
+    "null2_totals": [
+     1743756,
+     1743756,
+     1743756,
+     1736787,
+     1743756
+    ],
+    "null2_mean": 1742362.2,
+    "spec2": 0.7918903239879148,
+    "null3_panics": 0,
+    "null3_totals": [
+     1743756,
+     1743756,
+     1743756,
+     1743756,
+     1743756
+    ],
+    "null3_mean": 1743756,
+    "spec3": 0.7926989014763007,
+    "learned_gain": 0.7811033735398267
+   },
+   {
+    "seed": 91026,
+    "orig": 1738615,
+    "learned_total": 389952,
+    "learned_rewrite": 372489,
+    "learned_lib": 17463,
+    "n_abstractions": 10,
+    "abstractions": [
+     {
+      "name": "fn_0",
+      "arity": 3,
+      "body": "(T (#2 (M 1 0 0 #1)) (M 1 0 #0 0))"
+     },
+     {
+      "name": "fn_1",
+      "arity": 3,
+      "body": "(C (T (fn_0 0 0 (repeat (repeat (T (C (fn_0 0 0 (T (r_s #2 3))) #1) (M 1 0 0 -3)) 1 (M 1 0 0 0)) 1)) (M 1 0 0 0.75)) (fn_0 0 -2.25 (T (r_s #0 4.5))))"
+     },
+     {
+      "name": "fn_2",
+      "arity": 3,
+      "body": "(T #2 (M #1 0 0 #0))"
+     },
+     {
+      "name": "fn_3",
+      "arity": 3,
+      "body": "(fn_0 #2 0 (repeat (#1 (M 1 0 #0 0)) 1))"
+     },
+     {
+      "name": "fn_4",
+      "arity": 2,
+      "body": "(repeat (fn_2 #1 1 (fn_2 0 #0 (T (T l (M 1 0 -0.5 0)) (M 1 1.5708 0 0)))))"
+     },
+     {
+      "name": "fn_5",
+      "arity": 3,
+      "body": "(C (C (fn_0 0 -0.5 (T (r_s 20 1))) (T (C (fn_2 1 1 (fn_3 0 (repeat (fn_2 2 1 (C (fn_0 0 0 (T (r_s 8 4))) #2)) 1) 0)) (fn_0 0 3 (T (r_s 10 6)))) (M 1 0 #1 0))) (fn_2 -1 1 #0))"
+     },
+     {
+      "name": "fn_6",
+      "arity": 2,
+      "body": "(fn_3 #1 (repeat (fn_2 0 1 (fn_2 0 0.84375 #0)) 2))"
+     },
+     {
+      "name": "fn_7",
+      "arity": 3,
+      "body": "(C (C #2 (#1 (T (fn_2 0 #0 empt)))))"
+     },
+     {
+      "name": "fn_8",
+      "arity": 3,
+      "body": "(fn_0 #2 #1 (T (fn_2 0 #0 c)))"
+     },
+     {
+      "name": "fn_9",
+      "arity": 1,
+      "body": "(fn_0 #0 0.75 (T (r_s 0.75 1.5)))"
+     }
+    ],
+    "null1_panics": 0,
+    "null1_totals": [
+     1761229,
+     1761330,
+     1751937,
+     1757593,
+     1751836
+    ],
+    "null1_mean": 1756785,
+    "spec1": 0.7861619737549717,
+    "null2_panics": 0,
+    "null2_totals": [
+     1756078,
+     1756078,
+     1756078,
+     1756078,
+     1756078
+    ],
+    "null2_mean": 1756078,
+    "spec2": 0.7857553282354057,
+    "null3_panics": 0,
+    "null3_totals": [
+     1756078,
+     1756078,
+     1756078,
+     1756078,
+     1756078
+    ],
+    "null3_mean": 1756078,
+    "spec3": 0.7857553282354057,
+    "learned_gain": 0.7757111263850823
+   },
+   {
+    "seed": 91027,
+    "orig": 1740938,
+    "learned_total": 374196,
+    "learned_rewrite": 356733,
+    "learned_lib": 17463,
+    "n_abstractions": 10,
+    "abstractions": [
+     {
+      "name": "fn_0",
+      "arity": 3,
+      "body": "(T (#2 (M 1 0 0 #1)) (M 1 0 #0 0))"
+     },
+     {
+      "name": "fn_1",
+      "arity": 3,
+      "body": "(C (T (fn_0 0 0 (repeat (repeat (T (C (fn_0 0 0 (T (r_s #2 3))) #1) (M 1 0 0 -3)) 1 (M 1 0 0 0)) 1)) (M 1 0 0 0.75)) (fn_0 0 -2.25 (T (r_s #0 4.5))))"
+     },
+     {
+      "name": "fn_2",
+      "arity": 3,
+      "body": "(T #2 (M #1 0 0 #0))"
+     },
+     {
+      "name": "fn_3",
+      "arity": 3,
+      "body": "(fn_0 #2 0 (repeat (#1 (M 1 0 #0 0)) 1))"
+     },
+     {
+      "name": "fn_4",
+      "arity": 2,
+      "body": "(repeat (fn_2 #1 1 (fn_2 0 #0 (T (T l (M 1 0 -0.5 0)) (M 1 1.5708 0 0)))))"
+     },
+     {
+      "name": "fn_5",
+      "arity": 3,
+      "body": "(C (C (fn_0 0 -0.5 (T (r_s 20 1))) (T (C (fn_2 1 1 (fn_3 0 (repeat (fn_2 2 1 (C (fn_0 0 0 (T (r_s 8 4))) #2)) 1) 0)) (fn_0 0 3 (T (r_s 10 6)))) (M 1 0 #1 0))) (fn_2 -1 1 #0))"
+     },
+     {
+      "name": "fn_6",
+      "arity": 2,
+      "body": "(fn_3 #1 (repeat (fn_2 0 1 (fn_2 0 0.84375 #0)) 2))"
+     },
+     {
+      "name": "fn_7",
+      "arity": 3,
+      "body": "(C (C #2 (#1 (T (fn_2 0 #0 empt)))))"
+     },
+     {
+      "name": "fn_8",
+      "arity": 3,
+      "body": "(fn_0 #2 #1 (T (r_s #1 #0)))"
+     },
+     {
+      "name": "fn_9",
+      "arity": 3,
+      "body": "(fn_0 #2 #1 (T (fn_2 0 #0 c)))"
+     }
+    ],
+    "null1_panics": 0,
+    "null1_totals": [
+     1760017,
+     1757593,
+     1751331,
+     1757694,
+     1755371
+    ],
+    "null1_mean": 1756401.2,
+    "spec1": 0.7939428055450567,
+    "null2_panics": 0,
+    "null2_totals": [
+     1758401,
+     1758401,
+     1758401,
+     1758401,
+     1758401
+    ],
+    "null2_mean": 1758401,
+    "spec2": 0.7950914966529538,
+    "null3_panics": 0,
+    "null3_totals": [
+     1758401,
+     1758401,
+     1758401,
+     1758401,
+     1758401
+    ],
+    "null3_mean": 1758401,
+    "spec3": 0.7950914966529538,
+    "learned_gain": 0.7850606971644022
+   },
+   {
+    "seed": 91028,
+    "orig": 1707305,
+    "learned_total": 361975,
+    "learned_rewrite": 344512,
+    "learned_lib": 17463,
+    "n_abstractions": 10,
+    "abstractions": [
+     {
+      "name": "fn_0",
+      "arity": 3,
+      "body": "(T (#2 (M 1 0 0 #1)) (M 1 0 #0 0))"
+     },
+     {
+      "name": "fn_1",
+      "arity": 3,
+      "body": "(C (T (fn_0 0 0 (repeat (repeat (T (C (fn_0 0 0 (T (r_s #2 3))) #1) (M 1 0 0 -3)) 1 (M 1 0 0 0)) 1)) (M 1 0 0 0.75)) (fn_0 0 -2.25 (T (r_s #0 4.5))))"
+     },
+     {
+      "name": "fn_2",
+      "arity": 3,
+      "body": "(T #2 (M #1 0 0 #0))"
+     },
+     {
+      "name": "fn_3",
+      "arity": 3,
+      "body": "(fn_0 #2 0 (repeat (#1 (M 1 0 #0 0)) 1))"
+     },
+     {
+      "name": "fn_4",
+      "arity": 2,
+      "body": "(repeat (fn_2 #1 1 (fn_2 0 #0 (T (T l (M 1 0 -0.5 0)) (M 1 1.5708 0 0)))))"
+     },
+     {
+      "name": "fn_5",
+      "arity": 2,
+      "body": "(fn_3 #1 (repeat (fn_2 0 1 (fn_2 0 0.84375 #0)) 2))"
+     },
+     {
+      "name": "fn_6",
+      "arity": 3,
+      "body": "(C (C (fn_0 0 -0.5 (T (r_s 20 1))) (T (C (fn_2 1 1 (fn_3 0 (repeat (fn_2 2 1 (C (fn_0 0 0 (T (r_s 8 4))) #2)) 1) 0)) (fn_0 0 3 (T (r_s 10 6)))) (M 1 0 #1 0))) (fn_2 -1 1 #0))"
+     },
+     {
+      "name": "fn_7",
+      "arity": 3,
+      "body": "(C (C #2 (#1 (T (fn_2 0 #0 empt)))))"
+     },
+     {
+      "name": "fn_8",
+      "arity": 3,
+      "body": "(fn_0 #2 #1 (T (r_s #1 #0)))"
+     },
+     {
+      "name": "fn_9",
+      "arity": 3,
+      "body": "(fn_0 #2 #1 (T (fn_2 0 #0 c)))"
+     }
+    ],
+    "null1_panics": 0,
+    "null1_totals": [
+     1725778,
+     1729515,
+     1719112,
+     1717294,
+     1721435
+    ],
+    "null1_mean": 1722626.8,
+    "spec1": 0.7969588327803175,
+    "null2_panics": 0,
+    "null2_totals": [
+     1724768,
+     1724768,
+     1724768,
+     1724768,
+     1724768
+    ],
+    "null2_mean": 1724768,
+    "spec2": 0.7982129730774524,
+    "null3_panics": 0,
+    "null3_totals": [
+     1724768,
+     1724768,
+     1724768,
+     1724768,
+     1724768
+    ],
+    "null3_mean": 1724768,
+    "spec3": 0.7982129730774524,
+    "learned_gain": 0.7879845721766175
+   },
+   {
+    "seed": 91029,
+    "orig": 1766188,
+    "learned_total": 369550,
+    "learned_rewrite": 352087,
+    "learned_lib": 17463,
+    "n_abstractions": 10,
+    "abstractions": [
+     {
+      "name": "fn_0",
+      "arity": 3,
+      "body": "(T (#2 (M 1 0 0 #1)) (M 1 0 #0 0))"
+     },
+     {
+      "name": "fn_1",
+      "arity": 3,
+      "body": "(C (T (fn_0 0 0 (repeat (repeat (T (C (fn_0 0 0 (T (r_s #2 3))) #1) (M 1 0 0 -3)) 1 (M 1 0 0 0)) 1)) (M 1 0 0 0.75)) (fn_0 0 -2.25 (T (r_s #0 4.5))))"
+     },
+     {
+      "name": "fn_2",
+      "arity": 3,
+      "body": "(T #2 (M #1 0 0 #0))"
+     },
+     {
+      "name": "fn_3",
+      "arity": 3,
+      "body": "(fn_0 #2 0 (repeat (#1 (M 1 0 #0 0)) 1))"
+     },
+     {
+      "name": "fn_4",
+      "arity": 2,
+      "body": "(repeat (fn_2 #1 1 (fn_2 0 #0 (T (T l (M 1 0 -0.5 0)) (M 1 1.5708 0 0)))))"
+     },
+     {
+      "name": "fn_5",
+      "arity": 2,
+      "body": "(fn_3 #1 (repeat (fn_2 0 1 (fn_2 0 0.84375 #0)) 2))"
+     },
+     {
+      "name": "fn_6",
+      "arity": 3,
+      "body": "(C (C (fn_0 0 -0.5 (T (r_s 20 1))) (T (C (fn_2 1 1 (fn_3 0 (repeat (fn_2 2 1 (C (fn_0 0 0 (T (r_s 8 4))) #2)) 1) 0)) (fn_0 0 3 (T (r_s 10 6)))) (M 1 0 #1 0))) (fn_2 -1 1 #0))"
+     },
+     {
+      "name": "fn_7",
+      "arity": 3,
+      "body": "(C (C #2 (#1 (T (fn_2 0 #0 empt)))))"
+     },
+     {
+      "name": "fn_8",
+      "arity": 3,
+      "body": "(fn_0 #2 #1 (T (r_s #1 #0)))"
+     },
+     {
+      "name": "fn_9",
+      "arity": 3,
+      "body": "(fn_0 #2 #1 (T (fn_2 0 #0 c)))"
+     }
+    ],
+    "null1_panics": 0,
+    "null1_totals": [
+     1783045,
+     1788196,
+     1785671,
+     1784762,
+     1782641
+    ],
+    "null1_mean": 1784863,
+    "spec1": 0.8013376831911438,
+    "null2_panics": 0,
+    "null2_totals": [
+     1783651,
+     1783651,
+     1783651,
+     1783651,
+     1783651
+    ],
+    "null2_mean": 1783651,
+    "spec2": 0.8006514595275248,
+    "null3_panics": 0,
+    "null3_totals": [
+     1783651,
+     1783651,
+     1783651,
+     1783651,
+     1783651
+    ],
+    "null3_mean": 1783651,
+    "spec3": 0.8006514595275248,
+    "learned_gain": 0.7907640636217662
+   },
+   {
+    "seed": 91030,
+    "orig": 1777500,
+    "learned_total": 380660,
+    "learned_rewrite": 362187,
+    "learned_lib": 18473,
+    "n_abstractions": 10,
+    "abstractions": [
+     {
+      "name": "fn_0",
+      "arity": 3,
+      "body": "(T (#2 (M 1 0 0 #1)) (M 1 0 #0 0))"
+     },
+     {
+      "name": "fn_1",
+      "arity": 3,
+      "body": "(C (T (fn_0 0 0 (repeat (repeat (T (C (fn_0 0 0 (T (r_s #2 3))) #1) (M 1 0 0 -3)) 1 (M 1 0 0 0)) 1)) (M 1 0 0 0.75)) (fn_0 0 -2.25 (T (r_s #0 4.5))))"
+     },
+     {
+      "name": "fn_2",
+      "arity": 3,
+      "body": "(T #2 (M #1 0 0 #0))"
+     },
+     {
+      "name": "fn_3",
+      "arity": 3,
+      "body": "(fn_0 #2 0 (repeat (#1 (M 1 0 #0 0)) 1))"
+     },
+     {
+      "name": "fn_4",
+      "arity": 2,
+      "body": "(repeat (fn_2 #1 1 (fn_2 0 #0 (T (T l (M 1 0 -0.5 0)) (M 1 1.5708 0 0)))))"
+     },
+     {
+      "name": "fn_5",
+      "arity": 3,
+      "body": "(C (C (fn_0 0 -0.5 (T (r_s 20 1))) (T (C (fn_2 1 1 (fn_3 0 (repeat (fn_2 2 1 (C (fn_0 0 0 (T (r_s 8 4))) #2)) 1) 0)) (fn_0 0 3 (T (r_s 10 6)))) (M 1 0 #1 0))) (fn_2 -1 1 #0))"
+     },
+     {
+      "name": "fn_6",
+      "arity": 2,
+      "body": "(fn_3 #1 (repeat (fn_2 0 1 (fn_2 0 0.84375 #0)) 2))"
+     },
+     {
+      "name": "fn_7",
+      "arity": 3,
+      "body": "(C (C #2 (#1 (T (fn_2 0 #0 empt)))))"
+     },
+     {
+      "name": "fn_8",
+      "arity": 3,
+      "body": "(fn_0 #2 #1 (T (r_s #1 #0)))"
+     },
+     {
+      "name": "fn_9",
+      "arity": 3,
+      "body": "(repeat (repeat (fn_2 #2 1 (C (fn_0 0 0 (T #1)) #0)) 1 (M 1 0 0 0)))"
+     }
+    ],
+    "null1_panics": 0,
+    "null1_totals": [
+     1792842,
+     1790822,
+     1800215,
+     1792135,
+     1794963
+    ],
+    "null1_mean": 1794195.4,
+    "spec1": 0.7952379184247538,
+    "null2_panics": 0,
+    "null2_totals": [
+     1795973,
+     1795973,
+     1795973,
+     1795973,
+     1795973
+    ],
+    "null2_mean": 1795973,
+    "spec2": 0.7962379746835443,
+    "null3_panics": 0,
+    "null3_totals": [
+     1795973,
+     1795973,
+     1795973,
+     1795973,
+     1795973
+    ],
+    "null3_mean": 1795973,
+    "spec3": 0.7962379746835443,
+    "learned_gain": 0.785845288326301
+   },
+   {
+    "seed": 91031,
+    "orig": 1728515,
+    "learned_total": 367833,
+    "learned_rewrite": 350370,
+    "learned_lib": 17463,
+    "n_abstractions": 10,
+    "abstractions": [
+     {
+      "name": "fn_0",
+      "arity": 3,
+      "body": "(T (#2 (M 1 0 0 #1)) (M 1 0 #0 0))"
+     },
+     {
+      "name": "fn_1",
+      "arity": 3,
+      "body": "(C (T (fn_0 0 0 (repeat (repeat (T (C (fn_0 0 0 (T (r_s #2 3))) #1) (M 1 0 0 -3)) 1 (M 1 0 0 0)) 1)) (M 1 0 0 0.75)) (fn_0 0 -2.25 (T (r_s #0 4.5))))"
+     },
+     {
+      "name": "fn_2",
+      "arity": 3,
+      "body": "(T #2 (M #1 0 0 #0))"
+     },
+     {
+      "name": "fn_3",
+      "arity": 3,
+      "body": "(fn_0 #2 0 (repeat (#1 (M 1 0 #0 0)) 1))"
+     },
+     {
+      "name": "fn_4",
+      "arity": 2,
+      "body": "(repeat (fn_2 #1 1 (fn_2 0 #0 (T (T l (M 1 0 -0.5 0)) (M 1 1.5708 0 0)))))"
+     },
+     {
+      "name": "fn_5",
+      "arity": 2,
+      "body": "(fn_3 #1 (repeat (fn_2 0 1 (fn_2 0 0.84375 #0)) 2))"
+     },
+     {
+      "name": "fn_6",
+      "arity": 3,
+      "body": "(C (C (fn_0 0 -0.5 (T (r_s 20 1))) (T (C (fn_2 1 1 (fn_3 0 (repeat (fn_2 2 1 (C (fn_0 0 0 (T (r_s 8 4))) #2)) 1) 0)) (fn_0 0 3 (T (r_s 10 6)))) (M 1 0 #1 0))) (fn_2 -1 1 #0))"
+     },
+     {
+      "name": "fn_7",
+      "arity": 3,
+      "body": "(C (C #2 (#1 (T (fn_2 0 #0 empt)))))"
+     },
+     {
+      "name": "fn_8",
+      "arity": 3,
+      "body": "(fn_0 #2 #1 (T (r_s #1 #0)))"
+     },
+     {
+      "name": "fn_9",
+      "arity": 3,
+      "body": "(fn_0 #2 #1 (T (fn_2 0 #0 c)))"
+     }
+    ],
+    "null1_panics": 0,
+    "null1_totals": [
+     1743150,
+     1741130,
+     1748402,
+     1747190,
+     1739817
+    ],
+    "null1_mean": 1743937.8,
+    "spec1": 0.7961196749811255,
+    "null2_panics": 0,
+    "null2_totals": [
+     1745978,
+     1745978,
+     1745978,
+     1745978,
+     1745978
+    ],
+    "null2_mean": 1745978,
+    "spec2": 0.7972999945039528,
+    "null3_panics": 0,
+    "null3_totals": [
+     1745978,
+     1745978,
+     1745978,
+     1745978,
+     1745978
+    ],
+    "null3_mean": 1745978,
+    "spec3": 0.7972999945039528,
+    "learned_gain": 0.7871971027153366
+   },
+   {
+    "seed": 91032,
+    "orig": 1840019,
+    "learned_total": 385205,
+    "learned_rewrite": 365318,
+    "learned_lib": 19887,
+    "n_abstractions": 10,
+    "abstractions": [
+     {
+      "name": "fn_0",
+      "arity": 3,
+      "body": "(T (#2 (M 1 0 0 #1)) (M 1 0 #0 0))"
+     },
+     {
+      "name": "fn_1",
+      "arity": 3,
+      "body": "(C (T (fn_0 0 0 (repeat (repeat (T (C (fn_0 0 0 (T (r_s #2 3))) #1) (M 1 0 0 -3)) 1 (M 1 0 0 0)) 1)) (M 1 0 0 0.75)) (fn_0 0 -2.25 (T (r_s #0 4.5))))"
+     },
+     {
+      "name": "fn_2",
+      "arity": 3,
+      "body": "(T #2 (M #1 0 0 #0))"
+     },
+     {
+      "name": "fn_3",
+      "arity": 3,
+      "body": "(fn_0 #2 0 (repeat (#1 (M 1 0 #0 0)) 1))"
+     },
+     {
+      "name": "fn_4",
+      "arity": 2,
+      "body": "(repeat (fn_2 #1 1 (fn_2 0 #0 (T (T l (M 1 0 -0.5 0)) (M 1 1.5708 0 0)))))"
+     },
+     {
+      "name": "fn_5",
+      "arity": 2,
+      "body": "(fn_3 #1 (repeat (fn_2 0 1 (fn_2 0 0.84375 #0)) 2))"
+     },
+     {
+      "name": "fn_6",
+      "arity": 3,
+      "body": "(C (C (fn_0 0 -0.5 (T (r_s 20 1))) (T (C (fn_2 1 1 (fn_3 0 (repeat (fn_2 2 1 (C (fn_0 0 0 (T (r_s 8 4))) #2)) 1) 0)) (fn_0 0 3 (T (r_s 10 6)))) (M 1 0 #1 0))) (fn_2 -1 1 #0))"
+     },
+     {
+      "name": "fn_7",
+      "arity": 3,
+      "body": "(C (C #2 (#1 (T (fn_2 0 #0 empt)))))"
+     },
+     {
+      "name": "fn_8",
+      "arity": 3,
+      "body": "(fn_0 #2 #1 (T (r_s #1 #0)))"
+     },
+     {
+      "name": "fn_9",
+      "arity": 3,
+      "body": "(fn_3 #2 (repeat (fn_2 0 1 (C (fn_2 0 1.125 (fn_2 0 0.75 (repeat (T l (M 1 0 -0.5 1.20711)) 8 (M 1 0.785398 0 0)))) (fn_2 0 0.84375 #1))) #0))"
+     }
+    ],
+    "null1_panics": 0,
+    "null1_totals": [
+     1856977,
+     1856371,
+     1854957,
+     1855563,
+     1859704
+    ],
+    "null1_mean": 1856714.4,
+    "spec1": 0.7997251115341744,
+    "null2_panics": 0,
+    "null2_totals": [
+     1392680,
+     1859906,
+     1859906,
+     1859906,
+     1859906
+    ],
+    "null2_mean": 1766460.8,
+    "spec2": 0.7506747484672713,
+    "null3_panics": 0,
+    "null3_totals": [
+     1859906,
+     1859906,
+     1859906,
+     1859906,
+     1859906
+    ],
+    "null3_mean": 1859906,
+    "spec3": 0.8014596588404793,
+    "learned_gain": 0.7906516182713331
+   },
+   {
+    "seed": 91033,
+    "orig": 1708820,
+    "learned_total": 367328,
+    "learned_rewrite": 349865,
+    "learned_lib": 17463,
+    "n_abstractions": 10,
+    "abstractions": [
+     {
+      "name": "fn_0",
+      "arity": 3,
+      "body": "(T (#2 (M 1 0 0 #1)) (M 1 0 #0 0))"
+     },
+     {
+      "name": "fn_1",
+      "arity": 3,
+      "body": "(C (T (fn_0 0 0 (repeat (repeat (T (C (fn_0 0 0 (T (r_s #2 3))) #1) (M 1 0 0 -3)) 1 (M 1 0 0 0)) 1)) (M 1 0 0 0.75)) (fn_0 0 -2.25 (T (r_s #0 4.5))))"
+     },
+     {
+      "name": "fn_2",
+      "arity": 3,
+      "body": "(T #2 (M #1 0 0 #0))"
+     },
+     {
+      "name": "fn_3",
+      "arity": 3,
+      "body": "(fn_0 #2 0 (repeat (#1 (M 1 0 #0 0)) 1))"
+     },
+     {
+      "name": "fn_4",
+      "arity": 2,
+      "body": "(repeat (fn_2 #1 1 (fn_2 0 #0 (T (T l (M 1 0 -0.5 0)) (M 1 1.5708 0 0)))))"
+     },
+     {
+      "name": "fn_5",
+      "arity": 3,
+      "body": "(C (C (fn_0 0 -0.5 (T (r_s 20 1))) (T (C (fn_2 1 1 (fn_3 0 (repeat (fn_2 2 1 (C (fn_0 0 0 (T (r_s 8 4))) #2)) 1) 0)) (fn_0 0 3 (T (r_s 10 6)))) (M 1 0 #1 0))) (fn_2 -1 1 #0))"
+     },
+     {
+      "name": "fn_6",
+      "arity": 2,
+      "body": "(fn_3 #1 (repeat (fn_2 0 1 (fn_2 0 0.84375 #0)) 2))"
+     },
+     {
+      "name": "fn_7",
+      "arity": 3,
+      "body": "(C (C #2 (#1 (T (fn_2 0 #0 empt)))))"
+     },
+     {
+      "name": "fn_8",
+      "arity": 3,
+      "body": "(fn_0 #2 #1 (T (r_s #1 #0)))"
+     },
+     {
+      "name": "fn_9",
+      "arity": 3,
+      "body": "(fn_0 #2 #1 (T (fn_2 0 #0 c)))"
+     }
+    ],
+    "null1_panics": 0,
+    "null1_totals": [
+     1721334,
+     1730727,
+     1728505,
+     1725475,
+     1729313
+    ],
+    "null1_mean": 1727070.8,
+    "spec1": 0.7957203216254491,
+    "null2_panics": 0,
+    "null2_totals": [
+     1726283,
+     1726283,
+     1726283,
+     1726283,
+     1726283
+    ],
+    "null2_mean": 1726283,
+    "spec2": 0.7952593017403823,
+    "null3_panics": 0,
+    "null3_totals": [
+     1726283,
+     1726283,
+     1726283,
+     1726283,
+     1726283
+    ],
+    "null3_mean": 1726283,
+    "spec3": 0.7952593017403823,
+    "learned_gain": 0.7850399691014852
+   },
+   {
+    "seed": 91034,
+    "orig": 1749422,
+    "learned_total": 373994,
+    "learned_rewrite": 356531,
+    "learned_lib": 17463,
+    "n_abstractions": 10,
+    "abstractions": [
+     {
+      "name": "fn_0",
+      "arity": 3,
+      "body": "(T (#2 (M 1 0 0 #1)) (M 1 0 #0 0))"
+     },
+     {
+      "name": "fn_1",
+      "arity": 3,
+      "body": "(C (T (fn_0 0 0 (repeat (repeat (T (C (fn_0 0 0 (T (r_s #2 3))) #1) (M 1 0 0 -3)) 1 (M 1 0 0 0)) 1)) (M 1 0 0 0.75)) (fn_0 0 -2.25 (T (r_s #0 4.5))))"
+     },
+     {
+      "name": "fn_2",
+      "arity": 3,
+      "body": "(T #2 (M #1 0 0 #0))"
+     },
+     {
+      "name": "fn_3",
+      "arity": 3,
+      "body": "(fn_0 #2 0 (repeat (#1 (M 1 0 #0 0)) 1))"
+     },
+     {
+      "name": "fn_4",
+      "arity": 2,
+      "body": "(repeat (fn_2 #1 1 (fn_2 0 #0 (T (T l (M 1 0 -0.5 0)) (M 1 1.5708 0 0)))))"
+     },
+     {
+      "name": "fn_5",
+      "arity": 2,
+      "body": "(fn_3 #1 (repeat (fn_2 0 1 (fn_2 0 0.84375 #0)) 2))"
+     },
+     {
+      "name": "fn_6",
+      "arity": 3,
+      "body": "(C (C (fn_0 0 -0.5 (T (r_s 20 1))) (T (C (fn_2 1 1 (fn_3 0 (repeat (fn_2 2 1 (C (fn_0 0 0 (T (r_s 8 4))) #2)) 1) 0)) (fn_0 0 3 (T (r_s 10 6)))) (M 1 0 #1 0))) (fn_2 -1 1 #0))"
+     },
+     {
+      "name": "fn_7",
+      "arity": 3,
+      "body": "(C (C #2 (#1 (T (fn_2 0 #0 empt)))))"
+     },
+     {
+      "name": "fn_8",
+      "arity": 3,
+      "body": "(fn_0 #2 #1 (T (r_s #1 #0)))"
+     },
+     {
+      "name": "fn_9",
+      "arity": 3,
+      "body": "(fn_0 #2 #1 (T (fn_2 0 #0 c)))"
+     }
+    ],
+    "null1_panics": 0,
+    "null1_totals": [
+     1760320,
+     1770420,
+     1760017,
+     1768703,
+     1763350
+    ],
+    "null1_mean": 1764562,
+    "spec1": 0.794872820851687,
+    "null2_panics": 0,
+    "null2_totals": [
+     1766885,
+     1766885,
+     1766885,
+     1766885,
+     1766885
+    ],
+    "null2_mean": 1766885,
+    "spec2": 0.7962006879986647,
+    "null3_panics": 0,
+    "null3_totals": [
+     1766885,
+     1766885,
+     1766885,
+     1766885,
+     1766885
+    ],
+    "null3_mean": 1766885,
+    "spec3": 0.7962006879986647,
+    "learned_gain": 0.7862185338929086
+   },
+   {
+    "seed": 91035,
+    "orig": 1644685,
+    "learned_total": 362278,
+    "learned_rewrite": 344815,
+    "learned_lib": 17463,
+    "n_abstractions": 10,
+    "abstractions": [
+     {
+      "name": "fn_0",
+      "arity": 3,
+      "body": "(T (#2 (M 1 0 0 #1)) (M 1 0 #0 0))"
+     },
+     {
+      "name": "fn_1",
+      "arity": 3,
+      "body": "(C (T (fn_0 0 0 (repeat (repeat (T (C (fn_0 0 0 (T (r_s #2 3))) #1) (M 1 0 0 -3)) 1 (M 1 0 0 0)) 1)) (M 1 0 0 0.75)) (fn_0 0 -2.25 (T (r_s #0 4.5))))"
+     },
+     {
+      "name": "fn_2",
+      "arity": 3,
+      "body": "(T #2 (M #1 0 0 #0))"
+     },
+     {
+      "name": "fn_3",
+      "arity": 3,
+      "body": "(fn_0 #2 0 (repeat (#1 (M 1 0 #0 0)) 1))"
+     },
+     {
+      "name": "fn_4",
+      "arity": 2,
+      "body": "(repeat (fn_2 #1 1 (fn_2 0 #0 (T (T l (M 1 0 -0.5 0)) (M 1 1.5708 0 0)))))"
+     },
+     {
+      "name": "fn_5",
+      "arity": 2,
+      "body": "(fn_3 #1 (repeat (fn_2 0 1 (fn_2 0 0.84375 #0)) 2))"
+     },
+     {
+      "name": "fn_6",
+      "arity": 3,
+      "body": "(C (C (fn_0 0 -0.5 (T (r_s 20 1))) (T (C (fn_2 1 1 (fn_3 0 (repeat (fn_2 2 1 (C (fn_0 0 0 (T (r_s 8 4))) #2)) 1) 0)) (fn_0 0 3 (T (r_s 10 6)))) (M 1 0 #1 0))) (fn_2 -1 1 #0))"
+     },
+     {
+      "name": "fn_7",
+      "arity": 3,
+      "body": "(C (C #2 (#1 (T (fn_2 0 #0 empt)))))"
+     },
+     {
+      "name": "fn_8",
+      "arity": 3,
+      "body": "(fn_0 #2 #1 (T (r_s #1 #0)))"
+     },
+     {
+      "name": "fn_9",
+      "arity": 3,
+      "body": "(fn_0 #2 #1 (T (fn_2 0 #0 c)))"
+     }
+    ],
+    "null1_panics": 0,
+    "null1_totals": [
+     1662249,
+     1662047,
+     1661239,
+     1665986,
+     1668612
+    ],
+    "null1_mean": 1664026.6,
+    "spec1": 0.7914880965048019,
+    "null2_panics": 0,
+    "null2_totals": [
+     1662148,
+     1662148,
+     1662148,
+     1662148,
+     1662148
+    ],
+    "null2_mean": 1662148,
+    "spec2": 0.7903458717018761,
+    "null3_panics": 0,
+    "null3_totals": [
+     1662148,
+     1662148,
+     1662148,
+     1662148,
+     1662148
+    ],
+    "null3_mean": 1662148,
+    "spec3": 0.7903458717018761,
+    "learned_gain": 0.7797280330276011
+   },
+   {
+    "seed": 91036,
+    "orig": 1767905,
+    "learned_total": 382680,
+    "learned_rewrite": 359157,
+    "learned_lib": 23523,
+    "n_abstractions": 10,
+    "abstractions": [
+     {
+      "name": "fn_0",
+      "arity": 3,
+      "body": "(T (#2 (M 1 0 0 #1)) (M 1 0 #0 0))"
+     },
+     {
+      "name": "fn_1",
+      "arity": 3,
+      "body": "(C (T (fn_0 0 0 (repeat (repeat (T (C (fn_0 0 0 (T (r_s #2 3))) #1) (M 1 0 0 -3)) 1 (M 1 0 0 0)) 1)) (M 1 0 0 0.75)) (fn_0 0 -2.25 (T (r_s #0 4.5))))"
+     },
+     {
+      "name": "fn_2",
+      "arity": 3,
+      "body": "(T #2 (M #1 0 0 #0))"
+     },
+     {
+      "name": "fn_3",
+      "arity": 3,
+      "body": "(fn_0 #2 0 (repeat (#1 (M 1 0 #0 0)) 1))"
+     },
+     {
+      "name": "fn_4",
+      "arity": 2,
+      "body": "(repeat (fn_2 #1 1 (fn_2 0 #0 (T (T l (M 1 0 -0.5 0)) (M 1 1.5708 0 0)))))"
+     },
+     {
+      "name": "fn_5",
+      "arity": 3,
+      "body": "(C (C (fn_0 0 -0.5 (T (r_s 20 1))) (T (C (fn_2 1 1 (fn_3 0 (repeat (fn_2 2 1 (C (fn_0 0 0 (T (r_s 8 4))) #2)) 1) 0)) (fn_0 0 3 (T (r_s 10 6)))) (M 1 0 #1 0))) (fn_2 -1 1 #0))"
+     },
+     {
+      "name": "fn_6",
+      "arity": 2,
+      "body": "(fn_3 #1 (repeat (fn_2 0 1 (fn_2 0 0.84375 #0)) 2))"
+     },
+     {
+      "name": "fn_7",
+      "arity": 2,
+      "body": "(C (C (C (C (C (fn_0 -7.125 0.75 (T (r_s 0.75 1.5))) (fn_0 -6 0.75 (T (fn_2 0 1.5 c)))) (fn_0 0.75 0.75 (T (fn_2 0 12 empt)))) (fn_0 7.125 0.75 (T (r_s 0.75 1.5)))) (fn_1 15 #1 13.5)) (fn_2 -4.5 1 #0))"
+     },
+     {
+      "name": "fn_8",
+      "arity": 3,
+      "body": "(C (C #2 (#1 (T (fn_2 0 #0 empt)))))"
+     },
+     {
+      "name": "fn_9",
+      "arity": 3,
+      "body": "(fn_3 #2 (repeat (fn_2 0 1 (C (fn_2 0 1.125 (fn_2 0 0.75 (repeat (T l (M 1 0 -0.5 1.20711)) 8 (M 1 0.785398 0 0)))) (fn_2 0 0.84375 #1))) #0))"
+     }
+    ],
+    "null1_panics": 0,
+    "null1_totals": [
+     1792236,
+     1783045,
+     1790216,
+     1790519,
+     1797892
+    ],
+    "null1_mean": 1790781.6,
+    "spec1": 0.7964803538651681,
+    "null2_panics": 0,
+    "null2_totals": [
+     1791428,
+     1791428,
+     1791428,
+     1791428,
+     1339655
+    ],
+    "null2_mean": 1701073.4,
+    "spec2": 0.745737695181585,
+    "null3_panics": 0,
+    "null3_totals": [
+     1791428,
+     1791428,
+     1791428,
+     1791428,
+     1791428
+    ],
+    "null3_mean": 1791428,
+    "spec3": 0.7968459843713321,
+    "learned_gain": 0.7835404051688297
+   },
+   {
+    "seed": 91037,
+    "orig": 1735383,
+    "learned_total": 396315,
+    "learned_rewrite": 376428,
+    "learned_lib": 19887,
+    "n_abstractions": 10,
+    "abstractions": [
+     {
+      "name": "fn_0",
+      "arity": 3,
+      "body": "(T (#2 (M 1 0 0 #1)) (M 1 0 #0 0))"
+     },
+     {
+      "name": "fn_1",
+      "arity": 3,
+      "body": "(C (T (fn_0 0 0 (repeat (repeat (T (C (fn_0 0 0 (T (r_s #2 3))) #1) (M 1 0 0 -3)) 1 (M 1 0 0 0)) 1)) (M 1 0 0 0.75)) (fn_0 0 -2.25 (T (r_s #0 4.5))))"
+     },
+     {
+      "name": "fn_2",
+      "arity": 3,
+      "body": "(T #2 (M #1 0 0 #0))"
+     },
+     {
+      "name": "fn_3",
+      "arity": 3,
+      "body": "(fn_0 #2 0 (repeat (#1 (M 1 0 #0 0)) 1))"
+     },
+     {
+      "name": "fn_4",
+      "arity": 2,
+      "body": "(repeat (fn_2 #1 1 (fn_2 0 #0 (T (T l (M 1 0 -0.5 0)) (M 1 1.5708 0 0)))))"
+     },
+     {
+      "name": "fn_5",
+      "arity": 3,
+      "body": "(C (C (fn_0 0 -0.5 (T (r_s 20 1))) (T (C (fn_2 1 1 (fn_3 0 (repeat (fn_2 2 1 (C (fn_0 0 0 (T (r_s 8 4))) #2)) 1) 0)) (fn_0 0 3 (T (r_s 10 6)))) (M 1 0 #1 0))) (fn_2 -1 1 #0))"
+     },
+     {
+      "name": "fn_6",
+      "arity": 2,
+      "body": "(fn_3 #1 (repeat (fn_2 0 1 (fn_2 0 0.84375 #0)) 2))"
+     },
+     {
+      "name": "fn_7",
+      "arity": 3,
+      "body": "(C (C #2 (#1 (T (fn_2 0 #0 empt)))))"
+     },
+     {
+      "name": "fn_8",
+      "arity": 1,
+      "body": "(fn_0 #0 0.75 (T (r_s 0.75 1.5)))"
+     },
+     {
+      "name": "fn_9",
+      "arity": 3,
+      "body": "(fn_3 #2 (repeat (fn_2 0 1 (C (fn_2 0 1.125 (fn_2 0 0.75 (repeat (T l (M 1 0 -0.5 1.20711)) 8 (M 1 0.785398 0 0)))) (fn_2 0 0.84375 #1))) #0))"
+     }
+    ],
+    "null1_panics": 0,
+    "null1_totals": [
+     1760421,
+     1755270,
+     1754462,
+     1761835,
+     1753250
+    ],
+    "null1_mean": 1757047.6,
+    "spec1": 0.7841108274081284,
+    "null2_panics": 0,
+    "null2_totals": [
+     1755270,
+     1311981,
+     1755270,
+     1755270,
+     1755270
+    ],
+    "null2_mean": 1666612.2,
+    "spec2": 0.7319981813812858,
+    "null3_panics": 0,
+    "null3_totals": [
+     1755270,
+     1755270,
+     1755270,
+     1755270,
+     1755270
+    ],
+    "null3_mean": 1755270,
+    "spec3": 0.7830865002134976,
+    "learned_gain": 0.7716267820993983
+   },
+   {
+    "seed": 91038,
+    "orig": 1732151,
+    "learned_total": 348845,
+    "learned_rewrite": 331382,
+    "learned_lib": 17463,
+    "n_abstractions": 10,
+    "abstractions": [
+     {
+      "name": "fn_0",
+      "arity": 3,
+      "body": "(T (#2 (M 1 0 0 #1)) (M 1 0 #0 0))"
+     },
+     {
+      "name": "fn_1",
+      "arity": 3,
+      "body": "(C (T (fn_0 0 0 (repeat (repeat (T (C (fn_0 0 0 (T (r_s #2 3))) #1) (M 1 0 0 -3)) 1 (M 1 0 0 0)) 1)) (M 1 0 0 0.75)) (fn_0 0 -2.25 (T (r_s #0 4.5))))"
+     },
+     {
+      "name": "fn_2",
+      "arity": 3,
+      "body": "(T #2 (M #1 0 0 #0))"
+     },
+     {
+      "name": "fn_3",
+      "arity": 3,
+      "body": "(fn_0 #2 0 (repeat (#1 (M 1 0 #0 0)) 1))"
+     },
+     {
+      "name": "fn_4",
+      "arity": 2,
+      "body": "(repeat (fn_2 #1 1 (fn_2 0 #0 (T (T l (M 1 0 -0.5 0)) (M 1 1.5708 0 0)))))"
+     },
+     {
+      "name": "fn_5",
+      "arity": 3,
+      "body": "(C (C (fn_0 0 -0.5 (T (r_s 20 1))) (T (C (fn_2 1 1 (fn_3 0 (repeat (fn_2 2 1 (C (fn_0 0 0 (T (r_s 8 4))) #2)) 1) 0)) (fn_0 0 3 (T (r_s 10 6)))) (M 1 0 #1 0))) (fn_2 -1 1 #0))"
+     },
+     {
+      "name": "fn_6",
+      "arity": 2,
+      "body": "(fn_3 #1 (repeat (fn_2 0 1 (fn_2 0 0.84375 #0)) 2))"
+     },
+     {
+      "name": "fn_7",
+      "arity": 3,
+      "body": "(C (C #2 (#1 (T (fn_2 0 #0 empt)))))"
+     },
+     {
+      "name": "fn_8",
+      "arity": 3,
+      "body": "(fn_0 #2 #1 (T (r_s #1 #0)))"
+     },
+     {
+      "name": "fn_9",
+      "arity": 3,
+      "body": "(fn_0 #2 #1 (T (fn_2 0 #0 c)))"
+     }
+    ],
+    "null1_panics": 0,
+    "null1_totals": [
+     1743756,
+     1749917,
+     1753856,
+     1740423,
+     1746786
+    ],
+    "null1_mean": 1746947.6,
+    "spec1": 0.8071482220660902,
+    "null2_panics": 0,
+    "null2_totals": [
+     1749614,
+     1749614,
+     1749614,
+     1749614,
+     1749614
+    ],
+    "null2_mean": 1749614,
+    "spec2": 0.8086875797779755,
+    "null3_panics": 0,
+    "null3_totals": [
+     1749614,
+     1749614,
+     1749614,
+     1749614,
+     1749614
+    ],
+    "null3_mean": 1749614,
+    "spec3": 0.8086875797779755,
+    "learned_gain": 0.7986058952135235
+   },
+   {
+    "seed": 91039,
+    "orig": 1719324,
+    "learned_total": 380963,
+    "learned_rewrite": 361076,
+    "learned_lib": 19887,
+    "n_abstractions": 10,
+    "abstractions": [
+     {
+      "name": "fn_0",
+      "arity": 3,
+      "body": "(T (#2 (M 1 0 0 #1)) (M 1 0 #0 0))"
+     },
+     {
+      "name": "fn_1",
+      "arity": 3,
+      "body": "(C (T (fn_0 0 0 (repeat (repeat (T (C (fn_0 0 0 (T (r_s #2 3))) #1) (M 1 0 0 -3)) 1 (M 1 0 0 0)) 1)) (M 1 0 0 0.75)) (fn_0 0 -2.25 (T (r_s #0 4.5))))"
+     },
+     {
+      "name": "fn_2",
+      "arity": 3,
+      "body": "(T #2 (M #1 0 0 #0))"
+     },
+     {
+      "name": "fn_3",
+      "arity": 3,
+      "body": "(fn_0 #2 0 (repeat (#1 (M 1 0 #0 0)) 1))"
+     },
+     {
+      "name": "fn_4",
+      "arity": 2,
+      "body": "(repeat (fn_2 #1 1 (fn_2 0 #0 (T (T l (M 1 0 -0.5 0)) (M 1 1.5708 0 0)))))"
+     },
+     {
+      "name": "fn_5",
+      "arity": 3,
+      "body": "(C (C (fn_0 0 -0.5 (T (r_s 20 1))) (T (C (fn_2 1 1 (fn_3 0 (repeat (fn_2 2 1 (C (fn_0 0 0 (T (r_s 8 4))) #2)) 1) 0)) (fn_0 0 3 (T (r_s 10 6)))) (M 1 0 #1 0))) (fn_2 -1 1 #0))"
+     },
+     {
+      "name": "fn_6",
+      "arity": 3,
+      "body": "(C (C #2 (fn_1 16.5 (fn_3 6.375 (repeat (fn_2 0 1 (fn_2 0 0.84375 #1)) 2) -3.1875) 15)) (fn_2 -4.5 1 #0))"
+     },
+     {
+      "name": "fn_7",
+      "arity": 3,
+      "body": "(C (C #2 (fn_1 15 (fn_3 5.625 (repeat (fn_2 0 1 (fn_2 0 0.84375 #1)) 2) -2.8125) 13.5)) (fn_2 -4.5 1 #0))"
+     },
+     {
+      "name": "fn_8",
+      "arity": 3,
+      "body": "(fn_0 #2 0.75 (T (fn_2 0 #1 #0)))"
+     },
+     {
+      "name": "fn_9",
+      "arity": 3,
+      "body": "(fn_0 #2 #1 (T (r_s #1 #0)))"
+     }
+    ],
+    "null1_panics": 0,
+    "null1_totals": [
+     1735070,
+     1737292,
+     1739009,
+     1746281,
+     1741433
+    ],
+    "null1_mean": 1739817,
+    "spec1": 0.790342018142014,
+    "null2_panics": 0,
+    "null2_totals": [
+     1739211,
+     1739211,
+     1739211,
+     1739211,
+     1739211
+    ],
+    "null2_mean": 1739211,
+    "spec2": 0.7899895540340274,
+    "null3_panics": 0,
+    "null3_totals": [
+     1739211,
+     1739211,
+     1739211,
+     1739211,
+     1739211
+    ],
+    "null3_mean": 1739211,
+    "spec3": 0.7899895540340274,
+    "learned_gain": 0.7784227987278721
+   }
+  ]
+ }
+}

@@ -1,0 +1,150 @@
+{
+ "tasks": {
+  "full": {
+   "k_ref": 9,
+   "bias_rates": {
+    "9": 0.4
+   },
+   "free_ladder": {
+    "1000": 0.0,
+    "2000": 0.0,
+    "4000": 0.0,
+    "8000": 0.0
+   },
+   "budget": 8000,
+   "free_rate": 0.0,
+   "family": "poly"
+  },
+  "truncated": {
+   "k_ref": 8,
+   "bias_rates": {
+    "8": 1.0
+   },
+   "free_ladder": {
+    "1000": 0.0,
+    "2000": 0.25,
+    "4000": 0.4,
+    "8000": 0.75
+   },
+   "budget": 2000,
+   "free_rate": 0.25,
+   "family": "poly"
+  },
+  "cyclic": {
+   "k_ref": 5,
+   "bias_rates": {
+    "5": 1.0
+   },
+   "free_ladder": {
+    "1000": 0.0,
+    "2000": 0.0,
+    "4000": 0.1,
+    "8000": 0.15
+   },
+   "budget": 4000,
+   "free_rate": 0.1,
+   "family": "poly"
+  },
+  "negacyclic": {
+   "k_ref": 9,
+   "bias_rates": {
+    "9": 0.45
+   },
+   "free_ladder": {
+    "1000": 0.0,
+    "2000": 0.0,
+    "4000": 0.0,
+    "8000": 0.0
+   },
+   "budget": 8000,
+   "free_rate": 0.0,
+   "family": "poly"
+  },
+  "trunc_le4": {
+   "k_ref": 8,
+   "bias_rates": {
+    "6": 0.0,
+    "7": 0.0,
+    "8": 0.1
+   },
+   "free_ladder": {
+    "1000": 0.0,
+    "2000": 0.0,
+    "4000": 0.0,
+    "8000": 0.0
+   },
+   "budget": 8000,
+   "free_rate": 0.0,
+   "family": "poly"
+  },
+  "trunc_le5": {
+   "k_ref": 9,
+   "bias_rates": {
+    "7": 0.0,
+    "8": 0.0,
+    "9": 0.6
+   },
+   "free_ladder": {
+    "1000": 0.0,
+    "2000": 0.0,
+    "4000": 0.0,
+    "8000": 0.0
+   },
+   "budget": 8000,
+   "free_rate": 0.0,
+   "family": "poly"
+  },
+  "mat222": {
+   "k_ref": 8,
+   "bias_rates": {
+    "7": 0.0,
+    "8": 0.3,
+    "9": 0.25
+   },
+   "free_ladder": {
+    "1000": 0.0,
+    "2000": 0.0,
+    "4000": 0.0,
+    "8000": 0.05
+   },
+   "budget": 8000,
+   "free_rate": 0.05,
+   "family": "matrix"
+  },
+  "mat222T": {
+   "k_ref": 9,
+   "bias_rates": {
+    "7": 0.0,
+    "8": 0.1,
+    "9": 0.4
+   },
+   "free_ladder": {
+    "1000": 0.0,
+    "2000": 0.0,
+    "4000": 0.1,
+    "8000": 0.4
+   },
+   "budget": 4000,
+   "free_rate": 0.1,
+   "family": "matrix"
+  },
+  "mat222R": {
+   "k_ref": 9,
+   "bias_rates": {
+    "7": 0.0,
+    "8": 0.1,
+    "9": 0.5
+   },
+   "free_ladder": {
+    "1000": 0.0,
+    "2000": 0.05,
+    "4000": 0.2,
+    "8000": 0.35
+   },
+   "budget": 4000,
+   "free_rate": 0.2,
+   "family": "matrix"
+  }
+ },
+ "verdict": "706 titration done"
+}
