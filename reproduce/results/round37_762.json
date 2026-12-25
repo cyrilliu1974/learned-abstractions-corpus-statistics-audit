@@ -1,0 +1,845 @@
+{
+ "domains": {
+  "nuts-bolts": {
+   "per_seed": [
+    {
+     "seed": 102100,
+     "n_candidates": 119,
+     "recovery_l2f": 0.7078311484745126,
+     "l2f_repro_eq": true,
+     "l2f_relax": {},
+     "recovery_symbol": 0.5163130580783026,
+     "symbol_relax": {},
+     "symbol_fallback": 0,
+     "recovery_random_draws": [
+      0.5561879546081637,
+      0.7073864470262242,
+      0.5736795449075079,
+      0.5956181496897364,
+      0.473621719042615
+     ],
+     "recovery_random": 0.5812987630548494,
+     "greedy_fallback_slots": 0,
+     "recovery_greedy_ceiling": 0.7281391812796835,
+     "void": {
+      "V1_cap_ge_card": false,
+      "card_bits_median": 12.084476237453893,
+      "V2_entropy": 2.9393833589688207,
+      "V3_unused_frac": 0.0
+     }
+    },
+    {
+     "seed": 102101,
+     "n_candidates": 113,
+     "recovery_l2f": 0.7412027726451402,
+     "l2f_repro_eq": true,
+     "l2f_relax": {
+      "stage2": 1
+     },
+     "recovery_symbol": 0.5734338244623369,
+     "symbol_relax": {
+      "stage2": 3
+     },
+     "symbol_fallback": 0,
+     "recovery_random_draws": [
+      0.5579678547000944,
+      0.5672474365574399,
+      0.4227510904930589,
+      0.4793123513378319,
+      0.5638596527047582
+     ],
+     "recovery_random": 0.5182276771586367,
+     "greedy_fallback_slots": 0,
+     "recovery_greedy_ceiling": 0.733985320089427,
+     "void": {
+      "V1_cap_ge_card": false,
+      "card_bits_median": 12.084476237453893,
+      "V2_entropy": 2.9449279861426154,
+      "V3_unused_frac": 0.0
+     }
+    },
+    {
+     "seed": 102102,
+     "n_candidates": 117,
+     "recovery_l2f": 0.7088651555943449,
+     "l2f_repro_eq": true,
+     "l2f_relax": {
+      "stage2": 2
+     },
+     "recovery_symbol": 0.6678409161259734,
+     "symbol_relax": {
+      "stage2": 2
+     },
+     "symbol_fallback": 0,
+     "recovery_random_draws": [
+      0.6949870671496542,
+      0.472632639101752,
+      0.4305408543684043,
+      0.586402463054931,
+      0.7026123904709128
+     ],
+     "recovery_random": 0.5774350828291309,
+     "greedy_fallback_slots": 0,
+     "recovery_greedy_ceiling": 0.7294535285617432,
+     "void": {
+      "V1_cap_ge_card": false,
+      "card_bits_median": 12.084476237453893,
+      "V2_entropy": 2.957765711495032,
+      "V3_unused_frac": 0.0
+     }
+    },
+    {
+     "seed": 102103,
+     "n_candidates": 119,
+     "recovery_l2f": 0.62269720146443,
+     "l2f_repro_eq": true,
+     "l2f_relax": {
+      "stage2": 3
+     },
+     "recovery_symbol": 0.6413112001392466,
+     "symbol_relax": {
+      "stage2": 3
+     },
+     "symbol_fallback": 0,
+     "recovery_random_draws": [
+      0.740585859738269,
+      0.5000811784477803,
+      0.47053514880521413,
+      0.571139379738152,
+      0.5937420924147151
+     ],
+     "recovery_random": 0.5752167318288262,
+     "greedy_fallback_slots": 0,
+     "recovery_greedy_ceiling": 0.7417677009239716,
+     "void": {
+      "V1_cap_ge_card": false,
+      "card_bits_median": 12.084476237453893,
+      "V2_entropy": 2.8971693304905783,
+      "V3_unused_frac": 0.0
+     }
+    },
+    {
+     "seed": 102104,
+     "n_candidates": 120,
+     "recovery_l2f": 0.6559349956719627,
+     "l2f_repro_eq": true,
+     "l2f_relax": {
+      "stage2": 4
+     },
+     "recovery_symbol": 0.6918555008692815,
+     "symbol_relax": {
+      "stage2": 4
+     },
+     "symbol_fallback": 0,
+     "recovery_random_draws": [
+      0.5983434418845259,
+      0.5544076173456566,
+      0.47796521992161034,
+      0.3797033420677878,
+      0.3887576842869467
+     ],
+     "recovery_random": 0.4798354611013055,
+     "greedy_fallback_slots": 0,
+     "recovery_greedy_ceiling": 0.6348576744404781,
+     "void": {
+      "V1_cap_ge_card": false,
+      "card_bits_median": 12.084476237453893,
+      "V2_entropy": 2.9773473057771978,
+      "V3_unused_frac": 0.0
+     }
+    },
+    {
+     "seed": 102105,
+     "n_candidates": 116,
+     "recovery_l2f": 0.6491380939534575,
+     "l2f_repro_eq": true,
+     "l2f_relax": {
+      "stage2": 4
+     },
+     "recovery_symbol": 0.5994520848330792,
+     "symbol_relax": {
+      "stage2": 4
+     },
+     "symbol_fallback": 0,
+     "recovery_random_draws": [
+      0.5421893235887723,
+      0.4349491396808589,
+      0.30803854160505384,
+      0.38147475449851626,
+      0.3602015658428704
+     ],
+     "recovery_random": 0.40537066504321434,
+     "greedy_fallback_slots": 0,
+     "recovery_greedy_ceiling": 0.6421441689159849,
+     "void": {
+      "V1_cap_ge_card": false,
+      "card_bits_median": 12.084476237453893,
+      "V2_entropy": 2.9484419196801284,
+      "V3_unused_frac": 0.0
+     }
+    },
+    {
+     "seed": 102106,
+     "n_candidates": 122,
+     "recovery_l2f": 0.601991444997463,
+     "l2f_repro_eq": true,
+     "l2f_relax": {
+      "stage2": 3
+     },
+     "recovery_symbol": 0.4467885491912646,
+     "symbol_relax": {
+      "stage2": 3
+     },
+     "symbol_fallback": 0,
+     "recovery_random_draws": [
+      0.3965629648475842,
+      0.5123446171282195,
+      0.6303163384936084,
+      0.4285379734849854,
+      0.41977769714597135
+     ],
+     "recovery_random": 0.47750791822007377,
+     "greedy_fallback_slots": 0,
+     "recovery_greedy_ceiling": 0.7306215025753189,
+     "void": {
+      "V1_cap_ge_card": false,
+      "card_bits_median": 12.050119862411886,
+      "V2_entropy": 2.966035887286285,
+      "V3_unused_frac": 0.0
+     }
+    },
+    {
+     "seed": 102107,
+     "n_candidates": 120,
+     "recovery_l2f": 0.5683242350101931,
+     "l2f_repro_eq": true,
+     "l2f_relax": {
+      "stage2": 4
+     },
+     "recovery_symbol": 0.415615645161057,
+     "symbol_relax": {
+      "stage2": 4
+     },
+     "symbol_fallback": 0,
+     "recovery_random_draws": [
+      0.5620405322699894,
+      0.5675935719008671,
+      0.47187670457915976,
+      0.7505516144761001,
+      0.4078706162022013
+     ],
+     "recovery_random": 0.5519866078856636,
+     "greedy_fallback_slots": 0,
+     "recovery_greedy_ceiling": 0.743975646492166,
+     "void": {
+      "V1_cap_ge_card": false,
+      "card_bits_median": 12.050119862411886,
+      "V2_entropy": 2.937960691053123,
+      "V3_unused_frac": 0.0
+     }
+    },
+    {
+     "seed": 102108,
+     "n_candidates": 122,
+     "recovery_l2f": 0.6519440916296387,
+     "l2f_repro_eq": true,
+     "l2f_relax": {
+      "stage2": 3
+     },
+     "recovery_symbol": 0.3764827012908099,
+     "symbol_relax": {
+      "stage2": 3
+     },
+     "symbol_fallback": 0,
+     "recovery_random_draws": [
+      0.510306646468312,
+      0.5783551281456194,
+      0.5452543009414177,
+      0.7219814642119196,
+      0.49496377377280226
+     ],
+     "recovery_random": 0.5701722627080141,
+     "greedy_fallback_slots": 0,
+     "recovery_greedy_ceiling": 0.6510917098132215,
+     "void": {
+      "V1_cap_ge_card": false,
+      "card_bits_median": 11.941714167875311,
+      "V2_entropy": 2.951829917960441,
+      "V3_unused_frac": 0.0
+     }
+    },
+    {
+     "seed": 102109,
+     "n_candidates": 122,
+     "recovery_l2f": 0.6469950125954083,
+     "l2f_repro_eq": true,
+     "l2f_relax": {
+      "stage2": 3
+     },
+     "recovery_symbol": 0.7487952060585581,
+     "symbol_relax": {
+      "stage2": 3
+     },
+     "symbol_fallback": 0,
+     "recovery_random_draws": [
+      0.6137451652340629,
+      0.4193727095137752,
+      0.4189332842182508,
+      0.696650070989664,
+      0.5421188420635876
+     ],
+     "recovery_random": 0.5381640144038681,
+     "greedy_fallback_slots": 0,
+     "recovery_greedy_ceiling": 0.6443584608222619,
+     "void": {
+      "V1_cap_ge_card": false,
+      "card_bits_median": 12.050119862411886,
+      "V2_entropy": 2.945209652720987,
+      "V3_unused_frac": 0.0
+     }
+    },
+    {
+     "seed": 102110,
+     "n_candidates": 124,
+     "recovery_l2f": 0.6005267841660946,
+     "l2f_repro_eq": true,
+     "l2f_relax": {
+      "stage2": 3
+     },
+     "recovery_symbol": 0.5058690004141475,
+     "symbol_relax": {
+      "stage2": 3
+     },
+     "symbol_fallback": 0,
+     "recovery_random_draws": [
+      0.5171584608616274,
+      0.6073294077690633,
+      0.5391584350669729,
+      0.7268818991744278,
+      0.4455138080218509
+     ],
+     "recovery_random": 0.5672084021787884,
+     "greedy_fallback_slots": 0,
+     "recovery_greedy_ceiling": 0.7273161091916385,
+     "void": {
+      "V1_cap_ge_card": false,
+      "card_bits_median": 12.01576348736988,
+      "V2_entropy": 2.947019610967565,
+      "V3_unused_frac": 0.0
+     }
+    },
+    {
+     "seed": 102111,
+     "n_candidates": 119,
+     "recovery_l2f": 0.639190410635073,
+     "l2f_repro_eq": true,
+     "l2f_relax": {
+      "stage2": 4
+     },
+     "recovery_symbol": 0.5921405031079221,
+     "symbol_relax": {
+      "stage2": 4
+     },
+     "symbol_fallback": 0,
+     "recovery_random_draws": [
+      0.546916412887795,
+      0.6727573595872791,
+      0.7692447818892273,
+      0.47908027755760435,
+      0.5198100482527499
+     ],
+     "recovery_random": 0.5975617760349311,
+     "greedy_fallback_slots": 0,
+     "recovery_greedy_ceiling": 0.6338534061991573,
+     "void": {
+      "V1_cap_ge_card": false,
+      "card_bits_median": 12.01576348736988,
+      "V2_entropy": 2.9473084075397704,
+      "V3_unused_frac": 0.0
+     }
+    }
+   ],
+   "l2f_repro_all": true,
+   "recovery_l2f": {
+    "mean": 0.6495534455698099,
+    "ci95": [
+     0.6236812879581268,
+     0.6771008671871773
+    ]
+   },
+   "recovery_symbol": {
+    "mean": 0.564658182477665,
+    "ci95": [
+     0.5023270791637671,
+     0.6271134718535565
+    ]
+   },
+   "recovery_random": {
+    "mean": 0.5366654468706085,
+    "ci95": [
+     0.5023485444980135,
+     0.5642858732439046
+    ]
+   },
+   "recovery_greedy_ceiling": {
+    "mean": 0.6951303674420877,
+    "ci95": [
+     0.6671016125566311,
+     0.7197566792459126
+    ]
+   },
+   "delta_symbol_l2f": {
+    "mean": -0.08489526309214493,
+    "ci95": [
+     -0.1430706910951133,
+     -0.025317010315211986
+    ],
+    "seeds_up": 3
+   },
+   "delta_ceiling_l2f": {
+    "mean": 0.045576921872277805,
+    "ci95": [
+     0.009230366748621146,
+     0.08484066968875871
+    ],
+    "seeds_up": 6
+   },
+   "delta_symbol_random": {
+    "mean": 0.027992735607056448,
+    "ci95": [
+     -0.04422334002169647,
+     0.1030108379535208
+    ],
+    "seeds_up": 6
+   }
+  },
+  "dials": {
+   "per_seed": [
+    {
+     "seed": 102100,
+     "n_candidates": 342,
+     "recovery_l2f": 0.12296334234472804,
+     "l2f_repro_eq": true,
+     "l2f_relax": {
+      "stage1": 1,
+      "stage2": 1
+     },
+     "recovery_symbol": 0.4839865866990262,
+     "symbol_relax": {
+      "stage1": 1,
+      "stage2": 1
+     },
+     "symbol_fallback": 0,
+     "recovery_random_draws": [
+      0.2991152537013164,
+      0.31596627080550616,
+      0.41961962020220833,
+      0.47203412107861253,
+      0.17096914688573378
+     ],
+     "recovery_random": 0.33554088253467546,
+     "greedy_fallback_slots": 0,
+     "recovery_greedy_ceiling": 0.49505731305236017,
+     "void": {
+      "V1_cap_ge_card": false,
+      "card_bits_median": 12.33063682472329,
+      "V2_entropy": 2.9697644028681416,
+      "V3_unused_frac": 0.0
+     }
+    },
+    {
+     "seed": 102101,
+     "n_candidates": 355,
+     "recovery_l2f": 0.13964349172866605,
+     "l2f_repro_eq": true,
+     "l2f_relax": {
+      "stage2": 3
+     },
+     "recovery_symbol": 0.3496223026709615,
+     "symbol_relax": {
+      "stage2": 3
+     },
+     "symbol_fallback": 0,
+     "recovery_random_draws": [
+      0.20202293739251068,
+      0.25614910255313894,
+      0.4164162937202474,
+      0.14511368927149548,
+      0.36075463451250916
+     ],
+     "recovery_random": 0.27609133148998033,
+     "greedy_fallback_slots": 0,
+     "recovery_greedy_ceiling": 0.5553785049837043,
+     "void": {
+      "V1_cap_ge_card": false,
+      "card_bits_median": 12.33063682472329,
+      "V2_entropy": 2.9298668021405923,
+      "V3_unused_frac": 0.0
+     }
+    },
+    {
+     "seed": 102102,
+     "n_candidates": 351,
+     "recovery_l2f": 0.21573666823973572,
+     "l2f_repro_eq": true,
+     "l2f_relax": {
+      "stage1": 1,
+      "stage2": 1
+     },
+     "recovery_symbol": 0.357966021708353,
+     "symbol_relax": {
+      "stage1": 2,
+      "stage2": 1
+     },
+     "symbol_fallback": 0,
+     "recovery_random_draws": [
+      0.3617791411042945,
+      0.20496460594620103,
+      0.30915809344030204,
+      0.3160217083529967,
+      0.32164605946201036
+     ],
+     "recovery_random": 0.3027139216611609,
+     "greedy_fallback_slots": 0,
+     "recovery_greedy_ceiling": 0.48704011326097213,
+     "void": {
+      "V1_cap_ge_card": false,
+      "card_bits_median": 12.33063682472329,
+      "V2_entropy": 2.9491415499146876,
+      "V3_unused_frac": 0.0
+     }
+    },
+    {
+     "seed": 102103,
+     "n_candidates": 359,
+     "recovery_l2f": 0.2048442748135295,
+     "l2f_repro_eq": true,
+     "l2f_relax": {
+      "stage1": 2
+     },
+     "recovery_symbol": 0.20946895369502114,
+     "symbol_relax": {
+      "stage1": 2
+     },
+     "symbol_fallback": 0,
+     "recovery_random_draws": [
+      0.41170230728358304,
+      0.40563241625162527,
+      0.33346815620501596,
+      0.2834638157988875,
+      0.36516647603857333
+     ],
+     "recovery_random": 0.359886634315537,
+     "greedy_fallback_slots": 0,
+     "recovery_greedy_ceiling": 0.5005346807989018,
+     "void": {
+      "V1_cap_ge_card": false,
+      "card_bits_median": 12.33063682472329,
+      "V2_entropy": 2.958877936588197,
+      "V3_unused_frac": 0.0
+     }
+    },
+    {
+     "seed": 102104,
+     "n_candidates": 351,
+     "recovery_l2f": 0.18549042076272038,
+     "l2f_repro_eq": true,
+     "l2f_relax": {
+      "stage2": 1
+     },
+     "recovery_symbol": 0.3679251351949018,
+     "symbol_relax": {
+      "stage2": 1
+     },
+     "symbol_fallback": 0,
+     "recovery_random_draws": [
+      0.3190931387330881,
+      0.23411937358020224,
+      0.18630259534004784,
+      0.29564159781275756,
+      0.2932050740807752
+     ],
+     "recovery_random": 0.26567235590937416,
+     "greedy_fallback_slots": 0,
+     "recovery_greedy_ceiling": 0.5225428703536176,
+     "void": {
+      "V1_cap_ge_card": false,
+      "card_bits_median": 12.491101496916537,
+      "V2_entropy": 2.9817637933629215,
+      "V3_unused_frac": 0.0
+     }
+    },
+    {
+     "seed": 102105,
+     "n_candidates": 350,
+     "recovery_l2f": 0.1890877061952924,
+     "l2f_repro_eq": true,
+     "l2f_relax": {
+      "stage2": 1
+     },
+     "recovery_symbol": 0.2855520080395879,
+     "symbol_relax": {
+      "stage2": 2
+     },
+     "symbol_fallback": 0,
+     "recovery_random_draws": [
+      0.2791342192781967,
+      0.36365156050513325,
+      0.18257118222218746,
+      0.3104332813914431,
+      0.2062676330334781
+     ],
+     "recovery_random": 0.2684115752860877,
+     "greedy_fallback_slots": 0,
+     "recovery_greedy_ceiling": 0.49329089348523564,
+     "void": {
+      "V1_cap_ge_card": false,
+      "card_bits_median": 12.33063682472329,
+      "V2_entropy": 2.9452398628775787,
+      "V3_unused_frac": 0.0
+     }
+    },
+    {
+     "seed": 102106,
+     "n_candidates": 362,
+     "recovery_l2f": 0.18334165198170577,
+     "l2f_repro_eq": true,
+     "l2f_relax": {
+      "stage2": 1
+     },
+     "recovery_symbol": 0.4873509009605492,
+     "symbol_relax": {
+      "stage2": 2
+     },
+     "symbol_fallback": 0,
+     "recovery_random_draws": [
+      0.32696158821671945,
+      0.29897833416519815,
+      0.48889409511780224,
+      0.378298513848003,
+      0.4345736607824962
+     ],
+     "recovery_random": 0.3855412384260438,
+     "greedy_fallback_slots": 0,
+     "recovery_greedy_ceiling": 0.48086948550008657,
+     "void": {
+      "V1_cap_ge_card": false,
+      "card_bits_median": 12.33063682472329,
+      "V2_entropy": 2.907811636427537,
+      "V3_unused_frac": 0.0
+     }
+    },
+    {
+     "seed": 102107,
+     "n_candidates": 341,
+     "recovery_l2f": 0.20909852016696082,
+     "l2f_repro_eq": true,
+     "l2f_relax": {
+      "stage1": 1,
+      "stage2": 1
+     },
+     "recovery_symbol": 0.15780574637025746,
+     "symbol_relax": {
+      "stage1": 1,
+      "stage2": 1
+     },
+     "symbol_fallback": 0,
+     "recovery_random_draws": [
+      0.2183294777602555,
+      0.35897095429960346,
+      0.45972772727547073,
+      0.15562863373032945,
+      0.4341248826299176
+     ],
+     "recovery_random": 0.3253563351391153,
+     "greedy_fallback_slots": 0,
+     "recovery_greedy_ceiling": 0.533575388021828,
+     "void": {
+      "V1_cap_ge_card": false,
+      "card_bits_median": 12.33063682472329,
+      "V2_entropy": 2.922292208071773,
+      "V3_unused_frac": 0.0
+     }
+    },
+    {
+     "seed": 102108,
+     "n_candidates": 351,
+     "recovery_l2f": 0.19178061088414808,
+     "l2f_repro_eq": true,
+     "l2f_relax": {},
+     "recovery_symbol": 0.5481906771950129,
+     "symbol_relax": {
+      "stage2": 1
+     },
+     "symbol_fallback": 0,
+     "recovery_random_draws": [
+      0.3195631012340734,
+      0.3222860157925193,
+      0.38364884030606794,
+      0.2616039199185822,
+      0.26636902039586247
+     ],
+     "recovery_random": 0.3106941795294211,
+     "greedy_fallback_slots": 0,
+     "recovery_greedy_ceiling": 0.46533627705944486,
+     "void": {
+      "V1_cap_ge_card": false,
+      "card_bits_median": 12.33063682472329,
+      "V2_entropy": 2.915915665409433,
+      "V3_unused_frac": 0.0
+     }
+    },
+    {
+     "seed": 102109,
+     "n_candidates": 361,
+     "recovery_l2f": 0.13635417578463124,
+     "l2f_repro_eq": true,
+     "l2f_relax": {
+      "stage2": 2
+     },
+     "recovery_symbol": 0.3304583783152919,
+     "symbol_relax": {
+      "stage2": 2
+     },
+     "symbol_fallback": 0,
+     "recovery_random_draws": [
+      0.32967253134148355,
+      0.16552874468726597,
+      0.16631459166107432,
+      0.11936023497602583,
+      0.2846827920909559
+     ],
+     "recovery_random": 0.21311177895136113,
+     "greedy_fallback_slots": 0,
+     "recovery_greedy_ceiling": 0.5557999980548343,
+     "void": {
+      "V1_cap_ge_card": false,
+      "card_bits_median": 12.439571196276454,
+      "V2_entropy": 2.9397102505329786,
+      "V3_unused_frac": 0.0
+     }
+    },
+    {
+     "seed": 102110,
+     "n_candidates": 343,
+     "recovery_l2f": 0.22235342773375433,
+     "l2f_repro_eq": true,
+     "l2f_relax": {},
+     "recovery_symbol": 0.33492100189838614,
+     "symbol_relax": {},
+     "symbol_fallback": 0,
+     "recovery_random_draws": [
+      0.3596672620039994,
+      0.4193931980483743,
+      0.2637522463314908,
+      0.3411540824513038,
+      0.27910237008121336
+     ],
+     "recovery_random": 0.33261383178327636,
+     "greedy_fallback_slots": 0,
+     "recovery_greedy_ceiling": 0.5043305494635055,
+     "void": {
+      "V1_cap_ge_card": false,
+      "card_bits_median": 12.439571196276454,
+      "V2_entropy": 2.9680663611419145,
+      "V3_unused_frac": 0.0
+     }
+    },
+    {
+     "seed": 102111,
+     "n_candidates": 335,
+     "recovery_l2f": 0.1934157920811084,
+     "l2f_repro_eq": true,
+     "l2f_relax": {
+      "stage2": 1
+     },
+     "recovery_symbol": 0.35386484248319533,
+     "symbol_relax": {
+      "stage2": 1
+     },
+     "symbol_fallback": 0,
+     "recovery_random_draws": [
+      0.4147948616232284,
+      0.4295657753541455,
+      0.33854001948736884,
+      0.2855493664777038,
+      0.2783485460338817
+     ],
+     "recovery_random": 0.34935971379526565,
+     "greedy_fallback_slots": 0,
+     "recovery_greedy_ceiling": 0.49880443346781933,
+     "void": {
+      "V1_cap_ge_card": false,
+      "card_bits_median": 12.33063682472329,
+      "V2_entropy": 2.969898861137901,
+      "V3_unused_frac": 0.0
+     }
+    }
+   ],
+   "l2f_repro_all": true,
+   "recovery_l2f": {
+    "mean": 0.18284250689308174,
+    "ci95": [
+     0.16466050682182756,
+     0.19908720285265863
+    ]
+   },
+   "recovery_symbol": {
+    "mean": 0.3555927129358787,
+    "ci95": [
+     0.2965906136459636,
+     0.41374125491009445
+    ]
+   },
+   "recovery_random": {
+    "mean": 0.31041614823510827,
+    "ci95": [
+     0.283465679617808,
+     0.33488114301683314
+    ]
+   },
+   "recovery_greedy_ceiling": {
+    "mean": 0.5077133756251925,
+    "ci95": [
+     0.4936214971475722,
+     0.5242583904291701
+    ]
+   },
+   "delta_symbol_l2f": {
+    "mean": 0.17275020604279698,
+    "ci95": [
+     0.10466818825911452,
+     0.23888893487862228
+    ],
+    "seeds_up": 11
+   },
+   "delta_ceiling_l2f": {
+    "mean": 0.3248708687321108,
+    "ci95": [
+     0.2997492650516134,
+     0.3552363352661204
+    ],
+    "seeds_up": 12
+   },
+   "delta_symbol_random": {
+    "mean": 0.045176564700770465,
+    "ci95": [
+     -0.018033841319914284,
+     0.10445126747314343
+    ],
+    "seeds_up": 10
+   }
+  }
+ },
+ "hier": {
+  "recovery_l2f": 0.41619797623144583,
+  "recovery_symbol": 0.46012544770677183,
+  "recovery_random": 0.42354079755285834,
+  "recovery_greedy_ceiling": 0.6014218715336401
+ },
+ "usable_space": 0.1852238953021943,
+ "delta_symbol_l2f_hier": 0.043927471475325996,
+ "both_domains_up": false,
+ "capture_share": 0.2371587715702554,
+ "verdict": "M2 FAIL: stop symbol-bottleneck line, negative result"
+}

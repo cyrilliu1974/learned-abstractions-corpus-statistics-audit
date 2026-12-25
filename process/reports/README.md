@@ -24,6 +24,12 @@ diagnosis.
   measurement breakdown.
 - `ROUND35_REPORT.md` - saving-ranked L2s baseline; ranking is not the main
   reason L2f recovers about four tenths (repository-only, not in the paper).
+- `SYMBOL_BOTTLENECK_EXPERT_EXPECTATIONS.md` - rounds 36-37: three expert
+  expectations for opening the AI's head with learned symbols, scored
+  against outcomes (repository-only, not in the paper).
+- `ROUND36_REPORT.md` - greedy ceilings and symbol-bottleneck M1 MVP;
+  unconstrained comparison declared confounded.
+- `ROUND37_REPORT.md` - slot-matched M2 kill test; M2 FAIL, line stopped.
 
 ## Translation note
 

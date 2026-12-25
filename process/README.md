@@ -36,7 +36,9 @@ Start with the root [failure map](../README.md#failure-map), then read
 `ACADEMIC_VALUE_AUDIT.md` for why the original goal was withdrawn. Round
 reports 26-34 show the external-validity, calibration, DreamCoder, bridge, and
 coverage steps that produced the final paper; Round 35 is a post-paper
-repository-only baseline check.
+repository-only baseline check, and Rounds 36-37 are a post-paper
+repository-only symbol-bottleneck kill test (expert expectations vs
+outcomes in `reports/SYMBOL_BOTTLENECK_EXPERT_EXPECTATIONS.md`).
 
 ## Honest boundaries
 

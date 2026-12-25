@@ -26,6 +26,8 @@ bilinear, Stitch, DreamCoder-trace, bridge, cost-model, and coverage results.
 - `run_round34.py` - structural-coverage diagnostic from stored results.
 - `run_round35.py` - saving-ranked L2s baseline vs L2f on the same 160 splits
   (post-paper, repository-only).
+- `run_round36.py` - greedy ceilings and symbol-bottleneck M1 MVP.
+- `run_round37.py` - slot-matched M2 kill test with ceiling guardrail.
 
 ## How to run
 

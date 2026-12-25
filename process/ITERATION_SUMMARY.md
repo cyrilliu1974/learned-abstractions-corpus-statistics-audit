@@ -17,6 +17,7 @@ results.
 | DreamCoder traces | Does the pattern replicate across systems? | Ordering recurred; magnitude did not. Aggregate L2f recovery was about 70.1%, outside the frozen 10-60% band. |
 | Bridge boundary | When does corpus-statistics explanation lose its grip? | The fragment miner produced only four candidates, with 20% matched and 80% fallback slots. Near-zero recovery was measurement breakdown. |
 | Saving-ranked baseline | Is most-frequent-first ranking why L2f recovers only about four tenths? | No. L2s recovered 42.9% vs 41.4% (+1.48 pp, limited); ranking is not the main reason. Repository-only, not in the paper. |
+| Symbol bottleneck | Can self-grown symbols on the decision path explain the residual? | No. Slot-matched M2 failed (+4.4 pp vs frozen 10 pp line, domains disagree); symbols encode frequency x size. Repository-only, not in the paper. |
 | Final framing | What should readers take away? | Compression is an outcome, not an attribution. Report corpus-derived baselines per corpus, together with coverage diagnostics. |
 
 ## Evidence links

@@ -16,6 +16,9 @@ deviations occurred.
   original pre-translation files and, where applicable, runner files.
 - `ROUND35_PREREG.md` and `ROUND35_HASH.txt` - saving-ranked L2s baseline
   criteria (post-paper, repository-only).
+- `ROUND36_PREREG.md` / `ROUND37_PREREG.md` and hash records - symbol-
+  bottleneck M1 and slot-matched M2 kill criteria incl. ceiling guardrail
+  (post-paper, repository-only; originals already in English).
 
 ## Translation and hashes
 
