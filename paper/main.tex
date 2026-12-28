@@ -30,8 +30,10 @@ in-sample audit of DreamCoder traces reproduces the ordering of the nulls but
 not the magnitude. The explanation breaks down on a flat-sequence corpus,
 where the fragment miner yields only four two-leaf candidates and no
 corpus-derived null compresses at all. Two further results bound the claims:
-in small bilinear search tasks the answer depends on which marginals are
-matched, and a planted-effect calibration fails its preregistered
+in nine bilinear search tasks, matching both declared marginals collapses
+66--86\% of the apparent specificity across three executions, while
+matching either marginal alone collapses only 39.9--47.6\%, and a
+planted-effect calibration fails its preregistered
 false-positive bound (13.9\% against 5\%), so we issue no per-dictionary
 verdicts under this protocol.
 We recommend reporting corpus-derived baselines per corpus, together with
